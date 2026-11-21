@@ -892,33 +892,46 @@ def _run_export(args) -> None:
 
 
 def _run_restore(args) -> dict:
-    """Pull archived raw fetches back and replay each record's stored window."""
+    """Replay each record's stored window, from the Drive archive or YouTube."""
     from vvc import restore
+    from vvc.fetch import fetch_audio
 
     records: list[dict] = []
     for talent_records in _load_v1_by_talent(args.measurements_dir).values():
         records.extend(talent_records)
 
-    print(f"reading archive listing from {args.remote} ...", flush=True)
-    available = restore.archive_ids(remote=args.remote)
-    print(f"{len(available)} files in the archive", flush=True)
+    if args.source == "youtube":
+        available = {str(r.get("id", "")) for r in records}
+    else:
+        print(f"reading archive listing from {args.remote} ...", flush=True)
+        available = restore.archive_ids(remote=args.remote)
+        print(f"{len(available)} files in the archive", flush=True)
 
     plan = restore.plan_restore(records, args.data_dir, available=available)
     if args.limit:
         plan = plan[: args.limit]
-    print(f"{len(plan)} clip(s) restorable (no local audio, archived, window known)")
+    print(f"{len(plan)} clip(s) restorable (no local audio, in {args.source}, window known)")
     if args.dry_run:
         for row in plan[:20]:
-            print(f"  {row['id']}  {row['start_s']:.0f}-{row['end_s']:.0f}s")
+            print(f"  {row['id']}  stream {row['stream_start_s']:.0f}-{row['stream_end_s']:.0f}s")
         return {"planned": len(plan), "dry_run": True}
 
     def progress(done: int, total: int) -> None:
         if done % 25 == 0 or done == total:
             print(f"  {done}/{total}", flush=True)
 
-    summary = restore.run_restore(
-        plan, args.data_dir, remote=args.remote, progress=progress
-    )
+    if args.source == "youtube":
+        cookies = args.data_dir / "youtube.cookies.txt"
+        cookies = cookies if cookies.is_file() else None
+
+        def fetch(video_id: str, data_dir: Path, *, section) -> Path:
+            return fetch_audio(video_id, data_dir, cookies=cookies, section=section)
+
+        summary = restore.run_refetch(plan, args.data_dir, fetch=fetch, progress=progress)
+    else:
+        summary = restore.run_restore(
+            plan, args.data_dir, remote=args.remote, progress=progress
+        )
     print(f"\n{summary}")
     print("run `vvc build-v2` to fold the restored clips into the v2 corpus")
     return summary
@@ -1675,8 +1688,26 @@ def main(argv: list[str] | None = None) -> None:
     rst.add_argument("--measurements-dir", type=Path, default=Path("data/measurements"))
     rst.add_argument("--data-dir", type=Path, default=Path("data"))
     rst.add_argument("--remote", default=_RESTORE_REMOTE)
+    rst.add_argument(
+        "--source",
+        choices=["drive", "youtube"],
+        default="drive",
+        help="drive: cut from the archived raw fetch; youtube: fetch the clip's stretch afresh",
+    )
     rst.add_argument("--limit", type=int, default=None)
     rst.add_argument("--dry-run", action="store_true")
+
+    man = sub.add_parser(
+        "archive-manifest",
+        help=(
+            "write the TSV of every measured clip's public stream and time range, "
+            "enough to rebuild the raw archive and all clips from YouTube"
+        ),
+    )
+    man.add_argument("--measurements-dir", type=Path, default=Path("data/measurements"))
+    man.add_argument(
+        "-o", "--out", type=Path, default=Path("data/measurements/archive_manifest.tsv")
+    )
 
     pla = sub.add_parser(
         "plausibility",
@@ -1696,6 +1727,12 @@ def main(argv: list[str] | None = None) -> None:
         return
     if args.cmd == "restore":
         _run_restore(args)
+        return
+    if args.cmd == "archive-manifest":
+        from vvc import restore
+
+        rows = restore.write_manifest(_load_v1_by_talent(args.measurements_dir), args.out)
+        print(f"{rows} clips -> {args.out}")
         return
     if args.cmd == "analyse":
         _run_analyse(args)

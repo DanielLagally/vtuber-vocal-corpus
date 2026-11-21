@@ -13,6 +13,8 @@ data/*
 data/measurements/*
 !data/measurements/*_monthly.json
 !data/measurements/talents.json
+# Public stream ids and time ranges of every clip: what rebuilds the audio.
+!data/measurements/archive_manifest.tsv
 .env
 __pycache__/
 *.py[cod]

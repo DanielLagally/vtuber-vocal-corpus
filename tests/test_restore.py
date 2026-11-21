@@ -120,3 +120,101 @@ class TestRun:
         )
         assert target.read_bytes() == b"ORIGINAL"
         assert summary["skipped_existing"] == 1
+
+
+class TestStreamTime:
+    """The archive can be rebuilt from YouTube alone: every clip is a fixed
+    stretch of a public stream, and the record says which."""
+
+    def test_an_ordinary_clip_sits_inside_the_15_to_30_minute_fetch(self, tmp_path):
+        plan = restore.plan_restore(
+            [{"id": "aaa", "window": {"start_s": 690.0, "end_s": 780.0}}],
+            tmp_path,
+            available={"aaa"},
+        )
+        assert plan[0]["video_id"] == "aaa"
+        assert (plan[0]["stream_start_s"], plan[0]["stream_end_s"]) == (1590.0, 1680.0)
+
+    def test_a_one_off_clip_uses_its_own_section_and_bare_video_id(self, tmp_path):
+        record = {
+            "id": "vvv@690",
+            "section": {"start_s": 600.0, "end_s": 1500.0},
+            "window": {"start_s": 90.0, "end_s": 180.0},
+        }
+        plan = restore.plan_restore([record], tmp_path, available={"vvv@690"})
+        assert plan[0]["video_id"] == "vvv"
+        assert (plan[0]["stream_start_s"], plan[0]["stream_end_s"]) == (690.0, 780.0)
+
+
+class TestManifest:
+    def test_lists_every_clip_with_a_link_to_its_stretch(self, tmp_path):
+        out = tmp_path / "manifest.tsv"
+        rows = restore.write_manifest(
+            {"luna": [{"id": "aaa", "window": {"start_s": 690.0, "end_s": 780.0},
+                       "qc": {"pass": True}}]},
+            out,
+        )
+        header, line = out.read_text().splitlines()
+        cells = dict(zip(header.split("\t"), line.split("\t")))
+        assert rows == 1
+        assert cells["talent"] == "luna"
+        assert cells["clip_id"] == "aaa"
+        assert cells["clip_start_s"] == "1590" and cells["clip_end_s"] == "1680"
+        assert cells["fetch_start_s"] == "900" and cells["fetch_end_s"] == "1800"
+        assert cells["url"] == "https://www.youtube.com/watch?v=aaa&t=1590s"
+        assert cells["qc_pass"] == "1"
+
+
+class TestRefetch:
+    def _fetch(self, calls, *, fail=False):
+        def fetch(video_id, data_dir, *, section):
+            calls.append((video_id, section))
+            if fail:
+                raise RuntimeError("private video")
+            dest = Path(data_dir) / "audio" / f"{video_id}.wav"
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(b"CLIP")
+            return dest
+        return fetch
+
+    def test_fetches_exactly_the_stored_stretch_into_the_windows_dir(self, tmp_path):
+        calls: list = []
+        plan = [{"id": "vvv@690", "video_id": "vvv", "start_s": 90.0, "end_s": 180.0,
+                 "stream_start_s": 690.0, "stream_end_s": 780.0}]
+        summary = restore.run_refetch(plan, tmp_path, fetch=self._fetch(calls))
+        assert calls == [("vvv", (690.0, 780.0))]
+        assert (tmp_path / "windows" / "vvv@690_raw90.wav").read_bytes() == b"CLIP"
+        assert summary["restored"] == 1
+
+    def test_never_touches_the_raw_audio_dir(self, tmp_path):
+        """A full 15-minute fetch already on disk must not be clobbered."""
+        raw = tmp_path / "audio" / "aaa.wav"
+        raw.parent.mkdir()
+        raw.write_bytes(b"RAW15MIN")
+        plan = [{"id": "aaa", "video_id": "aaa", "start_s": 0.0, "end_s": 90.0,
+                 "stream_start_s": 900.0, "stream_end_s": 990.0}]
+        restore.run_refetch(plan, tmp_path, fetch=self._fetch([]))
+        assert raw.read_bytes() == b"RAW15MIN"
+
+    def test_an_unavailable_stream_is_a_gap_not_an_abort(self, tmp_path):
+        plan = [{"id": "aaa", "video_id": "aaa", "start_s": 0.0, "end_s": 90.0,
+                 "stream_start_s": 900.0, "stream_end_s": 990.0}]
+        summary = restore.run_refetch(plan, tmp_path, fetch=self._fetch([], fail=True))
+        assert summary["failed"] == 1
+        assert not (tmp_path / "windows" / "aaa_raw90.wav").exists()
+
+    def test_youtubes_bot_check_stops_the_batch(self, tmp_path):
+        """More requests after the bot-check only deepen the block."""
+        from vvc.fetch import BotCheckDetected
+
+        calls: list = []
+
+        def fetch(video_id, data_dir, *, section):
+            calls.append(video_id)
+            raise BotCheckDetected(video_id, "Sign in to confirm you're not a bot")
+
+        plan = [{"id": i, "video_id": i, "start_s": 0.0, "end_s": 90.0,
+                 "stream_start_s": 900.0, "stream_end_s": 990.0} for i in ("aaa", "bbb")]
+        with pytest.raises(BotCheckDetected):
+            restore.run_refetch(plan, tmp_path, fetch=fetch)
+        assert calls == ["aaa"]
