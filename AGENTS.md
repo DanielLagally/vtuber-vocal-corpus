@@ -56,6 +56,9 @@ because `onnxruntime-gpu` has no macOS wheels — do not "simplify" it to one
 line. `audio-separator` selects CUDA / MPS / CoreML at runtime by itself; **do
 not gate any pipeline code on `sys.platform`.**
 
+After each landing, push master to GitHub from the main checkout with
+`git push origin master`. Only master goes there, never session branches.
+
 ## Layout
 
 - `src/vvc/` — library and CLI
