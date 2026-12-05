@@ -17,13 +17,30 @@
 `densify.py` runs stages 2–5 in bulk to bring each month up to its target
 number of clips.
 
+## Updating the corpus
+
+1. `refresh-catalog` adds each channel's new streams to its cached listing.
+   Holodex lists a channel newest first, so it reads pages until one holds a
+   stream it already knows.
+2. `scripts/update_corpus.py --archive <destination>` densifies every active
+   talent from its latest measured month on, in the talent's language, then
+   compresses each raw fetch to flac, copies it to the archive and deletes it
+   locally. It logs each step to `data/logs/update-corpus.log`.
+3. `build-v2 --new-only --talents <changed talents>` measures the new clips
+   into the v2 corpus and keeps the existing v2 records, whose audio is
+   archived away. A full `build-v2` would turn every clip without local audio
+   into a legacy record.
+4. `embed` adds embeddings for the new clips, then `site-data-v2` and
+   `archive-manifest` regenerate the site data and the manifest.
+
 ## Commands
 
 | Command | Does |
 |---|---|
-| `densify` | Fetch, window, separate, and measure new clips |
+| `refresh-catalog` | Bring cached Holodex channel listings up to date |
+| `densify` | Fetch, window, separate, and measure new clips (`--language`, `--since`) |
 | `segment` | Measure a chosen stretch of one stream as a one-off |
-| `build-v2` | Re-measure the corpus from local audio (`--features-only` reuses each clip's recorded audio choice) |
+| `build-v2` | Re-measure the corpus from local audio (`--features-only` reuses each clip's recorded audio choice; `--new-only` measures only clips the v2 corpus lacks) |
 | `embed` | Compute speaker embeddings for voice similarity |
 | `site-data-v2` | Write the site data (`docs/data.js`) |
 | `reliability` | Report the measurement noise floor and flag disagreeing clips |
@@ -60,6 +77,13 @@ Fetching is the least reliable stage.
 
 - A "confirm you're not a bot" response affects the whole session, so a batch
   stops rather than skipping through the remaining videos.
+- Back-to-back requests are what provokes that check. Fetches run one at a
+  time, and each starts a random 90 to 240 seconds after the previous one
+  began (`densify --fetch-gap-s`). Voice separation takes about as long per
+  clip, so the gap costs little.
+- No player client is pinned. Each pinned client stopped yielding audio once
+  YouTube's PO-token experiment reached it, and a pinned client without a token
+  falls back to a muxed video several times the size of the audio.
 - "Video unavailable" on a public video is a per-video check. The video is
   skipped and the month becomes a gap. The check is intermittent; the same
   request can fail and then succeed minutes later.
@@ -71,6 +95,11 @@ Fetching is the least reliable stage.
 - `yt-dlp` rewrites the cookie file it is given, so each call uses a temporary
   copy. Export cookies from a private browser window.
 - Many early streams have been made private and cannot be recovered.
+- YouTube changes the player's challenge often, and a `yt-dlp` that is a few
+  months old then sees only images ("Requested format is not available",
+  "n challenge solving failed"). `yt-dlp[default]` is therefore a pip
+  requirement, kept current in the venv, and shadows the older one the flake
+  puts on `PATH`. Its challenge solver needs `deno`, which the flake provides.
 
 ## Plots
 

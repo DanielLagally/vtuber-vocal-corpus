@@ -145,11 +145,14 @@ Operational detail and the reasoning behind the fetch hazards live in
 - **`vvc plot` writes into a fresh timestamped run directory.** Never add code
   that writes plot files to a fixed path outside one. Plot captions must use the
   figure-level caption API; a raw text call silently overlaps tick labels.
-- **A cached Holodex channel listing is never refreshed.**
+- **A cached Holodex channel listing is only refreshed by `vvc refresh-catalog`.**
   `fetch_channel_videos(..., cache_dir=...)` returns an existing
-  `data/catalog/video_cache/<channel>.json` verbatim, and `vvc new-talent` goes
-  through it, so a stream newer than the cache "isn't on the channel". Re-fetch
-  without `cache_dir` and write the result over the cache file.
+  `data/catalog/video_cache/<channel>.json` verbatim, and `vvc new-talent` and
+  `densify` go through it, so a stream newer than the cache "isn't on the
+  channel" until a refresh.
+- **A full `build-v2` on a talent whose clips are archived makes them all
+  legacy.** Clip audio is deleted locally after archiving, so updating the v2
+  corpus takes `build-v2 --new-only`, which keeps existing v2 records.
 - **CREPE on the GPU is not bit-reproducible between runs.** Re-measuring the
   same clip moves median F0 by up to ~0.3 % (well under the noise floor);
   Praat-derived features stay identical. A re-measure diff showing only that

@@ -19,6 +19,24 @@ A video is excluded if any of these apply:
 Collab detection depends on requesting `include=mentions` from Holodex; without
 it, collabs look like solo streams.
 
+## Language
+
+A profile measures one language. Talents mark a stream held in another language
+in its title, with a bracketed tag such as 【EN】, [ENG], ≪日本語配信≫ or 【EN&JP】,
+or a phrase such as "English only". A Japanese or English member's profile
+leaves out every stream marked with another language, or with several. A
+talent who streams regularly in a second language gets a second profile, sampled
+only from streams marked with that language; its records carry the language, so
+voice comparisons group it with that language rather than the talent's own.
+
+Indonesia members mix Indonesian, English and Japanese within ordinary streams,
+so their titles do not separate languages and no title rule applies to them.
+
+Streams no title rule catches, such as language-study streams that mix two
+languages, are listed by hand with a reason in
+`data/measurements/excluded_streams.json`. Sampling skips them, and `build-v2`
+leaves them out of the v2 corpus even where an older v1 record measured them.
+
 ## Choosing streams
 
 Each eligible stream gets a score from its topic and length. Talk and chatting

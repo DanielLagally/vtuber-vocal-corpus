@@ -52,15 +52,17 @@ from __future__ import annotations
 
 import json
 import queue
+import random
 import shutil
 import threading
+import time
 import warnings
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from . import praat_features
-from .catalog import _available_dt, filter_videos, pick_monthly_n, score_video
+from .catalog import _available_dt, filter_videos, pick_monthly_n, score_video, speaks
 from .fetch import BotCheckDetected, audio_path, fetch_audio_many
 from .isolate import DEFAULT_MODEL_FILENAME, isolate_vocals, vocals_path
 from .offload import offload_raw_audio
@@ -82,6 +84,10 @@ def candidate_ids(
     cached_videos: list[dict],
     target_n: int,
     excluded_ids: set[str] | None = None,
+    *,
+    language: str | None = None,
+    marked_only: bool = False,
+    since: str | None = None,
 ) -> dict[str, list[dict]]:
     """``{month: [video dicts to add]}`` for every month whose current
     record count is below ``target_n``: one next-highest-scored eligible
@@ -99,13 +105,20 @@ def candidate_ids(
     Every eligible video per month is considered here (not just the top
     ``target_n``), so there's a deep enough ranked pool to fall through
     into when the top pick(s) are excluded — see ``run_densify``'s
-    cascade loop, which is the actual caller of this parameter."""
+    cascade loop, which is the actual caller of this parameter.
+
+    ``language`` keeps only streams held in it by their title (see
+    ``catalog.speaks``); ``marked_only`` takes only streams whose title marks
+    it, for a profile of a talent's second language. ``since`` ("YYYY-MM")
+    leaves earlier months alone."""
     excluded_ids = excluded_ids or set()
     have_by_month: dict[str, set[str]] = {}
     for record in records:
         have_by_month.setdefault(record["month"], set()).add(record["id"])
 
     filtered = filter_videos(cached_videos)
+    if language is not None:
+        filtered = [v for v in filtered if speaks(v, language, marked_only=marked_only)]
     eligible = pick_monthly_n(filtered, n=len(filtered)) if filtered else []
     by_month: dict[str, list[dict]] = {}
     for video in eligible:
@@ -113,6 +126,8 @@ def candidate_ids(
         if when is None:
             continue
         month = f"{when.year:04d}-{when.month:02d}"
+        if since is not None and month < since:
+            continue
         by_month.setdefault(month, []).append(video)
 
     out: dict[str, list[dict]] = {}
@@ -154,12 +169,24 @@ def run_densify(
     cpu_workers: int = 1,
     offload_remote: str | None = None,
     offload_runner: Callable[[list[str]], object] | None = None,
+    language: str | None = None,
+    marked_only: bool = False,
+    since: str | None = None,
+    excluded_ids: set[str] | None = None,
+    fetch_gap_s: tuple[float, float] = (0.0, 0.0),
+    pause: Callable[[float], None] = time.sleep,
 ) -> dict:
     """Fetch, window, isolate, and Praat-measure the videos
     ``candidate_ids`` selects, appending one new record per success.
     Existing records are never modified. Returns ``{"ids": {id:
     outcome}, "counts": {added, skipped, error, total}, "months_targeted":
     [months], "snapshot": path|None, "dry_run": bool}``.
+
+    ``language``, ``marked_only`` and ``since`` narrow the candidates as in
+    ``candidate_ids``; ``excluded_ids`` are streams never to sample (the
+    hand-made exclusion list). Each fetch after the first starts a random
+    ``fetch_gap_s`` (low, high) seconds after the previous one began, since
+    back-to-back requests are what trips YouTube's bot check.
 
     ``cpu_workers`` (default 1) controls how many clips' window-hunt/
     isolate/measure stages may run concurrently — see module docstring.
@@ -186,6 +213,18 @@ def run_densify(
     stopped_early: str | None = None
     snapshot_written = False
     all_months_targeted: set[str] = set()
+
+    last_fetch_start: list[float] = []
+
+    def _wait_for_fetch_slot() -> None:
+        if last_fetch_start:
+            gap = random.uniform(*fetch_gap_s)
+            wait = last_fetch_start[0] + gap - time.monotonic()
+            if wait > 0:
+                if log is not None:
+                    log(f"densify: waiting {wait:.0f} s before the next fetch")
+                pause(wait)
+        last_fetch_start[:] = [time.monotonic()]
 
     outcomes_lock = threading.Lock()
     windows_lock = threading.Lock()
@@ -223,6 +262,7 @@ def run_densify(
             if dry_run:
                 _emit(video_id, "skipped_dry_run", "audio absent, fetch not run")
                 return None
+            _wait_for_fetch_slot()
             fetched = fetch_audio_many(
                 [video_id], data_dir, runner=fetch_runner, cookies=cookies
             )
@@ -294,6 +334,8 @@ def run_densify(
             "model": model_filename,
             "tracker": TRACKER_PRAAT,
         }
+        if marked_only and language is not None:
+            record["language"] = language
         with records_lock:
             records.append(record)
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -328,8 +370,15 @@ def run_densify(
     # month, which terminates the loop (excluded_ids only grows, so
     # this is bounded by the size of the cached catalog).
     while True:
-        excluded_ids = set(outcomes)
-        buckets = candidate_ids(records, cached_videos, target_n, excluded_ids=excluded_ids)
+        buckets = candidate_ids(
+            records,
+            cached_videos,
+            target_n,
+            excluded_ids=set(outcomes) | (excluded_ids or set()),
+            language=language,
+            marked_only=marked_only,
+            since=since,
+        )
         todo = [
             (month, video) for month in sorted(buckets) for video in buckets[month]
         ]

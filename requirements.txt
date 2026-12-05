@@ -12,3 +12,7 @@ praat-parselmouth
 torchcrepe
 # Speaker embeddings (ECAPA-TDNN) for voice similarity; see src/vvc/embed.py.
 speechbrain
+# The flake's yt-dlp is pinned with nixpkgs and falls behind YouTube's player
+# challenge within months; the venv's copy shadows it on PATH. Upgrade with
+# `pip install -U "yt-dlp[default]"` when fetches return only images.
+yt-dlp[default]

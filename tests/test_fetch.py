@@ -27,24 +27,10 @@ User-visible rules (local, explicit ids only — never the network in tests):
    runner — either way the returned path must exist afterwards).
 4. data_dir is always pytest's tmp_path — nothing is written into the
    repo root, and no Cover/hololive audio is involved.
-5. The yt-dlp argv must pin the extractor with ``--extractor-args
-   youtube:player_client=web_embedded`` (2026-09: ``android``/``android_vr``
-   are skipped by yt-dlp entirely whenever ``--cookies`` is passed — "does
-   not support cookies" — so pairing either with our cookies file
-   silently drops the cookies and the request still hits YouTube's
-   bot-check; ``tv`` still fails with "The page needs to be reloaded".
-   ``web``, then ``mweb``, each worked at first but YouTube's GVS PO
-   Token experiment (binding a PO Token requirement to specific video
-   ids) expanded to cover each client in turn — ``web`` first (71/74
-   lost in one Lamy batch), then ``mweb`` (2026-09-05: 89% lost in a
-   Flare batch, confirmed via yt-dlp's own debug log, "Detected
-   experiment to bind GVS PO Token to video ID for mweb client"; the
-   failed ids were confirmed genuinely public via Holodex's own "past"
-   status, not really unavailable). ``web_embedded`` resolves a real
-   format on ids gated under both ``web`` and ``mweb`` with no PO
-   token provider needed — if it starts failing the same way too, the
-   durable fix is a self-hosted PO token provider, not another client
-   swap.). Cookies and sequential one-at-a-time runs stay.
+5. The yt-dlp argv pins no player client (each pinned client stopped
+   yielding audio once YouTube's PO-token experiment reached it; a current
+   yt-dlp picks working clients itself) and asks for a PO token whenever a
+   provider is installed. Fetches stay sequential, one at a time.
    The ``15:00-30:00`` window is now cut LOCALLY with ffmpeg after
    yt-dlp downloads the full compressed audio: yt-dlp's
    ``--download-sections`` falls back to its ffmpeg downloader for many
@@ -312,39 +298,20 @@ def test_fetch_audio_does_not_mutate_callers_cookie_file(tmp_path: Path) -> None
     )
 
 
-def test_fetch_audio_uses_mweb_with_forced_pot(tmp_path: Path) -> None:
-    """Rule 5: the yt-dlp extractor must be pinned to
-    player_client=mweb;fetch_pot=always. android/android_vr are skipped
-    by yt-dlp whenever --cookies is passed ("does not support cookies")
-    — silently dropping our cookies and still hitting the bot-check; tv
-    fails with "The page needs to be reloaded"; web, then mweb, then
-    web_embedded each worked only until YouTube's per-video GVS PO
-    Token experiment expanded to cover them too. Root cause found
-    2026-09-05: yt-dlp only requests a PO token when its internal
-    per-client policy says one is "required" — an authenticated
-    (cookie'd) session never trips that, so a video caught by the
-    experiment just fails with no fallback. --extractor-args
-    "fetch_pot=always" forces the request regardless of policy;
-    combined with cookies (not instead of them — a self-hosted
-    bgutil-ytdlp-pot-provider server, see CLAUDE.md) it recovered ids
-    that failed under every other combination tried (plain cookies,
-    cookieless, web_embedded, mweb+token without cookies). Still only
-    a partial mitigation (see test_fetch_audio_retries_once_before_giving_up):
-    the same id can fail then succeed moments later with the identical
-    combo, so this is a probabilistic per-request gate, not a fixed
-    per-video denylist."""
+def test_fetch_audio_leaves_the_player_client_to_yt_dlp(tmp_path: Path) -> None:
+    """Rule 5: no player client is pinned. Each pinned client stopped
+    yielding audio once YouTube's PO-token experiment reached it, and a
+    pinned mweb without a token provider downloads a muxed video several
+    times the size of the audio. A PO token is still requested whenever a
+    provider is installed."""
     calls: list[list[str]] = []
     runner = _make_fake_runner(calls, tmp_path / "audio" / f"{VIDEO_ID}.wav")
 
     fetch.fetch_audio(VIDEO_ID, tmp_path, runner=runner)
 
     argv = calls[0]
-    assert "--extractor-args" in argv, (
-        f"--extractor-args missing from yt-dlp argv {argv!r}"
-    )
-    assert "youtube:player_client=mweb;fetch_pot=always" in argv, (
-        f"expected youtube:player_client=mweb;fetch_pot=always in yt-dlp argv, got {argv!r}"
-    )
+    assert "youtube:fetch_pot=always" in argv, argv
+    assert not any("player_client" in arg for arg in argv), argv
 
 
 def test_fetch_audio_retries_once_before_giving_up(tmp_path: Path) -> None:

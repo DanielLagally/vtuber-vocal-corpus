@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from datetime import datetime
 
 _DROP_TOPICS = frozenset(
@@ -16,6 +17,48 @@ _TALK_TOPICS = frozenset({"talk", "chatting", "morning"})
 _TITLE_DROP = ("karaoke", "歌枠", "ゲスト", "guest")
 _MIN_DURATION_S = 900
 _OFFICIAL_GROUPS = frozenset({"Official", "Misc"})
+
+#: Words a title uses to mark the language a stream is held in, by language.
+_LANGUAGE_WORDS = {
+    "en": ("en", "eng", "english", "英語"),
+    "ja": ("jp", "jpn", "japanese", "日本語"),
+    "id": ("id", "indo", "indonesian", "bahasa"),
+}
+#: A bracketed tag at most a few words long, e.g. 【EN】, [ENG], 【EN&JP】.
+_TAG = re.compile(r"[【\[(（≪《〈]([^】\])）≫》〉]{1,24})[】\])）≫》〉]")
+_TAG_SPLIT = re.compile(r"[\s&/・,+|＆／]+")
+_ONLY = re.compile(r"(english|japanese|英語|日本語)\s*(only|のみ)", re.IGNORECASE)
+
+
+def title_languages(title: str) -> set[str]:
+    """The languages a title marks its stream as held in: ``{"en"}`` for
+    【EN】, ``{"en", "ja"}`` for 【EN&JP】, empty when it marks none. Only a
+    bracketed tag made entirely of language words counts (with a trailing
+    配信/only), or an "English only" phrase, so a game title that merely
+    contains such a word does not."""
+    found: set[str] = set()
+    for tag in _TAG.findall(title):
+        words = [w for w in _TAG_SPLIT.split(tag.lower()) if w]
+        words = [w.removesuffix("配信") for w in words if w not in ("only", "のみ", "stream")]
+        langs = [
+            lang for word in words for lang, names in _LANGUAGE_WORDS.items() if word in names
+        ]
+        if words and len(langs) == len(words):
+            found.update(langs)
+    for match in _ONLY.finditer(title):
+        word = match.group(1).lower()
+        found.update(lang for lang, names in _LANGUAGE_WORDS.items() if word in names)
+    return found
+
+
+def speaks(video: dict, language: str, *, marked_only: bool = False) -> bool:
+    """Whether a stream is held in ``language``, by its title. A stream
+    marked in another language, or in several, is not. An unmarked stream
+    counts only for a talent's own language (``marked_only=False``)."""
+    marked = title_languages(video.get("title") or "")
+    if marked:
+        return marked == {language}
+    return not marked_only
 
 
 def filter_videos(videos: list[dict]) -> list[dict]:

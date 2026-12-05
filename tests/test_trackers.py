@@ -87,12 +87,22 @@ class TestPitchTrack:
         assert track.fraction_below(160.0) == pytest.approx(0.30)
 
 
+def _tracker(name):
+    """The tracker, or a skip where it cannot run: `praat_filtered_ac` needs
+    the standalone `praat` program, which the flake provides only on Linux."""
+    import shutil
+
+    if name == "praat_filtered_ac" and shutil.which("praat") is None:
+        pytest.skip("the standalone praat program is not on PATH")
+    return trackers.TRACKERS[name]
+
+
 @pytest.mark.parametrize("name", sorted(trackers.TRACKERS))
 @pytest.mark.parametrize("f0", [180.0, 330.0])
 def test_each_tracker_recovers_a_known_pitch(name, f0, tone_file):
     """The accuracy criterion. A tracker that cannot find a synthetic tone
     cannot be trusted on a voice."""
-    track = trackers.TRACKERS[name](tone_file(f0), floor=60.0, ceiling=800.0)
+    track = _tracker(name)(tone_file(f0), floor=60.0, ceiling=800.0)
     assert track.voiced_fraction > 0.5, f"{name} found almost no voiced frames"
     assert track.median_f0 == pytest.approx(f0, rel=0.03), (
         f"{name} reported {track.median_f0:.1f} Hz for a {f0} Hz tone"
@@ -103,7 +113,7 @@ def test_each_tracker_recovers_a_known_pitch(name, f0, tone_file):
 def test_each_tracker_reports_its_identity_and_parameters(name, tone_file):
     """A measurement whose configuration is not recorded cannot be reproduced,
     and a threshold derived from a tracker parameter cannot be re-derived."""
-    track = trackers.TRACKERS[name](tone_file(220.0), floor=60.0, ceiling=800.0)
+    track = _tracker(name)(tone_file(220.0), floor=60.0, ceiling=800.0)
     assert track.tracker == name
     assert track.params.get("floor") == 60.0
 
@@ -135,5 +145,5 @@ def test_each_tracker_returns_a_track_on_silence_without_raising(name, tmp_path)
 
     path = tmp_path / "silence.wav"
     sf.write(path, np.zeros(22050, dtype=np.float32), 22050)
-    track = trackers.TRACKERS[name](path, floor=60.0, ceiling=800.0)
+    track = _tracker(name)(path, floor=60.0, ceiling=800.0)
     assert track.voiced_fraction < 0.2

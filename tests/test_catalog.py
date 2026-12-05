@@ -54,6 +54,7 @@ from pathlib import Path
 import pytest
 
 from vvc import catalog
+from vvc.catalog import title_languages
 
 TESTS_DIR = Path(__file__).resolve().parent
 HOLODEX_FIXTURE = TESTS_DIR / "fixtures" / "holodex_videos.json"
@@ -400,3 +401,25 @@ def test_pick_monthly_n_one_matches_pick_monthly_exactly() -> None:
     ]
     assert catalog.pick_monthly_n(videos, n=1) == catalog.pick_monthly(videos)
     assert catalog.pick_monthly_n(videos) == catalog.pick_monthly(videos)
+
+
+class TestTitleLanguages:
+    """Talents mark a stream held in another language in its title."""
+
+    @pytest.mark.parametrize(
+        ("title", "expected"),
+        [
+            ("【EN】More FNAF game~~~!!!! | FNAF【Hyakuto Kyoko/Hololive】", {"en"}),
+            ("【EN&JP】Chained + Soullike game!! 鎖に繋がれて", {"en", "ja"}),
+            ("[ENG] chill chatting", {"en"}),
+            ("【English only】let's talk", {"en"}),
+            ("【JP】日本語で雑談", {"ja"}),
+            ("【日本語配信】ゲーム", {"ja"}),
+            ("≪日本語配信≫ ネズミとのお話", {"ja"}),
+            ("【雑談】最近の話!!【百灯キョーコ/ホロライブ】", set()),
+            ("【Minecraft】ENDER DRAGON", set()),
+            ("Seven Days of English? no", set()),
+        ],
+    )
+    def test_reads_the_marked_language(self, title, expected):
+        assert title_languages(title) == expected

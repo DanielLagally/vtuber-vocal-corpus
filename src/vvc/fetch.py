@@ -140,23 +140,20 @@ def _fetch_audio_once(
     section: tuple[float, float] | None = None,
 ) -> Path:
     start_s, end_s = section if section is not None else (_SECTION_START_S, _SECTION_END_S)
-    # full compressed audio via yt-dlp's own downloader (fast). mweb +
-    # fetch_pot=always: cookies alone dodge the classic bot-check but
-    # yt-dlp's default policy never bothers requesting a PO token for an
-    # authenticated session, so a video caught by YouTube's per-video GVS
-    # PO-token experiment (see CLAUDE.md) has no fallback and just fails.
-    # Forcing the token fetch — paired with cookies, not instead of them —
-    # recovered ids that failed under every other combination tested
-    # (plain cookies, cookieless, web_embedded, mweb+token without
-    # cookies). Safe when no PO-token provider is installed: yt-dlp just
-    # warns and falls back to a token-less format, per _POT_PLUGIN_DIR.
+    # Full compressed audio via yt-dlp's own downloader (fast). No player
+    # client is pinned: every pinned client (android, tv, web, mweb,
+    # web_embedded) stopped yielding audio once YouTube extended its PO-token
+    # experiment to it, and a pinned mweb without a token provider falls back
+    # to a muxed video several times the size of the audio. A current yt-dlp
+    # picks working clients itself. fetch_pot=always still asks a PO-token
+    # provider when one is installed; without one yt-dlp just warns.
     full_tmpl = dest.parent / f"{video_id}.full.%(ext)s"
     argv = [
         "yt-dlp",
         "-f",
         "bestaudio/best",
         "--extractor-args",
-        "youtube:player_client=mweb;fetch_pot=always",
+        "youtube:fetch_pot=always",
         "-o",
         str(full_tmpl),
     ]

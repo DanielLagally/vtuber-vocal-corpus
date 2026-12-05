@@ -681,6 +681,30 @@ def _run_build_v2(args) -> dict:
     by_talent = _load_v1_by_talent(args.measurements_dir)
     if args.talents:
         by_talent = {k: v for k, v in by_talent.items() if k in set(args.talents)}
+    if args.exclude_file.is_file():
+        excluded = set(json.loads(args.exclude_file.read_text(encoding="utf-8")))
+        by_talent = {
+            talent: [r for r in records if str(r.get("id", "")) not in excluded]
+            for talent, records in by_talent.items()
+        }
+    # With --new-only, each talent keeps the v2 records it has for clips still
+    # in its measurement file, and only the clips missing from it are measured.
+    kept: dict[str, list[dict]] = {}
+    if args.new_only:
+        for talent, records in by_talent.items():
+            existing_path = args.out_dir / f"{talent}.json"
+            if not existing_path.is_file():
+                continue
+            wanted = {str(r.get("id", "")) for r in records}
+            existing = json.loads(existing_path.read_text(encoding="utf-8"))
+            kept[talent] = [r for r in existing if str(r.get("id", "")) in wanted]
+            have = {str(r.get("id", "")) for r in kept[talent]}
+            by_talent[talent] = [r for r in records if str(r.get("id", "")) not in have]
+        print(
+            f"--new-only: {sum(len(v) for v in by_talent.values())} new clips, "
+            f"{sum(len(v) for v in kept.values())} kept",
+            flush=True,
+        )
 
     # The background scan is pure I/O over hundreds of gigabytes of stems and
     # is otherwise the longest serial step in a build, so it runs in the pool
@@ -799,6 +823,7 @@ def _run_build_v2(args) -> dict:
             config=config,
             release=args.release,
         )
+        built = kept.get(talent, []) + built
         if not args.no_plausibility:
             # Corpus-level, so it runs after the talent's series exists: a clip
             # carrying someone else's voice is plausible on its own and only
@@ -1098,6 +1123,20 @@ def main(argv: list[str] | None = None) -> None:
     )
     newt.add_argument(
         "--measurements-dir", type=Path, default=Path("data/measurements")
+    )
+
+    ref = sub.add_parser(
+        "refresh-catalog",
+        help=(
+            "bring cached Holodex channel listings up to date (new streams, "
+            "upcoming streams that have since aired)"
+        ),
+    )
+    ref.add_argument(
+        "channel_ids", nargs="*", help="channels to refresh (default: every cached listing)"
+    )
+    ref.add_argument(
+        "--cache-dir", type=Path, default=Path("data/catalog/video_cache")
     )
 
     seg = sub.add_parser(
@@ -1441,6 +1480,31 @@ def main(argv: list[str] | None = None) -> None:
     )
     dsf.add_argument("--cookies", type=Path, default=None)
     dsf.add_argument(
+        "--language",
+        default=None,
+        help=(
+            'the language this profile measures ("ja", "en"): streams whose '
+            "title marks another language, or several, are left out"
+        ),
+    )
+    dsf.add_argument(
+        "--marked-only",
+        action="store_true",
+        help="take only streams whose title marks --language (a talent's second language)",
+    )
+    dsf.add_argument(
+        "--fetch-gap-s",
+        default="90,240",
+        help="seconds between the starts of two fetches, a random value in low,high",
+    )
+    dsf.add_argument("--since", default=None, help='leave months before this ("YYYY-MM") alone')
+    dsf.add_argument(
+        "--exclude-file",
+        type=Path,
+        default=Path("data/measurements/excluded_streams.json"),
+        help="streams never to sample, chosen by hand: {video id: reason}",
+    )
+    dsf.add_argument(
         "--dry-run",
         action="store_true",
         help="compute everything possible but write nothing",
@@ -1604,6 +1668,21 @@ def main(argv: list[str] | None = None) -> None:
             "re-measure the existing v2 records from the audio each already "
             "names, reusing its recorded separation decision (no background "
             "scan); for adding a feature"
+        ),
+    )
+    bld.add_argument(
+        "--exclude-file",
+        type=Path,
+        default=Path("data/measurements/excluded_streams.json"),
+        help="streams left out by hand, {video id: reason}; never measured into v2",
+    )
+    bld.add_argument(
+        "--new-only",
+        action="store_true",
+        help=(
+            "keep each talent's existing v2 records and measure only the clips "
+            "missing from them; records for clips no longer in the measurement "
+            "file are dropped"
         ),
     )
     bld.add_argument("--release", default="v2-dev")
@@ -1801,6 +1880,17 @@ def main(argv: list[str] | None = None) -> None:
             "--target-n 3 --cpu-workers 4"
         )
         return
+    if args.cmd == "refresh-catalog":
+        from vvc.expand import refresh_channel_videos
+
+        key = _holodex_key()
+        channel_ids = args.channel_ids or sorted(
+            path.stem for path in Path(args.cache_dir).glob("*.json")
+        )
+        for channel_id in channel_ids:
+            rows = refresh_channel_videos(channel_id, cache_dir=args.cache_dir, api_key=key)
+            print(f"{channel_id}: {len(rows)} videos", flush=True)
+        return
     if args.cmd == "catalog":
         kept = filter_videos(_list_holodex(_holodex_key(), channel=args.channel))
         if args.monthly:
@@ -1949,6 +2039,15 @@ def main(argv: list[str] | None = None) -> None:
             log=print,
             cpu_workers=args.cpu_workers,
             offload_remote=args.offload_remote,
+            language=args.language,
+            marked_only=args.marked_only,
+            since=args.since,
+            fetch_gap_s=tuple(float(x) for x in args.fetch_gap_s.split(",")),
+            excluded_ids=(
+                set(json.loads(args.exclude_file.read_text(encoding="utf-8")))
+                if args.exclude_file.is_file()
+                else None
+            ),
         )
         print(json.dumps(summary, indent=2))
         return

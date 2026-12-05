@@ -453,3 +453,31 @@ def test_cli_plan_wiring(tmp_path: Path, monkeypatch, capsys) -> None:
     assert fetcher.api_key == "test-key"
     assert sorted(p.name for p in cache_dir.iterdir()) == [f"{T1}.json", f"{T2}.json"]
     assert "2/2" in capsys.readouterr().out
+
+
+# ------------------------------------------- e. refreshing a cached listing
+
+
+def test_refresh_adds_new_streams_and_updates_changed_ones(
+    tmp_path: Path, monkeypatch
+) -> None:
+    """A cached listing goes stale: new streams appear and an upcoming one
+    becomes a past stream with a duration. A refresh pages from the newest
+    until a page holds nothing new, and keeps every older row."""
+    monkeypatch.setattr(expand, "_sleep", lambda s: None)
+    old = [_video(f"old{i:03d}", month=1) for i in range(60)]
+    upcoming = dict(_video("soon1", month=3), status="upcoming", duration=0)
+    expand._write_cache(expand.cache_path(tmp_path, T1), [upcoming, *old])
+
+    fresh_page = [_video("new1", month=4), dict(upcoming, status="past", duration=7200)]
+    fresh_page += old[: expand.PAGE - len(fresh_page)]
+    fetcher = _PagedFetcher({T1: [fresh_page, old[48:]]})
+
+    rows = expand.refresh_channel_videos(T1, cache_dir=tmp_path, fetcher=fetcher)
+
+    by_id = {r["id"]: r for r in rows}
+    assert len(rows) == 62
+    assert by_id["soon1"]["status"] == "past"
+    assert "new1" in by_id
+    assert len(fetcher.urls) == 1, "a page with known rows ends the refresh"
+    assert expand._read_cache(expand.cache_path(tmp_path, T1)) == rows

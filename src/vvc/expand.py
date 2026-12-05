@@ -146,6 +146,46 @@ def fetch_channel_videos(
     return rows
 
 
+def refresh_channel_videos(
+    channel_id: str,
+    *,
+    cache_dir: Path | str,
+    fetcher: Fetcher | None = None,
+    api_key: str | None = None,
+) -> list[dict]:
+    """Bring a cached channel listing up to date and write it back.
+
+    Holodex lists a channel newest first. Pages are fetched until one holds
+    a row the cache already has, so new streams are added and the rows near
+    the top, where an upcoming stream turns into a past one, are replaced by
+    their current version. Older rows are kept as they are. Without a cache
+    the whole listing is fetched."""
+    path = cache_path(cache_dir, channel_id)
+    if not path.is_file():
+        return fetch_channel_videos(
+            channel_id, fetcher=fetcher, api_key=api_key, cache_dir=cache_dir
+        )
+    cached = _read_cache(path)
+    known = {row.get("id") for row in cached}
+    if fetcher is None:
+        if api_key is None:
+            raise ValueError("refresh_channel_videos needs a fetcher or an api_key")
+        fetcher = _http_fetcher(api_key)
+    fresh: list[dict] = []
+    offset = 0
+    while True:
+        page = [row for row in fetcher(_page_url(channel_id, offset)) if isinstance(row, dict)]
+        fresh.extend(page)
+        if len(page) < PAGE or any(row.get("id") in known for row in page):
+            break
+        offset += PAGE
+        _sleep(PAGE_SLEEP_S)
+    fresh_ids = {row.get("id") for row in fresh}
+    rows = fresh + [row for row in cached if row.get("id") not in fresh_ids]
+    _write_cache(path, rows)
+    return rows
+
+
 def _plan_talent(talent: dict, videos: list[dict]) -> dict:
     """Plan one talent from its raw listing via the shared catalog code."""
     eligible = filter_videos(videos)

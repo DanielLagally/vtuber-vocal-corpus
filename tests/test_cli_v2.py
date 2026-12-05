@@ -270,3 +270,67 @@ class TestAnalyse:
             ]
         )
         assert source.read_bytes() == before
+
+
+class TestBuildV2NewOnly:
+    """An update measures only the clips the v2 corpus does not have yet.
+    The audio behind earlier clips is archived away, so rebuilding them would
+    turn every one into a legacy record and lose its measurement."""
+
+    def _existing(self, project, ids):
+        v2 = project / "v2"
+        v2.mkdir()
+        rows = [dict(_rec(vid, "2020-01", 300.0), legacy=False, kept=True) for vid in ids]
+        (v2 / "alpha.json").write_text(json.dumps(rows), encoding="utf-8")
+
+    def _build(self, project):
+        cli.main(
+            [
+                "build-v2",
+                "--new-only",
+                "--measurements-dir", str(project / "measurements"),
+                "--out-dir", str(project / "v2"),
+                "--data-dir", str(project / "data"),
+                "--cache-dir", str(project / "cache"),
+            ]
+        )
+        return json.loads((project / "v2" / "alpha.json").read_text(encoding="utf-8"))
+
+    def test_keeps_measured_clips_and_adds_the_new_ones(self, project):
+        self._existing(project, ["v1", "v2", "v3", "v4", "v5"])
+        built = self._build(project)
+        by_id = {row["id"]: row for row in built}
+        assert sorted(by_id) == ["v1", "v2", "v3", "v4", "v5", "v6"]
+        assert all(by_id[vid].get("kept") for vid in ("v1", "v2", "v3", "v4", "v5"))
+        assert not by_id["v6"].get("kept")
+
+    def test_drops_clips_no_longer_in_the_measurement_file(self, project):
+        self._existing(project, ["v1", "gone"])
+        built = self._build(project)
+        assert "gone" not in {row["id"] for row in built}
+
+    def test_a_talent_without_a_v2_file_is_built_whole(self, project):
+        built = self._build(project)
+        assert len(built) == 6
+
+
+class TestBuildV2Exclusions:
+    """A stream left out by hand (held in another language) stays in the v1
+    measurement file, which is frozen, but never reaches the v2 corpus."""
+
+    def test_excluded_streams_are_left_out(self, project):
+        exclude = project / "excluded.json"
+        exclude.write_text(json.dumps({"v3": "held in English"}), encoding="utf-8")
+        cli.main(
+            [
+                "build-v2",
+                "--measurements-dir", str(project / "measurements"),
+                "--out-dir", str(project / "v2"),
+                "--data-dir", str(project / "data"),
+                "--cache-dir", str(project / "cache"),
+                "--exclude-file", str(exclude),
+            ]
+        )
+        built = json.loads((project / "v2" / "alpha.json").read_text(encoding="utf-8"))
+        assert "v3" not in {row["id"] for row in built}
+        assert len(built) == 5

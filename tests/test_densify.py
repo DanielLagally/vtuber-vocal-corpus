@@ -739,3 +739,86 @@ def test_run_densify_never_offloads_when_remote_not_configured(
 
     assert summary["ids"]["noremote001"] == "added"
     assert (tree["data_dir"] / "audio" / "noremote001.wav").exists()
+
+
+def _titled(video_id: str, month: str, title: str) -> dict:
+    return dict(_video(video_id, month), title=title)
+
+
+def test_candidate_ids_leaves_out_streams_marked_in_another_language() -> None:
+    """A Japanese profile must not be sampled from an English-only stream,
+    nor from one that mixes both."""
+    cached = [
+        _titled("enonly00001", "2026-11", "【EN】More FNAF!! | FNAF"),
+        _titled("mixed000001", "2026-11", "【EN&JP】Soul Chained 鎖に繋がれて"),
+        _titled("plainjp0001", "2026-11", "【雑談】最近の話!!"),
+    ]
+    buckets = densify.candidate_ids([], cached, target_n=3, language="ja")
+    assert [v["id"] for v in buckets["2026-11"]] == ["plainjp0001"]
+
+
+def test_candidate_ids_for_a_second_language_takes_only_streams_marked_in_it() -> None:
+    cached = [
+        _titled("enonly00001", "2026-11", "【EN】More FNAF!! | FNAF"),
+        _titled("mixed000001", "2026-11", "【EN&JP】Soul Chained"),
+        _titled("plainjp0001", "2026-11", "【雑談】最近の話!!"),
+    ]
+    buckets = densify.candidate_ids(
+        [], cached, target_n=3, language="en", marked_only=True
+    )
+    assert [v["id"] for v in buckets["2026-11"]] == ["enonly00001"]
+
+
+def test_candidate_ids_since_leaves_earlier_months_alone() -> None:
+    cached = [_video("old00000001", "2026-05"), _video("new00000001", "2026-10")]
+    buckets = densify.candidate_ids([], cached, target_n=3, since="2026-09")
+    assert list(buckets) == ["2026-10"]
+
+
+def test_run_densify_records_the_language_of_a_second_language_profile(
+    tmp_path: Path, source_wav: Path
+) -> None:
+    """A profile of a talent's second language says what it was spoken in,
+    so voice comparisons group it with that language, not the talent's own."""
+    cached = [_titled("enonly00001", "2026-11", "【EN】More FNAF!!")]
+    tree = _tree(tmp_path, [], cached)
+
+    densify.run_densify(
+        tree["data_dir"],
+        measurements_path=tree["measurements_path"],
+        video_cache_path=tree["video_cache_path"],
+        windows_path=tree["windows_path"],
+        stems_dir=tree["stems_dir"],
+        model_filename=MODEL_CKPT,
+        fetch_runner=_FakeFetch(source_wav),
+        isolate_runner=_FakeIsolate(),
+        language="en",
+        marked_only=True,
+    )
+
+    out = json.loads(tree["measurements_path"].read_text(encoding="utf-8"))
+    assert [r["language"] for r in out] == ["en"]
+
+
+def test_run_densify_spaces_out_its_fetches(tmp_path: Path, source_wav: Path) -> None:
+    """Back-to-back requests are what trips YouTube's bot check, so each
+    fetch after the first waits out a gap since the previous one began."""
+    cached = [_video("first000001", "2024-05"), _video("second00002", "2024-06")]
+    tree = _tree(tmp_path, [], cached)
+    pauses: list[float] = []
+
+    densify.run_densify(
+        tree["data_dir"],
+        measurements_path=tree["measurements_path"],
+        video_cache_path=tree["video_cache_path"],
+        windows_path=tree["windows_path"],
+        stems_dir=tree["stems_dir"],
+        model_filename=MODEL_CKPT,
+        fetch_runner=_FakeFetch(source_wav),
+        isolate_runner=_FakeIsolate(),
+        fetch_gap_s=(100.0, 100.0),
+        pause=pauses.append,
+    )
+
+    assert len(pauses) == 1
+    assert 99.0 < pauses[0] <= 100.0
