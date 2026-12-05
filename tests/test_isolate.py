@@ -6,7 +6,7 @@ audio; everything lives in tmp_path):
 
 1. ``vocals_path(src, out_dir)`` is exactly
    ``out_dir / f"{Path(src).stem}_(Vocals)_preset_vocal_balanced.wav"``
-   (audio-separator naming, lunalearn ``--ensemble_preset vocal_balanced``).
+   (audio-separator naming for ``--ensemble_preset vocal_balanced``).
 2. ``isolate_vocals(src, out_dir, *, model_filename=None, runner=None)``
    (legacy preset path, model_filename=None):
    a. creates ``out_dir`` if it does not exist yet,

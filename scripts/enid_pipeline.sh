@@ -111,7 +111,7 @@ for spec in "${SPECS[@]}"; do
 done
 # roster.json is gitignored (machine-local); refresh it here so site-data
 # never falls back to group=branch="Unknown" for every talent because a
-# stale/missing roster.json happened to be lying around on this machine.
+# stale/missing roster.json happened to be lying around locally.
 VV roster 2>&1 | grep -E "talents ->" || true
 VV site-data-v2 2>&1 | grep -oE "site data \([^)]*\)" | head -c 120; echo
 

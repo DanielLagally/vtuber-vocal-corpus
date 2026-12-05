@@ -22,7 +22,6 @@ from vvc import reliability
 from vvc.plausibility import DEFAULT_HIGH_SEMITONES as _PLAUSIBILITY_HIGH
 from vvc.plausibility import DEFAULT_LOW_SEMITONES as _PLAUSIBILITY_LOW
 from vvc.rescue import run_rescue
-from vvc.restore import DEFAULT_REMOTE as _RESTORE_REMOTE
 from vvc.retry import run_retry
 from vvc.roster import fetch_channels, filter_talents, write_roster
 from vvc.site_data import write_site_data
@@ -917,9 +916,12 @@ def _run_export(args) -> None:
 
 
 def _run_restore(args) -> dict:
-    """Replay each record's stored window, from the Drive archive or YouTube."""
+    """Replay each record's stored window, from the raw-audio archive or YouTube."""
     from vvc import restore
     from vvc.fetch import fetch_audio
+
+    if args.source == "archive" and not args.remote:
+        raise SystemExit("vvc restore --source archive needs --remote <rclone remote>")
 
     records: list[dict] = []
     for talent_records in _load_v1_by_talent(args.measurements_dir).values():
@@ -1472,7 +1474,7 @@ def main(argv: list[str] | None = None) -> None:
         "--offload-remote",
         default=None,
         help=(
-            "rclone remote (e.g. 'Google Drive:vanalysis-raw-audio') to "
+            "rclone remote (e.g. 'archive:raw-audio') to "
             "upload a QC-pass id's raw wav to, deleting it locally once "
             "confirmed uploaded; default None disables offload entirely "
             "(a QC-fail id's raw wav is never offloaded, regardless)"
@@ -1766,12 +1768,12 @@ def main(argv: list[str] | None = None) -> None:
     )
     rst.add_argument("--measurements-dir", type=Path, default=Path("data/measurements"))
     rst.add_argument("--data-dir", type=Path, default=Path("data"))
-    rst.add_argument("--remote", default=_RESTORE_REMOTE)
+    rst.add_argument("--remote", help="rclone remote of the raw-audio archive; needed with --source archive")
     rst.add_argument(
         "--source",
-        choices=["drive", "youtube"],
-        default="drive",
-        help="drive: cut from the archived raw fetch; youtube: fetch the clip's stretch afresh",
+        choices=["archive", "youtube"],
+        default="archive",
+        help="archive: cut from the archived raw fetch; youtube: fetch the clip's stretch afresh",
     )
     rst.add_argument("--limit", type=int, default=None)
     rst.add_argument("--dry-run", action="store_true")

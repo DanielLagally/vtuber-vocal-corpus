@@ -2,9 +2,9 @@
 # Keep the bgutil PO-token HTTP provider alive on :4416. yt-dlp (with the
 # bgutil plugin on PYTHONPATH) calls it to mint GVS PO tokens, which lets
 # fetch run WITHOUT YouTube cookies — no more cookie-rotation bot-checks
-# on long batch runs. See CLAUDE.md "PO-token provider".
+# on long batch runs. See reference/pipeline.md.
 #
-# One-time setup (already done on this machine):
+# One-time setup:
 #   git clone -b 1.3.2 https://github.com/Brainicism/bgutil-ytdlp-pot-provider ~/bgutil-ytdlp-pot-provider
 #   (cd ~/bgutil-ytdlp-pot-provider/server && deno install --entrypoint src/main.ts --allow-scripts)
 #   curl -sL <release>/bgutil-ytdlp-pot-provider.zip | (cd ~/.config/yt-dlp/plugins && unzip -)

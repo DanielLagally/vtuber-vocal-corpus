@@ -1,7 +1,7 @@
 """Restoring clips whose local audio is gone, from the archive or from YouTube.
 
 Roughly a quarter of measured clips no longer have local audio, and most of
-those are in the Drive archive as the original 15-minute fetch. Every record
+those are in the raw-audio archive as the original 15-minute fetch. Every record
 stores the window offsets that were cut from that file, so replaying them
 reproduces the exact clip the record was measured from.
 
@@ -31,9 +31,6 @@ from pathlib import Path
 
 from .fetch import _SECTION_END_S, _SECTION_START_S, BotCheckDetected
 from .metadata import SEGMENT_SEPARATOR
-
-DEFAULT_REMOTE = "Google Drive:vanalysis-raw-audio"
-
 
 def _default_runner(argv: list[str]) -> None:
     subprocess.run(argv, check=True, capture_output=True, timeout=1800)
@@ -170,7 +167,7 @@ def run_restore(
     plan: list[dict],
     data_dir: Path | str,
     *,
-    remote: str = DEFAULT_REMOTE,
+    remote: str,
     runner: Callable[[list[str]], object] | None = None,
     progress: Callable[[int, int], None] | None = None,
 ) -> dict:
@@ -225,7 +222,7 @@ def _default_lister(remote: str) -> str:
 
 
 def archive_ids(
-    *, remote: str = DEFAULT_REMOTE, lister: Callable[[str], str] | None = None
+    *, remote: str, lister: Callable[[str], str] | None = None
 ) -> set[str]:
     """Video ids present in the archive.
 

@@ -78,6 +78,12 @@ After each landing, push master to GitHub from the main checkout with
   transcripts, `.env`, or `data/` — except the tracked measurement files, which
   are un-ignored deliberately. No personal data in tracked files, commit
   messages, or PR text.
+- **Describe the project, not the setup it runs on.** Code, scripts, docs
+  and commit messages name no home paths, machines, storage accounts or
+  remotes, logged-in accounts, or other projects; scripts find the repository
+  relative to themselves, and remotes are arguments with no default.
+  `tests/test_public_repo.py` checks the tracked files; commit messages are
+  yours to keep clean. Unprofessional is reason enough, not only private.
 - **Do not put Cover audio in tests.**
 - **`data/` is organised, not pruned.** Relocate rather than delete.
 - **Failures are gaps, never zeros.** Nothing substitutes an invented value for

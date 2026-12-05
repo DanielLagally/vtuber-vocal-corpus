@@ -97,8 +97,8 @@ def test_densify_cli_threads_offload_remote_flag(tmp_path: Path, monkeypatch) ->
             "--video-cache",
             str(video_cache),
             "--offload-remote",
-            "Google Drive:vvc-raw-audio",
+            "archive:raw-audio",
         ]
     )
 
-    assert captured["offload_remote"] == "Google Drive:vvc-raw-audio"
+    assert captured["offload_remote"] == "archive:raw-audio"

@@ -49,7 +49,7 @@ number of clips.
 | `analyse` | Career trends and era tests |
 | `export` | Flat CSV tables of the corpus |
 | `archive-manifest` | Write `data/measurements/archive_manifest.tsv`: every clip's stream and time range |
-| `restore` | Recreate missing clips in `data/windows/` from the Drive archive or, with `--source youtube`, from YouTube |
+| `restore` | Recreate missing clips in `data/windows/` from the raw-audio archive (`--remote`) or, with `--source youtube`, from YouTube |
 
 ## Raw audio and how to get it back
 
@@ -57,7 +57,7 @@ All audio is a copy of public streams. Nothing in it is unique, so any of it can
 be deleted and fetched again, as long as the stream is still public.
 
 - **Raw fetch**: `data/audio/<id>.wav` is minutes 15:00–30:00 of the stream.
-  `densify --offload-remote` moves it to the Drive archive once its clip is
+  `densify --offload-remote` moves it to the archive remote once its clip is
   measured. It is needed only to choose a new window.
 - **Clip**: `data/windows/<clip>_raw90.wav` is the 90 seconds that were
   measured. Every record keeps the clip's offsets, so the same 90 seconds can

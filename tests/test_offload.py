@@ -1,4 +1,4 @@
-"""offload_raw_audio: upload a video's raw wav to Drive and delete the
+"""offload_raw_audio: upload a video's raw wav to the archive remote and delete the
 local copy — but ONLY after a confirmed-successful upload. Never delete
 without a confirmed-good upload; never invent an upload for a file that
 isn't there.
@@ -35,7 +35,7 @@ def test_offload_deletes_local_copy_after_successful_upload(tmp_path: Path) -> N
     _write_wav(raw_wav)
     runner = _FakeUploadRunner()
 
-    result = offload.offload_raw_audio("okid0000001", data_dir, runner=runner)
+    result = offload.offload_raw_audio("okid0000001", data_dir, remote="archive:raw-audio", runner=runner)
 
     assert result is True
     assert not raw_wav.exists()
@@ -48,7 +48,7 @@ def test_offload_keeps_local_copy_when_upload_fails(tmp_path: Path) -> None:
     _write_wav(raw_wav)
     runner = _FakeUploadRunner(fail=True)
 
-    result = offload.offload_raw_audio("failid00001", data_dir, runner=runner)
+    result = offload.offload_raw_audio("failid00001", data_dir, remote="archive:raw-audio", runner=runner)
 
     assert result is False
     assert raw_wav.exists()
@@ -58,7 +58,7 @@ def test_offload_is_a_noop_when_no_local_raw_audio(tmp_path: Path) -> None:
     data_dir = tmp_path / "data"
     runner = _FakeUploadRunner()
 
-    result = offload.offload_raw_audio("neveraudio1", data_dir, runner=runner)
+    result = offload.offload_raw_audio("neveraudio1", data_dir, remote="archive:raw-audio", runner=runner)
 
     assert result is False
     assert runner.calls == []

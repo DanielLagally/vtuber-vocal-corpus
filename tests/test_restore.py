@@ -1,7 +1,7 @@
 """Restoring clips whose local audio is gone, from the archive.
 
 Roughly a quarter of measured clips no longer have local audio; most of them
-are in the Drive archive as the original 15-minute fetch. Each record stores
+are in the raw-audio archive as the original 15-minute fetch. Each record stores
 the window offsets that were cut from it, so replaying those offsets
 reproduces the exact clip the record was measured from.
 
@@ -53,11 +53,11 @@ class TestPlan:
 
 class TestArchiveIds:
     def test_strips_the_extension_to_recover_video_ids(self):
-        got = restore.archive_ids(lister=lambda remote: "aaa.wav\nbbb.wav\n\n")
+        got = restore.archive_ids(remote="archive:raw-audio", lister=lambda remote: "aaa.wav\nbbb.wav\n\n")
         assert got == {"aaa", "bbb"}
 
     def test_an_empty_archive_is_not_an_error(self):
-        assert restore.archive_ids(lister=lambda remote: "") == set()
+        assert restore.archive_ids(remote="archive:raw-audio", lister=lambda remote: "") == set()
 
 
 class TestRun:
@@ -80,6 +80,7 @@ class TestRun:
             [{"id": "aaa", "start_s": 690.0, "end_s": 780.0}],
             tmp_path,
             runner=self._runner(calls),
+            remote="archive:raw-audio",
         )
         assert (tmp_path / "windows" / "aaa_raw90.wav").is_file()
         assert not (tmp_path / "restore_tmp" / "aaa.wav").exists()
@@ -91,6 +92,7 @@ class TestRun:
             [{"id": "aaa", "start_s": 690.0, "end_s": 780.0}],
             tmp_path,
             runner=self._runner(calls),
+            remote="archive:raw-audio",
         )
         ffmpeg = next(c for c in calls if c[0] == "ffmpeg")
         assert "690.0" in ffmpeg and "780.0" in ffmpeg
@@ -102,6 +104,7 @@ class TestRun:
             [{"id": "aaa", "start_s": 0.0, "end_s": 90.0}],
             tmp_path,
             runner=self._runner(calls, fail_download=True),
+            remote="archive:raw-audio",
         )
         assert summary["restored"] == 0
         assert summary["failed"] == 1
@@ -117,6 +120,7 @@ class TestRun:
             [{"id": "aaa", "start_s": 0.0, "end_s": 90.0}],
             tmp_path,
             runner=self._runner(calls),
+            remote="archive:raw-audio",
         )
         assert target.read_bytes() == b"ORIGINAL"
         assert summary["skipped_existing"] == 1

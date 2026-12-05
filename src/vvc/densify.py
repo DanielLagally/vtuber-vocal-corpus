@@ -43,7 +43,7 @@ dedicated single-worker executor so GPU work is always serialized.
 
 ``offload_remote`` (default None, disabled — today's callers see zero
 behavior change) opts into uploading a QC-passing id's raw wav to
-Google Drive via rclone and deleting the local copy once it's written
+an rclone remote and deleting the local copy once it's written
 (see offload.py). A QC-failing id's raw wav is never offloaded here —
 it stays local for retry/rescue, which this function does not run.
 """
