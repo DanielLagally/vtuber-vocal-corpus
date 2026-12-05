@@ -1,5 +1,5 @@
 window.SITE_DATA_V2 = {
-  "generated_at": "2026-12-05T04:23:10+00:00",
+  "generated_at": "2026-12-05T12:52:15+00:00",
   "families": [
     {
       "key": "pitch_level",
@@ -251,8 +251,8 @@ window.SITE_DATA_V2 = {
     "formant_dispersion_hz"
   ],
   "highlights": {
-    "min_clips": 20,
-    "min_months": 6,
+    "min_clips": 8,
+    "min_months": 4,
     "sections": [
       {
         "key": "pitch",
@@ -295,439 +295,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Usada Pekora",
             "value": 415.85443115234375,
-            "delta": 6.180492829609655,
+            "delta": 6.092484759911229,
             "too_close": false
           },
           {
             "name": "FUWAMOCO",
             "value": 407.8222198486328,
-            "delta": 5.842834150293758,
+            "delta": 5.754826080595332,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 394.34849548339844,
-            "delta": 5.261203234405202,
+            "delta": 5.173195164706777,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 394.17581939697266,
-            "delta": 5.253620900685948,
+            "delta": 5.165612830987522,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 374.73863220214844,
-            "delta": 4.378166143624979,
+            "delta": 4.290158073926555,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 370.7145538330078,
-            "delta": 4.191254630199916,
+            "delta": 4.103246560501489,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 368.70408630371094,
-            "delta": 4.097110440980005,
+            "delta": 4.00910237128158,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 367.0956153869629,
-            "delta": 4.021420166921766,
+            "delta": 3.93341209722334,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 347.7482147216797,
+            "delta": 2.9960588013385343,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 346.7001953125,
-            "delta": 3.031813363463229,
+            "delta": 2.943805293764802,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 344.47264862060547,
-            "delta": 2.920222809387398,
+            "delta": 2.832214739688971,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 338.062801361084,
-            "delta": 2.5950449134992115,
+            "delta": 2.507036843800787,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 335.9167785644531,
-            "delta": 2.4847958673225383,
+            "delta": 2.3967877976241123,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 335.86498260498047,
-            "delta": 2.4821262226848315,
+            "delta": 2.394118152986403,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 331.4590759277344,
-            "delta": 2.2535186550584636,
+            "delta": 2.1655105853600403,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 329.2991828918457,
-            "delta": 2.1403367573080123,
+            "delta": 2.052328687609584,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 325.20067596435547,
+            "delta": 1.8355045769611378,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 314.28206634521484,
-            "delta": 1.3322689841272528,
+            "delta": 1.244260914428827,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 313.1463432312012,
-            "delta": 1.2695939556223517,
+            "delta": 1.1815858859239285,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 312.90989685058594,
-            "delta": 1.2565170459725392,
+            "delta": 1.168508976274117,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 311.0641632080078,
-            "delta": 1.1540959213786757,
+            "delta": 1.0660878516802508,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 310.9845428466797,
-            "delta": 1.1496640664470164,
+            "delta": 1.0616559967485917,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 310.0820541381836,
-            "delta": 1.0993499684627794,
+            "delta": 1.0113418987643552,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 305.2950744628906,
-            "delta": 0.8300013369141892,
+            "delta": 0.7419932672157624,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 304.37998962402344,
+            "delta": 0.6900237078944278,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 304.05701065063477,
-            "delta": 0.759651822128908,
+            "delta": 0.6716437524304814,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 303.9511413574219,
-            "delta": 0.7536228066820645,
+            "delta": 0.6656147369836372,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 301.5175323486328,
-            "delta": 0.6144522880506806,
+            "delta": 0.5264442183522553,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 301.2618713378906,
-            "delta": 0.599766680989479,
+            "delta": 0.5117586112910525,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 299.9272270202637,
-            "delta": 0.5228995026510845,
+            "delta": 0.4348914329526587,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 298.850830078125,
-            "delta": 0.4606561715272826,
+            "delta": 0.3726481018288569,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 297.02252197265625,
-            "delta": 0.35441751640351055,
+            "delta": 0.266409446705087,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 296.3059616088867,
+            "delta": 0.22459334188571142,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 296.2137756347656,
-            "delta": 0.3072144012112874,
+            "delta": 0.21920633151286095,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 295.5139389038086,
-            "delta": 0.26626375068183505,
+            "delta": 0.17825568098340958,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 294.9450378417969,
-            "delta": 0.23290322157958815,
+            "delta": 0.14489515188116125,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 294.5305480957031,
-            "delta": 0.20855687384927052,
+            "delta": 0.1205488041508452,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 294.0946044921875,
-            "delta": 0.1829133706944698,
+            "delta": 0.0949053009960445,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 292.5401916503906,
-            "delta": 0.0911677479090569,
+            "delta": 0.003159678210633627,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 292.4334182739258,
-            "delta": 0.08484781470911584,
+            "delta": -0.0031602549893114075,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 291.0037078857422,
-            "delta": 0.0,
+            "delta": -0.08800806969842634,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 287.60636138916016,
-            "delta": -0.20330339325318197,
+            "delta": -0.29131146295160804,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 287.48038482666016,
-            "delta": -0.21088815917964343,
+            "delta": -0.29889622887806944,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 285.6065368652344,
-            "delta": -0.32410243198569666,
+            "delta": -0.41211050168412355,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 284.4217758178711,
+            "delta": -0.4840754049373005,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 282.06719970703125,
-            "delta": -0.5399834919413979,
+            "delta": -0.6279915616398237,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 276.7361145019531,
-            "delta": -0.8703192651771348,
+            "delta": -0.958327334875561,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 275.1282730102539,
-            "delta": -0.9711975923476012,
+            "delta": -1.059205662046028,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 274.18871307373047,
-            "delta": -1.0304202190157339,
+            "delta": -1.1184282887141594,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 273.1757392883301,
-            "delta": -1.094498063405823,
+            "delta": -1.1825061331042503,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 272.89324951171875,
-            "delta": -1.1124099380385033,
+            "delta": -1.2004180077369302,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 272.4882507324219,
-            "delta": -1.138122134184436,
+            "delta": -1.226130203882862,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 272.3498229980469,
-            "delta": -1.1469192731435762,
+            "delta": -1.2349273428420022,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 269.2835121154785,
-            "delta": -1.3429396497903725,
+            "delta": -1.4309477194887994,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 269.05141830444336,
-            "delta": -1.357867484134089,
+            "delta": -1.445875553832514,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 268.8975257873535,
-            "delta": -1.3677726610352217,
+            "delta": -1.4557807307336472,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 268.6944808959961,
-            "delta": -1.3808501711823928,
+            "delta": -1.4688582408808193,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 265.5650329589844,
-            "delta": -1.58366803954854,
+            "delta": -1.6716761092469654,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 265.11268615722656,
-            "delta": -1.6131819364635613,
+            "delta": -1.7011900061619878,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 264.32855224609375,
-            "delta": -1.664463182430191,
+            "delta": -1.7524712521286165,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 263.37220764160156,
-            "delta": -1.727213069502386,
+            "delta": -1.8152211392008115,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 262.7536926269531,
-            "delta": -1.76791795576502,
+            "delta": -1.8559260254634462,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 258.770263671875,
-            "delta": -2.0323883360517936,
+            "delta": -2.1203964057502183,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 257.78560638427734,
-            "delta": -2.0983898815365727,
+            "delta": -2.186397951234999,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 254.71453094482422,
-            "delta": -2.305875250626695,
+            "delta": -2.3938833203251213,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 254.5976104736328,
-            "delta": -2.3138238812543324,
+            "delta": -2.401831950952758,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 248.85219192504883,
-            "delta": -2.708981293506102,
+            "delta": -2.7969893632045273,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 247.04131317138672,
-            "delta": -2.8354225096368797,
+            "delta": -2.923430579335305,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 245.74513244628906,
-            "delta": -2.9264963368514945,
+            "delta": -3.0145044065499214,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 245.34730529785156,
-            "delta": -2.954545315118789,
+            "delta": -3.0425533848172144,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 243.17848205566406,
-            "delta": -3.1082635182787763,
+            "delta": -3.196271587977202,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 239.22188568115234,
-            "delta": -3.3922578277332107,
+            "delta": -3.4802658974316367,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 236.37828063964844,
-            "delta": -3.5992806541335316,
+            "delta": -3.6872887238319585,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 233.0504913330078,
-            "delta": -3.8447397742600744,
+            "delta": -3.9327478439585004,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 227.65859603881836,
-            "delta": -4.249987215877285,
+            "delta": -4.337995285575712,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 223.24346923828125,
-            "delta": -4.5890347713140365,
+            "delta": -4.677042841012464,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 213.58196258544922,
-            "delta": -5.354972662864674,
+            "delta": -5.442980732563101,
             "too_close": false
           },
           {
             "name": "Ouro Kronii",
             "value": 213.3379898071289,
-            "delta": -5.374759699028532,
+            "delta": -5.462767768726958,
             "too_close": true
           }
         ]
@@ -743,439 +773,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Ouro Kronii",
             "value": 213.3379898071289,
-            "delta": -5.374759699028532,
+            "delta": -5.462767768726958,
             "too_close": false
           },
           {
             "name": "Takane Lui",
             "value": 213.58196258544922,
-            "delta": -5.354972662864674,
+            "delta": -5.442980732563101,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 223.24346923828125,
-            "delta": -4.5890347713140365,
+            "delta": -4.677042841012464,
             "too_close": false
           },
           {
             "name": "Hiodoshi Ao",
             "value": 227.65859603881836,
-            "delta": -4.249987215877285,
+            "delta": -4.337995285575712,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 233.0504913330078,
-            "delta": -3.8447397742600744,
+            "delta": -3.9327478439585004,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 236.37828063964844,
-            "delta": -3.5992806541335316,
+            "delta": -3.6872887238319585,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 239.22188568115234,
-            "delta": -3.3922578277332107,
+            "delta": -3.4802658974316367,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 243.17848205566406,
-            "delta": -3.1082635182787763,
+            "delta": -3.196271587977202,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 245.34730529785156,
-            "delta": -2.954545315118789,
+            "delta": -3.0425533848172144,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 245.74513244628906,
-            "delta": -2.9264963368514945,
+            "delta": -3.0145044065499214,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 247.04131317138672,
-            "delta": -2.8354225096368797,
+            "delta": -2.923430579335305,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 248.85219192504883,
-            "delta": -2.708981293506102,
+            "delta": -2.7969893632045273,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 254.5976104736328,
-            "delta": -2.3138238812543324,
+            "delta": -2.401831950952758,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 254.71453094482422,
-            "delta": -2.305875250626695,
+            "delta": -2.3938833203251213,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 257.78560638427734,
-            "delta": -2.0983898815365727,
+            "delta": -2.186397951234999,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 258.770263671875,
-            "delta": -2.0323883360517936,
+            "delta": -2.1203964057502183,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 262.7536926269531,
-            "delta": -1.76791795576502,
+            "delta": -1.8559260254634462,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 263.37220764160156,
-            "delta": -1.727213069502386,
+            "delta": -1.8152211392008115,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 264.32855224609375,
-            "delta": -1.664463182430191,
+            "delta": -1.7524712521286165,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 265.11268615722656,
-            "delta": -1.6131819364635613,
+            "delta": -1.7011900061619878,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 265.5650329589844,
-            "delta": -1.58366803954854,
+            "delta": -1.6716761092469654,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 268.6944808959961,
-            "delta": -1.3808501711823928,
+            "delta": -1.4688582408808193,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 268.8975257873535,
-            "delta": -1.3677726610352217,
+            "delta": -1.4557807307336472,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 269.05141830444336,
-            "delta": -1.357867484134089,
+            "delta": -1.445875553832514,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 269.2835121154785,
-            "delta": -1.3429396497903725,
+            "delta": -1.4309477194887994,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 272.3498229980469,
-            "delta": -1.1469192731435762,
+            "delta": -1.2349273428420022,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 272.4882507324219,
-            "delta": -1.138122134184436,
+            "delta": -1.226130203882862,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 272.89324951171875,
-            "delta": -1.1124099380385033,
+            "delta": -1.2004180077369302,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 273.1757392883301,
-            "delta": -1.094498063405823,
+            "delta": -1.1825061331042503,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 274.18871307373047,
-            "delta": -1.0304202190157339,
+            "delta": -1.1184282887141594,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 275.1282730102539,
-            "delta": -0.9711975923476012,
+            "delta": -1.059205662046028,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 276.7361145019531,
-            "delta": -0.8703192651771348,
+            "delta": -0.958327334875561,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 282.06719970703125,
-            "delta": -0.5399834919413979,
+            "delta": -0.6279915616398237,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 284.4217758178711,
+            "delta": -0.4840754049373005,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 285.6065368652344,
-            "delta": -0.32410243198569666,
+            "delta": -0.41211050168412355,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 287.48038482666016,
-            "delta": -0.21088815917964343,
+            "delta": -0.29889622887806944,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 287.60636138916016,
-            "delta": -0.20330339325318197,
+            "delta": -0.29131146295160804,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 291.0037078857422,
-            "delta": 0.0,
+            "delta": -0.08800806969842634,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 292.4334182739258,
-            "delta": 0.08484781470911584,
+            "delta": -0.0031602549893114075,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 292.5401916503906,
-            "delta": 0.0911677479090569,
+            "delta": 0.003159678210633627,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 294.0946044921875,
-            "delta": 0.1829133706944698,
+            "delta": 0.0949053009960445,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 294.5305480957031,
-            "delta": 0.20855687384927052,
+            "delta": 0.1205488041508452,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 294.9450378417969,
-            "delta": 0.23290322157958815,
+            "delta": 0.14489515188116125,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 295.5139389038086,
-            "delta": 0.26626375068183505,
+            "delta": 0.17825568098340958,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 296.2137756347656,
-            "delta": 0.3072144012112874,
+            "delta": 0.21920633151286095,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 296.3059616088867,
+            "delta": 0.22459334188571142,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 297.02252197265625,
-            "delta": 0.35441751640351055,
+            "delta": 0.266409446705087,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 298.850830078125,
-            "delta": 0.4606561715272826,
+            "delta": 0.3726481018288569,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 299.9272270202637,
-            "delta": 0.5228995026510845,
+            "delta": 0.4348914329526587,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 301.2618713378906,
-            "delta": 0.599766680989479,
+            "delta": 0.5117586112910525,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 301.5175323486328,
-            "delta": 0.6144522880506806,
+            "delta": 0.5264442183522553,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 303.9511413574219,
-            "delta": 0.7536228066820645,
+            "delta": 0.6656147369836372,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 304.05701065063477,
-            "delta": 0.759651822128908,
+            "delta": 0.6716437524304814,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 304.37998962402344,
+            "delta": 0.6900237078944278,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 305.2950744628906,
-            "delta": 0.8300013369141892,
+            "delta": 0.7419932672157624,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 310.0820541381836,
-            "delta": 1.0993499684627794,
+            "delta": 1.0113418987643552,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 310.9845428466797,
-            "delta": 1.1496640664470164,
+            "delta": 1.0616559967485917,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 311.0641632080078,
-            "delta": 1.1540959213786757,
+            "delta": 1.0660878516802508,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 312.90989685058594,
-            "delta": 1.2565170459725392,
+            "delta": 1.168508976274117,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 313.1463432312012,
-            "delta": 1.2695939556223517,
+            "delta": 1.1815858859239285,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 314.28206634521484,
-            "delta": 1.3322689841272528,
+            "delta": 1.244260914428827,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 325.20067596435547,
+            "delta": 1.8355045769611378,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 329.2991828918457,
-            "delta": 2.1403367573080123,
+            "delta": 2.052328687609584,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 331.4590759277344,
-            "delta": 2.2535186550584636,
+            "delta": 2.1655105853600403,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 335.86498260498047,
-            "delta": 2.4821262226848315,
+            "delta": 2.394118152986403,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 335.9167785644531,
-            "delta": 2.4847958673225383,
+            "delta": 2.3967877976241123,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 338.062801361084,
-            "delta": 2.5950449134992115,
+            "delta": 2.507036843800787,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 344.47264862060547,
-            "delta": 2.920222809387398,
+            "delta": 2.832214739688971,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 346.7001953125,
-            "delta": 3.031813363463229,
+            "delta": 2.943805293764802,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 347.7482147216797,
+            "delta": 2.9960588013385343,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 367.0956153869629,
-            "delta": 4.021420166921766,
+            "delta": 3.93341209722334,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 368.70408630371094,
-            "delta": 4.097110440980005,
+            "delta": 4.00910237128158,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 370.7145538330078,
-            "delta": 4.191254630199916,
+            "delta": 4.103246560501489,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 374.73863220214844,
-            "delta": 4.378166143624979,
+            "delta": 4.290158073926555,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 394.17581939697266,
-            "delta": 5.253620900685948,
+            "delta": 5.165612830987522,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 394.34849548339844,
-            "delta": 5.261203234405202,
+            "delta": 5.173195164706777,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 407.8222198486328,
-            "delta": 5.842834150293758,
+            "delta": 5.754826080595332,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 415.85443115234375,
-            "delta": 6.180492829609655,
+            "delta": 6.092484759911229,
             "too_close": true
           }
         ]
@@ -1191,439 +1251,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Otonose Kanade",
             "value": 9.5412183558687,
-            "delta": 2.1930078126902046,
+            "delta": 2.163175794217711,
             "too_close": false
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 9.377920830629202,
+            "delta": 1.9998782689782129,
+            "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 9.192387936228123,
-            "delta": 1.8441773930496268,
+            "delta": 1.8143453745771332,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 9.18733592929108,
-            "delta": 1.8391253861125847,
+            "delta": 1.809293367640091,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 9.021550976421784,
-            "delta": 1.673340433243288,
+            "delta": 1.6435084147707943,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 8.72876944793335,
-            "delta": 1.3805589047548548,
+            "delta": 1.3507268862823611,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 8.615041875727403,
-            "delta": 1.2668313325489073,
+            "delta": 1.2369993140764137,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 8.43794609313833,
-            "delta": 1.0897355499598333,
+            "delta": 1.0599035314873397,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 8.433812383464847,
-            "delta": 1.0856018402863512,
+            "delta": 1.0557698218138576,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 8.267261098994137,
-            "delta": 0.919050555815641,
+            "delta": 0.8892185373431474,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 8.259132502628187,
-            "delta": 0.9109219594496913,
+            "delta": 0.8810899409771977,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 8.248914305966213,
-            "delta": 0.9007037627877175,
+            "delta": 0.8708717443152239,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 8.234479894346066,
-            "delta": 0.8862693511675701,
+            "delta": 0.8564373326950765,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 8.219434557366924,
-            "delta": 0.871224014188428,
+            "delta": 0.8413919957159344,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 8.209841754472201,
-            "delta": 0.8616312112937052,
+            "delta": 0.8317991928212116,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 8.18728298984373,
-            "delta": 0.8390724466652344,
+            "delta": 0.8092404281927408,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 8.138485255416983,
-            "delta": 0.790274712238487,
+            "delta": 0.7604426937659934,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 8.023076357316576,
+            "delta": 0.6450337956655865,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 7.995760556632746,
+            "delta": 0.6177179949817564,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 7.984615386839746,
-            "delta": 0.6364048436612499,
+            "delta": 0.6065728251887563,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 7.9100082709477855,
-            "delta": 0.5617977277692896,
+            "delta": 0.531965709296796,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 7.854920711512602,
-            "delta": 0.5067101683341058,
+            "delta": 0.47687814986161214,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 7.779088081276333,
-            "delta": 0.43087753809783713,
+            "delta": 0.4010455196253435,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 7.777228257513531,
-            "delta": 0.42901771433503555,
+            "delta": 0.39918569586254193,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 7.76542355504442,
-            "delta": 0.4172130118659245,
+            "delta": 0.3873809933934309,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 7.761138268034329,
-            "delta": 0.41292772485583296,
+            "delta": 0.38309570638333934,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 7.751822274294353,
-            "delta": 0.40361173111585735,
+            "delta": 0.37377971264336374,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 7.740880588873313,
+            "delta": 0.36283802722232394,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 7.736686316505622,
-            "delta": 0.38847577332712646,
+            "delta": 0.35864375485463285,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 7.720377894957222,
-            "delta": 0.3721673517787263,
+            "delta": 0.34233533330623267,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 7.686544214052718,
-            "delta": 0.3383336708742224,
+            "delta": 0.3085016524017288,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 7.685135042778173,
-            "delta": 0.33692449959967696,
+            "delta": 0.30709248112718335,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 7.671895934655964,
-            "delta": 0.32368539147746844,
+            "delta": 0.2938533730049748,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 7.566563921436028,
-            "delta": 0.21835337825753243,
+            "delta": 0.1885213597850388,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 7.529792971107545,
-            "delta": 0.18158242792904922,
+            "delta": 0.1517504094565556,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 7.500214667805123,
-            "delta": 0.15200412462662705,
+            "delta": 0.12217210615413343,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 7.438890299033583,
-            "delta": 0.0906797558550867,
+            "delta": 0.06084773738259308,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 7.4274868923245005,
-            "delta": 0.07927634914600468,
+            "delta": 0.04944433067351106,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 7.379457157292816,
-            "delta": 0.031246614114319726,
+            "delta": 0.0014145956418261108,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 7.376627966009163,
-            "delta": 0.028417422830667505,
+            "delta": -0.0014145956418261108,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 7.348210543178496,
-            "delta": 0.0,
+            "delta": -0.029832018472493615,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 7.32269833200221,
-            "delta": -0.025512211176286215,
+            "delta": -0.05534422964877983,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 7.225788588769552,
-            "delta": -0.12242195440894399,
+            "delta": -0.1522539728814376,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 7.208650675774894,
-            "delta": -0.1395598674036016,
+            "delta": -0.16939188587609522,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 7.198423574667224,
-            "delta": -0.14978696851127182,
+            "delta": -0.17961898698376544,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 7.057506920035632,
-            "delta": -0.29070362314286413,
+            "delta": -0.32053564161535775,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 7.053360682149277,
-            "delta": -0.29484986102921873,
+            "delta": -0.32468187950171234,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 6.915123819374099,
-            "delta": -0.43308672380439717,
+            "delta": -0.4629187422768908,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 6.899442669979431,
-            "delta": -0.4487678731990652,
+            "delta": -0.4785998916715588,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 6.859032259210895,
-            "delta": -0.48917828396760044,
+            "delta": -0.519010302440094,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 6.829901204160025,
-            "delta": -0.5183093390184705,
+            "delta": -0.5481413574909642,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 6.821608622882394,
-            "delta": -0.5266019202961019,
+            "delta": -0.5564339387685955,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 6.793350401399028,
-            "delta": -0.5548601417794679,
+            "delta": -0.5846921602519615,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 6.599827254083676,
-            "delta": -0.7483832890948197,
+            "delta": -0.7782153075673133,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 6.47501038576031,
-            "delta": -0.8732001574181858,
+            "delta": -0.9030321758906794,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 6.455861195384223,
-            "delta": -0.8923493477942728,
+            "delta": -0.9221813662667664,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 6.3591419590180545,
-            "delta": -0.9890685841604414,
+            "delta": -1.018900602632935,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 6.358596402503036,
-            "delta": -0.9896141406754602,
+            "delta": -1.0194461591479538,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 6.3395116066973385,
-            "delta": -1.0086989364811574,
+            "delta": -1.038530954953651,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 6.256939348375155,
-            "delta": -1.0912711948033404,
+            "delta": -1.121103213275834,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 6.231857575616731,
-            "delta": -1.116352967561765,
+            "delta": -1.1461849860342586,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 6.211750294853793,
-            "delta": -1.1364602483247026,
+            "delta": -1.1662922667971962,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 6.187305186702642,
-            "delta": -1.1609053564758538,
+            "delta": -1.1907373749483474,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 6.11310410383771,
-            "delta": -1.235106439340786,
+            "delta": -1.2649384578132796,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 6.077406594977861,
+            "delta": -1.3006359666731289,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 6.0494578968764765,
-            "delta": -1.2987526463020194,
+            "delta": -1.328584664774513,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 6.033080188786401,
-            "delta": -1.3151303543920951,
+            "delta": -1.3449623728645888,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 5.993626700990901,
-            "delta": -1.354583842187595,
+            "delta": -1.3844158606600887,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 5.87633474231343,
-            "delta": -1.4718758008650656,
+            "delta": -1.5017078193375593,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 5.858258606576024,
-            "delta": -1.4899519366024716,
+            "delta": -1.5197839550749652,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 5.84378260180803,
-            "delta": -1.5044279413704658,
+            "delta": -1.5342599598429594,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 5.841089362248369,
-            "delta": -1.5071211809301266,
+            "delta": -1.5369531994026202,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 5.614153675935933,
-            "delta": -1.734056867242563,
+            "delta": -1.7638888857150565,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 5.606587119498937,
-            "delta": -1.7416234236795587,
+            "delta": -1.7714554421520523,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 5.462282536723466,
-            "delta": -1.8859280064550301,
+            "delta": -1.9157600249275237,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 5.358455910194881,
-            "delta": -1.9897546329836144,
+            "delta": -2.019586651456108,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 5.282850870584145,
-            "delta": -2.065359672594351,
+            "delta": -2.0951916910668444,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 4.984075074092781,
-            "delta": -2.3641354690857153,
+            "delta": -2.393967487558209,
             "too_close": true
           }
         ]
@@ -1639,439 +1729,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Mori Calliope",
             "value": 4.984075074092781,
-            "delta": -2.3641354690857153,
+            "delta": -2.393967487558209,
             "too_close": false
           },
           {
             "name": "Kobo Kanaeru",
             "value": 5.282850870584145,
-            "delta": -2.065359672594351,
+            "delta": -2.0951916910668444,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 5.358455910194881,
-            "delta": -1.9897546329836144,
+            "delta": -2.019586651456108,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 5.462282536723466,
-            "delta": -1.8859280064550301,
+            "delta": -1.9157600249275237,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 5.606587119498937,
-            "delta": -1.7416234236795587,
+            "delta": -1.7714554421520523,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 5.614153675935933,
-            "delta": -1.734056867242563,
+            "delta": -1.7638888857150565,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 5.841089362248369,
-            "delta": -1.5071211809301266,
+            "delta": -1.5369531994026202,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 5.84378260180803,
-            "delta": -1.5044279413704658,
+            "delta": -1.5342599598429594,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 5.858258606576024,
-            "delta": -1.4899519366024716,
+            "delta": -1.5197839550749652,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 5.87633474231343,
-            "delta": -1.4718758008650656,
+            "delta": -1.5017078193375593,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 5.993626700990901,
-            "delta": -1.354583842187595,
+            "delta": -1.3844158606600887,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 6.033080188786401,
-            "delta": -1.3151303543920951,
+            "delta": -1.3449623728645888,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 6.0494578968764765,
-            "delta": -1.2987526463020194,
+            "delta": -1.328584664774513,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 6.077406594977861,
+            "delta": -1.3006359666731289,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 6.11310410383771,
-            "delta": -1.235106439340786,
+            "delta": -1.2649384578132796,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 6.187305186702642,
-            "delta": -1.1609053564758538,
+            "delta": -1.1907373749483474,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 6.211750294853793,
-            "delta": -1.1364602483247026,
+            "delta": -1.1662922667971962,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 6.231857575616731,
-            "delta": -1.116352967561765,
+            "delta": -1.1461849860342586,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 6.256939348375155,
-            "delta": -1.0912711948033404,
+            "delta": -1.121103213275834,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 6.3395116066973385,
-            "delta": -1.0086989364811574,
+            "delta": -1.038530954953651,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 6.358596402503036,
-            "delta": -0.9896141406754602,
+            "delta": -1.0194461591479538,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 6.3591419590180545,
-            "delta": -0.9890685841604414,
+            "delta": -1.018900602632935,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 6.455861195384223,
-            "delta": -0.8923493477942728,
+            "delta": -0.9221813662667664,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 6.47501038576031,
-            "delta": -0.8732001574181858,
+            "delta": -0.9030321758906794,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 6.599827254083676,
-            "delta": -0.7483832890948197,
+            "delta": -0.7782153075673133,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 6.793350401399028,
-            "delta": -0.5548601417794679,
+            "delta": -0.5846921602519615,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 6.821608622882394,
-            "delta": -0.5266019202961019,
+            "delta": -0.5564339387685955,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 6.829901204160025,
-            "delta": -0.5183093390184705,
+            "delta": -0.5481413574909642,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 6.859032259210895,
-            "delta": -0.48917828396760044,
+            "delta": -0.519010302440094,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 6.899442669979431,
-            "delta": -0.4487678731990652,
+            "delta": -0.4785998916715588,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 6.915123819374099,
-            "delta": -0.43308672380439717,
+            "delta": -0.4629187422768908,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 7.053360682149277,
-            "delta": -0.29484986102921873,
+            "delta": -0.32468187950171234,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 7.057506920035632,
-            "delta": -0.29070362314286413,
+            "delta": -0.32053564161535775,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 7.198423574667224,
-            "delta": -0.14978696851127182,
+            "delta": -0.17961898698376544,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 7.208650675774894,
-            "delta": -0.1395598674036016,
+            "delta": -0.16939188587609522,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 7.225788588769552,
-            "delta": -0.12242195440894399,
+            "delta": -0.1522539728814376,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 7.32269833200221,
-            "delta": -0.025512211176286215,
+            "delta": -0.05534422964877983,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 7.348210543178496,
-            "delta": 0.0,
+            "delta": -0.029832018472493615,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 7.376627966009163,
-            "delta": 0.028417422830667505,
+            "delta": -0.0014145956418261108,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 7.379457157292816,
-            "delta": 0.031246614114319726,
+            "delta": 0.0014145956418261108,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 7.4274868923245005,
-            "delta": 0.07927634914600468,
+            "delta": 0.04944433067351106,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 7.438890299033583,
-            "delta": 0.0906797558550867,
+            "delta": 0.06084773738259308,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 7.500214667805123,
-            "delta": 0.15200412462662705,
+            "delta": 0.12217210615413343,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 7.529792971107545,
-            "delta": 0.18158242792904922,
+            "delta": 0.1517504094565556,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 7.566563921436028,
-            "delta": 0.21835337825753243,
+            "delta": 0.1885213597850388,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 7.671895934655964,
-            "delta": 0.32368539147746844,
+            "delta": 0.2938533730049748,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 7.685135042778173,
-            "delta": 0.33692449959967696,
+            "delta": 0.30709248112718335,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 7.686544214052718,
-            "delta": 0.3383336708742224,
+            "delta": 0.3085016524017288,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 7.720377894957222,
-            "delta": 0.3721673517787263,
+            "delta": 0.34233533330623267,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 7.736686316505622,
-            "delta": 0.38847577332712646,
+            "delta": 0.35864375485463285,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 7.740880588873313,
+            "delta": 0.36283802722232394,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 7.751822274294353,
-            "delta": 0.40361173111585735,
+            "delta": 0.37377971264336374,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 7.761138268034329,
-            "delta": 0.41292772485583296,
+            "delta": 0.38309570638333934,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 7.76542355504442,
-            "delta": 0.4172130118659245,
+            "delta": 0.3873809933934309,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 7.777228257513531,
-            "delta": 0.42901771433503555,
+            "delta": 0.39918569586254193,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 7.779088081276333,
-            "delta": 0.43087753809783713,
+            "delta": 0.4010455196253435,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 7.854920711512602,
-            "delta": 0.5067101683341058,
+            "delta": 0.47687814986161214,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 7.9100082709477855,
-            "delta": 0.5617977277692896,
+            "delta": 0.531965709296796,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 7.984615386839746,
-            "delta": 0.6364048436612499,
+            "delta": 0.6065728251887563,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 7.995760556632746,
+            "delta": 0.6177179949817564,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 8.023076357316576,
+            "delta": 0.6450337956655865,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 8.138485255416983,
-            "delta": 0.790274712238487,
+            "delta": 0.7604426937659934,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 8.18728298984373,
-            "delta": 0.8390724466652344,
+            "delta": 0.8092404281927408,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 8.209841754472201,
-            "delta": 0.8616312112937052,
+            "delta": 0.8317991928212116,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 8.219434557366924,
-            "delta": 0.871224014188428,
+            "delta": 0.8413919957159344,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 8.234479894346066,
-            "delta": 0.8862693511675701,
+            "delta": 0.8564373326950765,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 8.248914305966213,
-            "delta": 0.9007037627877175,
+            "delta": 0.8708717443152239,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 8.259132502628187,
-            "delta": 0.9109219594496913,
+            "delta": 0.8810899409771977,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 8.267261098994137,
-            "delta": 0.919050555815641,
+            "delta": 0.8892185373431474,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 8.433812383464847,
-            "delta": 1.0856018402863512,
+            "delta": 1.0557698218138576,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 8.43794609313833,
-            "delta": 1.0897355499598333,
+            "delta": 1.0599035314873397,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 8.615041875727403,
-            "delta": 1.2668313325489073,
+            "delta": 1.2369993140764137,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 8.72876944793335,
-            "delta": 1.3805589047548548,
+            "delta": 1.3507268862823611,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 9.021550976421784,
-            "delta": 1.673340433243288,
+            "delta": 1.6435084147707943,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 9.18733592929108,
-            "delta": 1.8391253861125847,
+            "delta": 1.809293367640091,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 9.192387936228123,
-            "delta": 1.8441773930496268,
+            "delta": 1.8143453745771332,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 9.377920830629202,
+            "delta": 1.9998782689782129,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 9.5412183558687,
-            "delta": 2.1930078126902046,
+            "delta": 2.163175794217711,
             "too_close": true
           }
         ]
@@ -2087,439 +2207,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Yukihana Lamy",
             "value": 0.3480104133348966,
-            "delta": 0.05034633353628726,
+            "delta": 0.048210755342361966,
             "too_close": false
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 0.33835482006010986,
+            "delta": 0.038555162067575255,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 0.3334646239868305,
+            "delta": 0.033664965994295915,
+            "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 0.33060342155534983,
-            "delta": 0.032939341756740514,
+            "delta": 0.030803763562815223,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 0.32986787103877313,
-            "delta": 0.032203791240163815,
+            "delta": 0.030068213046238523,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 0.32562090252130743,
-            "delta": 0.027956822722698116,
+            "delta": 0.025821244528772824,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 0.32560020991909444,
-            "delta": 0.027936130120485125,
+            "delta": 0.025800551926559834,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 0.3255685134950589,
-            "delta": 0.02790443369644957,
+            "delta": 0.02576885550252428,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 0.3245765358092856,
-            "delta": 0.026912456010676267,
+            "delta": 0.024776877816750975,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 0.32429794808003093,
-            "delta": 0.026633868281421613,
+            "delta": 0.02449829008749632,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 0.323035911585803,
-            "delta": 0.02537183178719371,
+            "delta": 0.02323625359326842,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 0.32157728871866775,
-            "delta": 0.023913208920058437,
+            "delta": 0.021777630726133146,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 0.3212220223218052,
-            "delta": 0.023557942523195874,
+            "delta": 0.021422364329270582,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 0.3207579908162197,
-            "delta": 0.02309391101761038,
+            "delta": 0.02095833282368509,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 0.32054208470566703,
-            "delta": 0.022878004907057714,
+            "delta": 0.020742426713132422,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 0.3199773246783059,
-            "delta": 0.022313244879696603,
+            "delta": 0.02017766668577131,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 0.3188868248115153,
-            "delta": 0.021222745012905997,
+            "delta": 0.019087166818980705,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 0.31637859289113573,
-            "delta": 0.01871451309252642,
+            "delta": 0.016578934898601128,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 0.31577805039383494,
-            "delta": 0.018113970595225626,
+            "delta": 0.015978392401300334,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 0.31506277257384135,
-            "delta": 0.01739869277523204,
+            "delta": 0.015263114581306747,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 0.31498825186903745,
-            "delta": 0.017324172070428134,
+            "delta": 0.015188593876502843,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 0.31403237583641236,
-            "delta": 0.016368296037803043,
+            "delta": 0.014232717843877751,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 0.31362107797886274,
-            "delta": 0.015956998180253423,
+            "delta": 0.013821419986328132,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 0.3123325652150104,
+            "delta": 0.012532907222475798,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 0.3122950303851701,
-            "delta": 0.014630950586560776,
+            "delta": 0.012495372392635484,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 0.31024500799678334,
-            "delta": 0.012580928198174024,
+            "delta": 0.010445350004248732,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 0.30952406402966903,
-            "delta": 0.011859984231059717,
+            "delta": 0.009724406037134425,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 0.30858083052944907,
-            "delta": 0.010916750730839753,
+            "delta": 0.008781172536914461,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 0.30697727902206573,
+            "delta": 0.007177621029531123,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 0.30485739303152837,
-            "delta": 0.007193313232919052,
+            "delta": 0.00505773503899376,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 0.30440055635588914,
-            "delta": 0.006736476557279825,
+            "delta": 0.004600898363354533,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 0.30426225088231695,
-            "delta": 0.006598171083707638,
+            "delta": 0.004462592889782346,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 0.3024097461695922,
-            "delta": 0.004745666370982893,
+            "delta": 0.002610088177057601,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 0.3017817279328685,
-            "delta": 0.004117648134259189,
+            "delta": 0.001982069940333897,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 0.30123099464598957,
-            "delta": 0.0035669148473802537,
+            "delta": 0.001431336653454962,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 0.3007419181712103,
-            "delta": 0.003077838372601005,
+            "delta": 0.0009422601786757134,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 0.300554248268738,
+            "delta": 0.0007545902762033929,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 0.30036526612631287,
-            "delta": 0.002701186327703553,
+            "delta": 0.0005656081337782615,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 0.3002903491776124,
-            "delta": 0.0026262693790030656,
+            "delta": 0.000490691185077774,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 0.2993089668074568,
-            "delta": 0.001644887008847462,
+            "delta": -0.0004906911850778295,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 0.29867299937600456,
-            "delta": 0.0010089195773952397,
+            "delta": -0.0011266586165300518,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 0.2976640797986093,
-            "delta": 0.0,
+            "delta": -0.0021355781939252916,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 0.29649736082765926,
-            "delta": -0.0011667189709500536,
+            "delta": -0.003302297164875345,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 0.29628292228536157,
-            "delta": -0.0013811575132477438,
+            "delta": -0.0035167357071730354,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 0.2961664106695099,
-            "delta": -0.0014976691290994326,
+            "delta": -0.003633247323024724,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 0.29578495917790204,
-            "delta": -0.0018791206207072753,
+            "delta": -0.004014698814632567,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 0.2957827665277072,
-            "delta": -0.0018813132709021296,
+            "delta": -0.004016891464827421,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 0.29564410667247365,
-            "delta": -0.0020199731261356657,
+            "delta": -0.004155551320060957,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 0.29458658346383904,
-            "delta": -0.00307749633477028,
+            "delta": -0.0052130745286955715,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 0.29259726733009817,
-            "delta": -0.00506681246851115,
+            "delta": -0.007202390662436442,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 0.29249074801336666,
-            "delta": -0.005173331785242652,
+            "delta": -0.0073089099791679435,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 0.29131898741124035,
-            "delta": -0.006345092387368967,
+            "delta": -0.008480670581294258,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 0.29121223977334787,
-            "delta": -0.006451840025261446,
+            "delta": -0.008587418219186738,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 0.28946738942602823,
-            "delta": -0.008196690372581084,
+            "delta": -0.010332268566506375,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 0.28930986994384994,
-            "delta": -0.008354209854759376,
+            "delta": -0.010489788048684667,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 0.2886266210097885,
-            "delta": -0.00903745878882084,
+            "delta": -0.011173036982746132,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 0.2885104318285686,
-            "delta": -0.009153647970040701,
+            "delta": -0.011289226163965993,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 0.2882073426766151,
-            "delta": -0.009456737121994241,
+            "delta": -0.011592315315919532,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 0.28791526822896263,
-            "delta": -0.009748811569646687,
+            "delta": -0.011884389763571979,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 0.286735600413658,
-            "delta": -0.01092847938495134,
+            "delta": -0.013064057578876631,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 0.2862436331831646,
-            "delta": -0.011420446615444724,
+            "delta": -0.013556024809370015,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 0.28585594057324426,
-            "delta": -0.011808139225365055,
+            "delta": -0.013943717419290347,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 0.285355663790687,
-            "delta": -0.012308416007922318,
+            "delta": -0.01444399420184761,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 0.2822942212917824,
-            "delta": -0.015369858506826928,
+            "delta": -0.01750543670075222,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 0.2799154112590363,
-            "delta": -0.01774866853957302,
+            "delta": -0.019884246733498312,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 0.27975474483856033,
-            "delta": -0.017909334960048984,
+            "delta": -0.020044913153974275,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 0.2779574597272704,
-            "delta": -0.019706620071338943,
+            "delta": -0.021842198265264234,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 0.2767769927102432,
-            "delta": -0.02088708708836612,
+            "delta": -0.02302266528229141,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 0.2747591161862321,
-            "delta": -0.022904963612377205,
+            "delta": -0.025040541806302496,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 0.27300403026852027,
-            "delta": -0.024660049530089045,
+            "delta": -0.026795627724014337,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 0.27182873758027687,
-            "delta": -0.025835342218332447,
+            "delta": -0.027970920412257738,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 0.2687029034093325,
-            "delta": -0.02896117638927681,
+            "delta": -0.031096754583202102,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 0.2678691496575598,
-            "delta": -0.029794930141049503,
+            "delta": -0.031930508334974794,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 0.26369678492026527,
-            "delta": -0.033967294878344045,
+            "delta": -0.03610287307226934,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 0.26126080282422737,
-            "delta": -0.03640327697438195,
+            "delta": -0.03853885516830724,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 0.2595884333988579,
-            "delta": -0.03807564639975142,
+            "delta": -0.04021122459367671,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 0.25573631594645685,
-            "delta": -0.041927763852152466,
+            "delta": -0.04406334204607776,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 0.25127095801375543,
-            "delta": -0.046393121784853886,
+            "delta": -0.04852869997877918,
             "too_close": true
           }
         ]
@@ -2535,439 +2685,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Raora Panthera",
             "value": 0.25127095801375543,
-            "delta": -0.046393121784853886,
+            "delta": -0.04852869997877918,
             "too_close": false
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 0.25573631594645685,
-            "delta": -0.041927763852152466,
+            "delta": -0.04406334204607776,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 0.2595884333988579,
-            "delta": -0.03807564639975142,
+            "delta": -0.04021122459367671,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 0.26126080282422737,
-            "delta": -0.03640327697438195,
+            "delta": -0.03853885516830724,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 0.26369678492026527,
-            "delta": -0.033967294878344045,
+            "delta": -0.03610287307226934,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 0.2678691496575598,
-            "delta": -0.029794930141049503,
+            "delta": -0.031930508334974794,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 0.2687029034093325,
-            "delta": -0.02896117638927681,
+            "delta": -0.031096754583202102,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 0.27182873758027687,
-            "delta": -0.025835342218332447,
+            "delta": -0.027970920412257738,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 0.27300403026852027,
-            "delta": -0.024660049530089045,
+            "delta": -0.026795627724014337,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 0.2747591161862321,
-            "delta": -0.022904963612377205,
+            "delta": -0.025040541806302496,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 0.2767769927102432,
-            "delta": -0.02088708708836612,
+            "delta": -0.02302266528229141,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 0.2779574597272704,
-            "delta": -0.019706620071338943,
+            "delta": -0.021842198265264234,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 0.27975474483856033,
-            "delta": -0.017909334960048984,
+            "delta": -0.020044913153974275,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 0.2799154112590363,
-            "delta": -0.01774866853957302,
+            "delta": -0.019884246733498312,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 0.2822942212917824,
-            "delta": -0.015369858506826928,
+            "delta": -0.01750543670075222,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 0.285355663790687,
-            "delta": -0.012308416007922318,
+            "delta": -0.01444399420184761,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 0.28585594057324426,
-            "delta": -0.011808139225365055,
+            "delta": -0.013943717419290347,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 0.2862436331831646,
-            "delta": -0.011420446615444724,
+            "delta": -0.013556024809370015,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 0.286735600413658,
-            "delta": -0.01092847938495134,
+            "delta": -0.013064057578876631,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 0.28791526822896263,
-            "delta": -0.009748811569646687,
+            "delta": -0.011884389763571979,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 0.2882073426766151,
-            "delta": -0.009456737121994241,
+            "delta": -0.011592315315919532,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 0.2885104318285686,
-            "delta": -0.009153647970040701,
+            "delta": -0.011289226163965993,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 0.2886266210097885,
-            "delta": -0.00903745878882084,
+            "delta": -0.011173036982746132,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 0.28930986994384994,
-            "delta": -0.008354209854759376,
+            "delta": -0.010489788048684667,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 0.28946738942602823,
-            "delta": -0.008196690372581084,
+            "delta": -0.010332268566506375,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 0.29121223977334787,
-            "delta": -0.006451840025261446,
+            "delta": -0.008587418219186738,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 0.29131898741124035,
-            "delta": -0.006345092387368967,
+            "delta": -0.008480670581294258,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 0.29249074801336666,
-            "delta": -0.005173331785242652,
+            "delta": -0.0073089099791679435,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 0.29259726733009817,
-            "delta": -0.00506681246851115,
+            "delta": -0.007202390662436442,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 0.29458658346383904,
-            "delta": -0.00307749633477028,
+            "delta": -0.0052130745286955715,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 0.29564410667247365,
-            "delta": -0.0020199731261356657,
+            "delta": -0.004155551320060957,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 0.2957827665277072,
-            "delta": -0.0018813132709021296,
+            "delta": -0.004016891464827421,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 0.29578495917790204,
-            "delta": -0.0018791206207072753,
+            "delta": -0.004014698814632567,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 0.2961664106695099,
-            "delta": -0.0014976691290994326,
+            "delta": -0.003633247323024724,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 0.29628292228536157,
-            "delta": -0.0013811575132477438,
+            "delta": -0.0035167357071730354,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 0.29649736082765926,
-            "delta": -0.0011667189709500536,
+            "delta": -0.003302297164875345,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 0.2976640797986093,
-            "delta": 0.0,
+            "delta": -0.0021355781939252916,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 0.29867299937600456,
-            "delta": 0.0010089195773952397,
+            "delta": -0.0011266586165300518,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 0.2993089668074568,
-            "delta": 0.001644887008847462,
+            "delta": -0.0004906911850778295,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 0.3002903491776124,
-            "delta": 0.0026262693790030656,
+            "delta": 0.000490691185077774,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 0.30036526612631287,
-            "delta": 0.002701186327703553,
+            "delta": 0.0005656081337782615,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 0.300554248268738,
+            "delta": 0.0007545902762033929,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 0.3007419181712103,
-            "delta": 0.003077838372601005,
+            "delta": 0.0009422601786757134,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 0.30123099464598957,
-            "delta": 0.0035669148473802537,
+            "delta": 0.001431336653454962,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 0.3017817279328685,
-            "delta": 0.004117648134259189,
+            "delta": 0.001982069940333897,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 0.3024097461695922,
-            "delta": 0.004745666370982893,
+            "delta": 0.002610088177057601,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 0.30426225088231695,
-            "delta": 0.006598171083707638,
+            "delta": 0.004462592889782346,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 0.30440055635588914,
-            "delta": 0.006736476557279825,
+            "delta": 0.004600898363354533,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 0.30485739303152837,
-            "delta": 0.007193313232919052,
+            "delta": 0.00505773503899376,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 0.30697727902206573,
+            "delta": 0.007177621029531123,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 0.30858083052944907,
-            "delta": 0.010916750730839753,
+            "delta": 0.008781172536914461,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 0.30952406402966903,
-            "delta": 0.011859984231059717,
+            "delta": 0.009724406037134425,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 0.31024500799678334,
-            "delta": 0.012580928198174024,
+            "delta": 0.010445350004248732,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 0.3122950303851701,
-            "delta": 0.014630950586560776,
+            "delta": 0.012495372392635484,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 0.3123325652150104,
+            "delta": 0.012532907222475798,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 0.31362107797886274,
-            "delta": 0.015956998180253423,
+            "delta": 0.013821419986328132,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 0.31403237583641236,
-            "delta": 0.016368296037803043,
+            "delta": 0.014232717843877751,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 0.31498825186903745,
-            "delta": 0.017324172070428134,
+            "delta": 0.015188593876502843,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 0.31506277257384135,
-            "delta": 0.01739869277523204,
+            "delta": 0.015263114581306747,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 0.31577805039383494,
-            "delta": 0.018113970595225626,
+            "delta": 0.015978392401300334,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 0.31637859289113573,
-            "delta": 0.01871451309252642,
+            "delta": 0.016578934898601128,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 0.3188868248115153,
-            "delta": 0.021222745012905997,
+            "delta": 0.019087166818980705,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 0.3199773246783059,
-            "delta": 0.022313244879696603,
+            "delta": 0.02017766668577131,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 0.32054208470566703,
-            "delta": 0.022878004907057714,
+            "delta": 0.020742426713132422,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 0.3207579908162197,
-            "delta": 0.02309391101761038,
+            "delta": 0.02095833282368509,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 0.3212220223218052,
-            "delta": 0.023557942523195874,
+            "delta": 0.021422364329270582,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 0.32157728871866775,
-            "delta": 0.023913208920058437,
+            "delta": 0.021777630726133146,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 0.323035911585803,
-            "delta": 0.02537183178719371,
+            "delta": 0.02323625359326842,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 0.32429794808003093,
-            "delta": 0.026633868281421613,
+            "delta": 0.02449829008749632,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 0.3245765358092856,
-            "delta": 0.026912456010676267,
+            "delta": 0.024776877816750975,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 0.3255685134950589,
-            "delta": 0.02790443369644957,
+            "delta": 0.02576885550252428,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 0.32560020991909444,
-            "delta": 0.027936130120485125,
+            "delta": 0.025800551926559834,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 0.32562090252130743,
-            "delta": 0.027956822722698116,
+            "delta": 0.025821244528772824,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 0.32986787103877313,
-            "delta": 0.032203791240163815,
+            "delta": 0.030068213046238523,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 0.33060342155534983,
-            "delta": 0.032939341756740514,
+            "delta": 0.030803763562815223,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 0.3334646239868305,
+            "delta": 0.033664965994295915,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 0.33835482006010986,
+            "delta": 0.038555162067575255,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 0.3480104133348966,
-            "delta": 0.05034633353628726,
+            "delta": 0.048210755342361966,
             "too_close": true
           }
         ]
@@ -2981,441 +3161,471 @@ window.SITE_DATA_V2 = {
         "delta_unit": "percent",
         "ranking": [
           {
+            "name": "Hyakuto Kyoko",
+            "value": 7.051339275226964,
+            "delta": 34.451762667325085,
+            "too_close": false
+          },
+          {
             "name": "Juufuutei Raden",
             "value": 6.469150536790846,
-            "delta": 23.654931518358445,
-            "too_close": false
+            "delta": 23.350849914083206,
+            "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 6.219325876441285,
-            "delta": 18.879644393497873,
+            "delta": 18.58730576584293,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 6.165318750698534,
-            "delta": 17.847322236633033,
+            "delta": 17.557522207105425,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 6.138865368332053,
-            "delta": 17.341677613532514,
+            "delta": 17.053121021903394,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 6.0703946197333,
-            "delta": 16.032889747051726,
+            "delta": 15.74755161431629,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 5.961853092308405,
-            "delta": 13.958166788559323,
+            "delta": 13.67793063661753,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 5.936675461741551,
-            "delta": 13.47690759296123,
+            "delta": 13.19785491236567,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 5.920975988232635,
-            "delta": 13.176819148492559,
+            "delta": 12.898504419667267,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 5.898876404494508,
-            "delta": 12.754395447238265,
+            "delta": 12.477119506556612,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 5.889423076923203,
-            "delta": 12.573699300688212,
+            "delta": 12.296867712475601,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 5.874481180002144,
-            "delta": 12.288091595314832,
+            "delta": 12.011962349080619,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 5.849932297855849,
-            "delta": 11.818850645766886,
+            "delta": 11.54387531663874,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 5.764799383935041,
-            "delta": 10.191572909537538,
+            "delta": 9.920599242280526,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 5.748434832100294,
-            "delta": 9.878771789058716,
+            "delta": 9.608567335494755,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 5.7025302930764035,
-            "delta": 9.001326968892753,
+            "delta": 8.73328025239033,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 5.701010240342736,
-            "delta": 8.972271837833912,
+            "delta": 8.704296571218318,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 5.676442762535599,
-            "delta": 8.502675440510398,
+            "delta": 8.235854965087587,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 5.668604551275593,
-            "delta": 8.352851522969718,
+            "delta": 8.086399481677642,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 5.6583242655061055,
-            "delta": 8.156348438741645,
+            "delta": 7.890379620984289,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 5.657894736842226,
-            "delta": 8.148138189619258,
+            "delta": 7.882189561802555,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 5.619514969575677,
-            "delta": 7.414526030488733,
+            "delta": 7.150381438787057,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 5.5908864472859845,
-            "delta": 6.867304576439848,
+            "delta": 6.604505664814164,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 5.538542614813919,
-            "delta": 5.8667755297077795,
+            "delta": 5.606437033319223,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 5.52372760845927,
-            "delta": 5.583593281001442,
+            "delta": 5.323951162116236,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 5.508474576271304,
-            "delta": 5.292038363563112,
+            "delta": 5.03311321153026,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 5.485047019139672,
-            "delta": 4.844231042295921,
+            "delta": 4.586407099628431,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 5.4746004130175585,
+            "delta": 4.387215917331466,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 5.473311300977652,
-            "delta": 4.619908016051566,
+            "delta": 4.362635709334661,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 5.431582924559811,
-            "delta": 3.8222886842744774,
+            "delta": 3.5669778146230513,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 5.413311226906794,
+            "delta": 3.218581310003943,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 5.376581450135356,
-            "delta": 2.770959995185329,
+            "delta": 2.5182344628954967,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 5.3639373784997355,
-            "delta": 2.529274196822162,
+            "delta": 2.277142997523285,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 5.337872816874391,
-            "delta": 2.03106170902978,
+            "delta": 1.7801556711595445,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 5.3217442043405985,
-            "delta": 1.72277046321474,
+            "delta": 1.4726225487404765,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 5.291139240506442,
-            "delta": 1.1377702092382869,
+            "delta": 0.8890608772252895,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 5.277874868927062,
-            "delta": 0.8842276536965343,
+            "delta": 0.6361418117950324,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 5.261677414967534,
-            "delta": 0.5746205346866207,
+            "delta": 0.3272960520636303,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 5.25740918816795,
-            "delta": 0.4930352802384963,
+            "delta": 0.24591142507734975,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 5.23161547813433,
-            "delta": 0.0,
+            "delta": -0.24591142507736086,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 5.227542062598835,
-            "delta": -0.07786152389295253,
+            "delta": -0.32358147858732034,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 5.219638242894168,
-            "delta": -0.22893951763507392,
+            "delta": -0.47428795428204884,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 5.212208304122126,
-            "delta": -0.3709594883897105,
+            "delta": -0.6159586817027107,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 5.205810958303113,
-            "delta": -0.4932419047054881,
+            "delta": -0.7379403915859117,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 5.193395216740619,
+            "delta": -0.974678161921827,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 5.164935267694153,
-            "delta": -1.274562526983658,
+            "delta": -1.517339657187411,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 5.145457078446879,
-            "delta": -1.6468794399655762,
+            "delta": -1.8887410003428196,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 5.115601031057572,
-            "delta": -2.21756448962358,
+            "delta": -2.458022670262494,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 5.088017081715723,
-            "delta": -2.7448193969679235,
+            "delta": -2.983980997550395,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 5.059371118327009,
-            "delta": -3.292374229857309,
+            "delta": -3.530189330547151,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 5.007965525744069,
-            "delta": -4.274969238947534,
+            "delta": -4.51036802624778,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 5.007654894407672,
-            "delta": -4.280906818605212,
+            "delta": -4.516291004718697,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 4.994743618065362,
-            "delta": -4.5277001159389485,
+            "delta": -4.762477409137967,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 4.98972701790016,
-            "delta": -4.623590193987869,
+            "delta": -4.858131682529454,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 4.986409409895175,
-            "delta": -4.687004793528882,
+            "delta": -4.921390338325038,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 4.919447640966733,
-            "delta": -5.966949185625559,
+            "delta": -6.198187200926908,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 4.919386002576318,
-            "delta": -5.968127376008104,
+            "delta": -6.19936249400469,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 4.89762752108027,
-            "delta": -6.384031059812612,
+            "delta": -6.614243423133404,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 4.894892549558402,
-            "delta": -6.436308822452075,
+            "delta": -6.666392628781759,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 4.887440758293943,
-            "delta": -6.578746493867415,
+            "delta": -6.808480029689479,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 4.881181759794581,
-            "delta": -6.698384462780105,
+            "delta": -6.927823795167887,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 4.868102080250869,
-            "delta": -6.9483967123114105,
+            "delta": -7.177221236013498,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 4.783274350245174,
+            "delta": -8.794678200877327,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 4.743223965763296,
-            "delta": -9.335386257118438,
+            "delta": -9.558340900814443,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 4.740791389135735,
-            "delta": -9.381883876022744,
+            "delta": -9.604724176761481,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 4.735928704294514,
-            "delta": -9.474831931198914,
+            "delta": -9.697443662050576,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 4.731792177311887,
-            "delta": -9.553899802297527,
+            "delta": -9.776317096220598,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 4.655456838473276,
-            "delta": -11.013015808771186,
+            "delta": -11.23184496972921,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 4.629220344639757,
-            "delta": -11.514514704153989,
+            "delta": -11.73211062203161,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 4.608290316997952,
-            "delta": -11.914582861480971,
+            "delta": -12.13119496605164,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 4.571998641265625,
-            "delta": -12.608282080852273,
+            "delta": -12.823188299786835,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 4.533333333333429,
-            "delta": -13.34735222264306,
+            "delta": -13.560440983659628,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 4.473161033797312,
-            "delta": -14.497518930949681,
+            "delta": -14.70777930062308,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 4.403216811156771,
-            "delta": -15.834471597537558,
+            "delta": -16.041444247855942,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 4.385277995301581,
-            "delta": -16.177364073679314,
+            "delta": -16.383493512223126,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 4.363373647627789,
-            "delta": -16.59605592451089,
+            "delta": -16.80115575195765,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 4.27295918367356,
-            "delta": -18.324288137526512,
+            "delta": -18.525138044509593,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 4.201390676998164,
-            "delta": -19.69228827007674,
+            "delta": -19.889774108438818,
             "too_close": true
           }
         ]
@@ -3431,439 +3641,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Ninomae Ina'nis",
             "value": 4.201390676998164,
-            "delta": -19.69228827007674,
+            "delta": -19.889774108438818,
             "too_close": false
           },
           {
             "name": "Koseki Bijou",
             "value": 4.27295918367356,
-            "delta": -18.324288137526512,
+            "delta": -18.525138044509593,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 4.363373647627789,
-            "delta": -16.59605592451089,
+            "delta": -16.80115575195765,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 4.385277995301581,
-            "delta": -16.177364073679314,
+            "delta": -16.383493512223126,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 4.403216811156771,
-            "delta": -15.834471597537558,
+            "delta": -16.041444247855942,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 4.473161033797312,
-            "delta": -14.497518930949681,
+            "delta": -14.70777930062308,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 4.533333333333429,
-            "delta": -13.34735222264306,
+            "delta": -13.560440983659628,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 4.571998641265625,
-            "delta": -12.608282080852273,
+            "delta": -12.823188299786835,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 4.608290316997952,
-            "delta": -11.914582861480971,
+            "delta": -12.13119496605164,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 4.629220344639757,
-            "delta": -11.514514704153989,
+            "delta": -11.73211062203161,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 4.655456838473276,
-            "delta": -11.013015808771186,
+            "delta": -11.23184496972921,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 4.731792177311887,
-            "delta": -9.553899802297527,
+            "delta": -9.776317096220598,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 4.735928704294514,
-            "delta": -9.474831931198914,
+            "delta": -9.697443662050576,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 4.740791389135735,
-            "delta": -9.381883876022744,
+            "delta": -9.604724176761481,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 4.743223965763296,
-            "delta": -9.335386257118438,
+            "delta": -9.558340900814443,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 4.783274350245174,
+            "delta": -8.794678200877327,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 4.868102080250869,
-            "delta": -6.9483967123114105,
+            "delta": -7.177221236013498,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 4.881181759794581,
-            "delta": -6.698384462780105,
+            "delta": -6.927823795167887,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 4.887440758293943,
-            "delta": -6.578746493867415,
+            "delta": -6.808480029689479,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 4.894892549558402,
-            "delta": -6.436308822452075,
+            "delta": -6.666392628781759,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 4.89762752108027,
-            "delta": -6.384031059812612,
+            "delta": -6.614243423133404,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 4.919386002576318,
-            "delta": -5.968127376008104,
+            "delta": -6.19936249400469,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 4.919447640966733,
-            "delta": -5.966949185625559,
+            "delta": -6.198187200926908,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 4.986409409895175,
-            "delta": -4.687004793528882,
+            "delta": -4.921390338325038,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 4.98972701790016,
-            "delta": -4.623590193987869,
+            "delta": -4.858131682529454,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 4.994743618065362,
-            "delta": -4.5277001159389485,
+            "delta": -4.762477409137967,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 5.007654894407672,
-            "delta": -4.280906818605212,
+            "delta": -4.516291004718697,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 5.007965525744069,
-            "delta": -4.274969238947534,
+            "delta": -4.51036802624778,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 5.059371118327009,
-            "delta": -3.292374229857309,
+            "delta": -3.530189330547151,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 5.088017081715723,
-            "delta": -2.7448193969679235,
+            "delta": -2.983980997550395,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 5.115601031057572,
-            "delta": -2.21756448962358,
+            "delta": -2.458022670262494,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 5.145457078446879,
-            "delta": -1.6468794399655762,
+            "delta": -1.8887410003428196,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 5.164935267694153,
-            "delta": -1.274562526983658,
+            "delta": -1.517339657187411,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 5.193395216740619,
+            "delta": -0.974678161921827,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 5.205810958303113,
-            "delta": -0.4932419047054881,
+            "delta": -0.7379403915859117,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 5.212208304122126,
-            "delta": -0.3709594883897105,
+            "delta": -0.6159586817027107,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 5.219638242894168,
-            "delta": -0.22893951763507392,
+            "delta": -0.47428795428204884,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 5.227542062598835,
-            "delta": -0.07786152389295253,
+            "delta": -0.32358147858732034,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 5.23161547813433,
-            "delta": 0.0,
+            "delta": -0.24591142507736086,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 5.25740918816795,
-            "delta": 0.4930352802384963,
+            "delta": 0.24591142507734975,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 5.261677414967534,
-            "delta": 0.5746205346866207,
+            "delta": 0.3272960520636303,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 5.277874868927062,
-            "delta": 0.8842276536965343,
+            "delta": 0.6361418117950324,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 5.291139240506442,
-            "delta": 1.1377702092382869,
+            "delta": 0.8890608772252895,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 5.3217442043405985,
-            "delta": 1.72277046321474,
+            "delta": 1.4726225487404765,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 5.337872816874391,
-            "delta": 2.03106170902978,
+            "delta": 1.7801556711595445,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 5.3639373784997355,
-            "delta": 2.529274196822162,
+            "delta": 2.277142997523285,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 5.376581450135356,
-            "delta": 2.770959995185329,
+            "delta": 2.5182344628954967,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 5.413311226906794,
+            "delta": 3.218581310003943,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 5.431582924559811,
-            "delta": 3.8222886842744774,
+            "delta": 3.5669778146230513,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 5.473311300977652,
-            "delta": 4.619908016051566,
+            "delta": 4.362635709334661,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 5.4746004130175585,
+            "delta": 4.387215917331466,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 5.485047019139672,
-            "delta": 4.844231042295921,
+            "delta": 4.586407099628431,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 5.508474576271304,
-            "delta": 5.292038363563112,
+            "delta": 5.03311321153026,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 5.52372760845927,
-            "delta": 5.583593281001442,
+            "delta": 5.323951162116236,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 5.538542614813919,
-            "delta": 5.8667755297077795,
+            "delta": 5.606437033319223,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 5.5908864472859845,
-            "delta": 6.867304576439848,
+            "delta": 6.604505664814164,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 5.619514969575677,
-            "delta": 7.414526030488733,
+            "delta": 7.150381438787057,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 5.657894736842226,
-            "delta": 8.148138189619258,
+            "delta": 7.882189561802555,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 5.6583242655061055,
-            "delta": 8.156348438741645,
+            "delta": 7.890379620984289,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 5.668604551275593,
-            "delta": 8.352851522969718,
+            "delta": 8.086399481677642,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 5.676442762535599,
-            "delta": 8.502675440510398,
+            "delta": 8.235854965087587,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 5.701010240342736,
-            "delta": 8.972271837833912,
+            "delta": 8.704296571218318,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 5.7025302930764035,
-            "delta": 9.001326968892753,
+            "delta": 8.73328025239033,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 5.748434832100294,
-            "delta": 9.878771789058716,
+            "delta": 9.608567335494755,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 5.764799383935041,
-            "delta": 10.191572909537538,
+            "delta": 9.920599242280526,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 5.849932297855849,
-            "delta": 11.818850645766886,
+            "delta": 11.54387531663874,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 5.874481180002144,
-            "delta": 12.288091595314832,
+            "delta": 12.011962349080619,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 5.889423076923203,
-            "delta": 12.573699300688212,
+            "delta": 12.296867712475601,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 5.898876404494508,
-            "delta": 12.754395447238265,
+            "delta": 12.477119506556612,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 5.920975988232635,
-            "delta": 13.176819148492559,
+            "delta": 12.898504419667267,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 5.936675461741551,
-            "delta": 13.47690759296123,
+            "delta": 13.19785491236567,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 5.961853092308405,
-            "delta": 13.958166788559323,
+            "delta": 13.67793063661753,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 6.0703946197333,
-            "delta": 16.032889747051726,
+            "delta": 15.74755161431629,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 6.138865368332053,
-            "delta": 17.341677613532514,
+            "delta": 17.053121021903394,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 6.165318750698534,
-            "delta": 17.847322236633033,
+            "delta": 17.557522207105425,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 6.219325876441285,
-            "delta": 18.879644393497873,
+            "delta": 18.58730576584293,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 6.469150536790846,
-            "delta": 23.654931518358445,
+            "delta": 23.350849914083206,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 7.051339275226964,
+            "delta": 34.451762667325085,
             "too_close": true
           }
         ]
@@ -3879,439 +4119,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "FUWAMOCO",
             "value": 0.5815374361253055,
-            "delta": 23.58356940509916,
+            "delta": 23.934659090909104,
             "too_close": false
           },
           {
             "name": "Hakui Koyori",
             "value": 0.5640968673628082,
-            "delta": 19.877242681775243,
+            "delta": 20.217803030303006,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 0.5618751388580315,
-            "delta": 19.405099150141638,
+            "delta": 19.744318181818187,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 0.5544323483670295,
-            "delta": 17.823418319169004,
+            "delta": 18.158143939393923,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 0.5502110642079538,
-            "delta": 16.926345609065162,
+            "delta": 17.25852272727275,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 0.5443234836702955,
-            "delta": 15.675165250236066,
+            "delta": 16.00378787878789,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 0.5314374583425905,
-            "delta": 12.936732766761082,
+            "delta": 13.257575757575758,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 0.5238280382137304,
-            "delta": 11.319641170915972,
+            "delta": 11.63589015151516,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 0.5184403465896468,
-            "delta": 10.174693106704446,
+            "delta": 10.487689393939403,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 0.5154410131081982,
-            "delta": 9.537299338999073,
+            "delta": 9.848484848484862,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 0.5041101977338369,
-            "delta": 7.129367327667602,
+            "delta": 7.4337121212121104,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 0.501721839591202,
-            "delta": 6.621813031161472,
+            "delta": 6.924715909090917,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 0.499333481448567,
-            "delta": 6.114258734655342,
+            "delta": 6.415719696969702,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 0.49922239502332816,
-            "delta": 6.0906515580736675,
+            "delta": 6.392045454545459,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 0.4991113085980893,
+            "delta": 6.3683712121212155,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 0.49744501221950677,
-            "delta": 5.71293673276676,
+            "delta": 6.013257575757569,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 0.49522328371473007,
-            "delta": 5.240793201133154,
+            "delta": 5.539772727272729,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 0.49416796267496116,
-            "delta": 5.016525023607188,
+            "delta": 5.314867424242431,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 0.493890246611864,
-            "delta": 4.957507082152968,
+            "delta": 5.255681818181812,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 0.49011330815374365,
-            "delta": 4.154863078375826,
+            "delta": 4.450757575757591,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 0.48933570317707176,
-            "delta": 3.9896128423040578,
+            "delta": 4.2850378787878896,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 0.48878027105087757,
-            "delta": 3.8715769593956617,
+            "delta": 4.166666666666674,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 0.48816929571206397,
-            "delta": 3.741737488196417,
+            "delta": 4.036458333333326,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 0.4863919129082426,
-            "delta": 3.36402266288951,
+            "delta": 3.6576704545454364,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 0.48472561652966006,
-            "delta": 3.0099150141642994,
+            "delta": 3.302556818181812,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 0.48383692512774934,
-            "delta": 2.821057601510857,
+            "delta": 3.1131628787878673,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 0.4826705176627416,
-            "delta": 2.573182247403216,
+            "delta": 2.864583333333326,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 0.4822261719617863,
-            "delta": 2.478753541076495,
+            "delta": 2.7698863636363757,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 0.4791157520550988,
-            "delta": 1.8177525967894237,
+            "delta": 2.107007575757569,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 0.47678293712508335,
-            "delta": 1.3220018885741425,
+            "delta": 1.6098484848484862,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 0.476338591424128,
-            "delta": 1.227573182247399,
+            "delta": 1.5151515151515138,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 0.4752277271717396,
-            "delta": 0.9915014164305846,
+            "delta": 1.2784090909090828,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 0.4740057764941124,
-            "delta": 0.7318224740320955,
+            "delta": 1.017992424242431,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 0.4730059986669629,
-            "delta": 0.5193578847969782,
+            "delta": 0.8049242424242431,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 0.47150633192623864,
-            "delta": 0.20066100094429107,
+            "delta": 0.4853219696969724,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 0.4712286158631416,
-            "delta": 0.14164305949009304,
+            "delta": 0.42613636363637575,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 0.47067318373694733,
-            "delta": 0.02360717658167477,
+            "delta": 0.30776515151516026,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 0.4705620973117085,
-            "delta": 0.0,
+            "delta": 0.28409090909091717,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 0.47033992446123085,
-            "delta": -0.047214353163360645,
+            "delta": 0.23674242424243097,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 0.4681181959564541,
-            "delta": -0.5193578847969782,
+            "delta": -0.23674242424243097,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 0.4664518995778716,
-            "delta": -0.8734655335221886,
+            "delta": -0.5918560606060552,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 0.46567429460119975,
-            "delta": -1.0387157695939564,
+            "delta": -0.7575757575757569,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 0.46345256609642305,
-            "delta": -1.5108593012275628,
+            "delta": -1.2310606060605966,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 0.462119528993557,
-            "delta": -1.7941454202077378,
+            "delta": -1.5151515151515027,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 0.46111975116640747,
-            "delta": -2.0066100094428663,
+            "delta": -1.7282196969696906,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 0.4596756276383026,
-            "delta": -2.313503305004716,
+            "delta": -2.035984848484851,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 0.4569540102199511,
-            "delta": -2.8918791312559144,
+            "delta": -2.6160037878787956,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 0.4565652077316152,
-            "delta": -2.9745042492917873,
+            "delta": -2.6988636363636354,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 0.4556765163297045,
-            "delta": -3.16336166194523,
+            "delta": -2.888257575757569,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 0.45523217062874916,
-            "delta": -3.257790368271951,
+            "delta": -2.9829545454545414,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 0.4506776271939569,
-            "delta": -4.225684608120872,
+            "delta": -3.953598484848486,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 0.44962230615418797,
-            "delta": -4.449952785646838,
+            "delta": -4.1785037878787845,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 0.44734503443679186,
-            "delta": -4.933899905571282,
+            "delta": -4.663825757575745,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 0.445900910908687,
-            "delta": -5.2407932011331315,
+            "delta": -4.971590909090895,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 0.4444567873805821,
-            "delta": -5.547686496694992,
+            "delta": -5.279356060606066,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 0.44334592312819376,
-            "delta": -5.783758262511796,
+            "delta": -5.5160984848484755,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 0.44034658964674517,
-            "delta": -6.421152030217181,
+            "delta": -6.155303030303028,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 0.4354587869362364,
-            "delta": -7.459867799811137,
+            "delta": -7.19696969696969,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 0.4290157742723839,
-            "delta": -8.82908404154863,
+            "delta": -8.570075757575758,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 0.4274605643190402,
-            "delta": -9.159584513692154,
+            "delta": -8.901515151515149,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 0.4257942679404577,
+            "delta": -9.256628787878773,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 0.4254610086647412,
-            "delta": -9.58451369216241,
+            "delta": -9.327651515151514,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 0.4252388358142635,
-            "delta": -9.631728045325772,
+            "delta": -9.37499999999999,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 0.4226283048211509,
-            "delta": -10.186496694995274,
+            "delta": -9.93134469696969,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 0.4075760942012886,
-            "delta": -13.385269121813037,
+            "delta": -13.139204545454541,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 0.40524327927127307,
-            "delta": -13.881019830028318,
+            "delta": -13.636363636363635,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 0.4041324150188847,
-            "delta": -14.117091595845132,
+            "delta": -13.873106060606055,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 0.4030215507664963,
-            "delta": -14.353163361661947,
+            "delta": -14.109848484848486,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 0.39980004443457007,
-            "delta": -15.037771482530694,
+            "delta": -14.796401515151524,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 0.3970228838035992,
+            "delta": -15.38825757575758,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 0.3943568095978671,
-            "delta": -16.194523135033055,
+            "delta": -15.956439393939393,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 0.3897467229504554,
-            "delta": -17.174220963172814,
+            "delta": -16.93892045454546,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 0.38935792046211953,
+            "delta": -17.021780303030297,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 0.38658075983114865,
-            "delta": -17.8470254957507,
+            "delta": -17.613636363636363,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 0.38602532770495446,
-            "delta": -17.965061378659108,
+            "delta": -17.73200757575757,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 0.36858475894245724,
-            "delta": -21.671388101983002,
+            "delta": -21.448863636363637,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 0.3566985114419018,
-            "delta": -24.197355996222857,
+            "delta": -23.98200757575758,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 0.3493112641635192,
+            "delta": -25.556344696969703,
             "too_close": true
           }
         ]
@@ -4325,442 +4595,472 @@ window.SITE_DATA_V2 = {
         "delta_unit": "unit",
         "ranking": [
           {
+            "name": "Sorashina Sopia",
+            "value": 9.606059659338637,
+            "delta": 3.064752228582064,
+            "too_close": false
+          },
+          {
             "name": "AZKi",
             "value": 8.477964092460088,
-            "delta": 1.9800675637163874,
+            "delta": 1.9366566617035144,
             "too_close": false
           },
           {
             "name": "Nekomata Okayu",
             "value": 8.395604772545859,
-            "delta": 1.8977082438021586,
+            "delta": 1.8542973417892856,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 8.285938414369914,
-            "delta": 1.788041885626214,
+            "delta": 1.744630983613341,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 8.205581515754307,
-            "delta": 1.707684987010607,
+            "delta": 1.664274084997734,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 7.927678018036466,
-            "delta": 1.4297814892927656,
+            "delta": 1.3863705872798926,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 7.8913571193129775,
-            "delta": 1.3934605905692772,
+            "delta": 1.3500496885564042,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 7.863523437994936,
-            "delta": 1.3656269092512359,
+            "delta": 1.3222160072383629,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 7.830228145654035,
-            "delta": 1.3323316169103343,
+            "delta": 1.2889207148974613,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 7.801807581321778,
-            "delta": 1.3039110525780782,
+            "delta": 1.2605001505652051,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 7.670278460976202,
-            "delta": 1.1723819322325015,
+            "delta": 1.1289710302196285,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 7.658659290437626,
-            "delta": 1.1607627616939258,
+            "delta": 1.1173518596810528,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 7.602485390520507,
-            "delta": 1.104588861776807,
+            "delta": 1.061177959763934,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 7.582973129507963,
+            "delta": 1.0416656987513901,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 7.561093848337357,
-            "delta": 1.063197319593657,
+            "delta": 1.019786417580784,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 7.493116349463483,
-            "delta": 0.9952198207197824,
+            "delta": 0.9518089187069094,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 7.475683127572827,
-            "delta": 0.9777865988291268,
+            "delta": 0.9343756968162538,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 7.4299300743182295,
-            "delta": 0.9320335455745292,
+            "delta": 0.8886226435616562,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 7.429837957400135,
+            "delta": 0.8885305266435619,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 7.429387701104265,
-            "delta": 0.9314911723605643,
+            "delta": 0.8880802703476913,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 7.426550626345673,
-            "delta": 0.9286540976019726,
+            "delta": 0.8852431955890996,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 7.425350485469409,
-            "delta": 0.9274539567257083,
+            "delta": 0.8840430547128353,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 7.397127773714191,
-            "delta": 0.8992312449704905,
+            "delta": 0.8558203429576174,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 7.153465361127506,
-            "delta": 0.655568832383806,
+            "delta": 0.612157930370933,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 7.0718107760970925,
-            "delta": 0.5739142473533922,
+            "delta": 0.5305033453405192,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 7.0697306708140175,
-            "delta": 0.5718341420703172,
+            "delta": 0.5284232400574442,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 7.018485766214702,
-            "delta": 0.5205892374710022,
+            "delta": 0.47717833545812915,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 6.982371299623421,
-            "delta": 0.4844747708797206,
+            "delta": 0.44106386886684756,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 6.86888497936963,
-            "delta": 0.37098845062593,
+            "delta": 0.327577548613057,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 6.807613971832701,
-            "delta": 0.30971744308900107,
+            "delta": 0.26630654107612806,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 6.7962572137484365,
-            "delta": 0.2983606850047362,
+            "delta": 0.2549497829918632,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 6.778010846538864,
-            "delta": 0.2801143177951637,
+            "delta": 0.2367034157822907,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 6.775967245066928,
-            "delta": 0.2780707163232279,
+            "delta": 0.23465981431035488,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 6.775790330754345,
-            "delta": 0.2778938020106443,
+            "delta": 0.23448289999777128,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 6.720428437907824,
-            "delta": 0.22253190916412358,
+            "delta": 0.17912100715125057,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 6.692694298850231,
-            "delta": 0.19479777010653088,
+            "delta": 0.15138686809365787,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 6.659460094882439,
-            "delta": 0.16156356613873868,
+            "delta": 0.11815266412586567,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 6.642594844544157,
-            "delta": 0.1446983158004569,
+            "delta": 0.10128741378758388,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 6.584718332769446,
-            "delta": 0.08682180402574602,
+            "delta": 0.04341090201287301,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 6.4978965287437,
-            "delta": 0.0,
+            "delta": -0.04341090201287301,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 6.466213937920568,
-            "delta": -0.03168259082313263,
+            "delta": -0.07509349283600564,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 6.459370006981798,
-            "delta": -0.03852652176190219,
+            "delta": -0.0819374237747752,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 6.4165831223675,
-            "delta": -0.08131340637619999,
+            "delta": -0.124724308389073,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 6.310004653596442,
-            "delta": -0.18789187514725825,
+            "delta": -0.23130277716013126,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 6.295972924225673,
-            "delta": -0.2019236045180275,
+            "delta": -0.2453345065309005,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 6.259436683408906,
-            "delta": -0.23845984533479392,
+            "delta": -0.28187074734766693,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 6.254977782163085,
-            "delta": -0.24291874658061552,
+            "delta": -0.28632964859348853,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 6.24426620282721,
-            "delta": -0.2536303259164905,
+            "delta": -0.2970412279293635,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 6.23177105955806,
-            "delta": -0.2661254691856403,
+            "delta": -0.3095363711985133,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 6.2286228465027875,
-            "delta": -0.26927368224091275,
+            "delta": -0.31268458425378576,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 6.20368839583085,
-            "delta": -0.29420813291284986,
+            "delta": -0.33761903492572287,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 6.187307090327773,
-            "delta": -0.3105894384159269,
+            "delta": -0.3540003404287999,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 6.176794431987412,
-            "delta": -0.3211020967562881,
+            "delta": -0.3645129987691611,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 6.114400476227386,
-            "delta": -0.383496052516314,
+            "delta": -0.42690695452918703,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 6.093695292741805,
-            "delta": -0.40420123600189495,
+            "delta": -0.44761213801476796,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 6.038766490235084,
-            "delta": -0.4591300385086159,
+            "delta": -0.5025409405214889,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 6.011915749006272,
-            "delta": -0.48598077973742804,
+            "delta": -0.529391681750301,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 5.991569255640407,
-            "delta": -0.5063272731032935,
+            "delta": -0.5497381751161665,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 5.960530680585334,
-            "delta": -0.5373658481583661,
+            "delta": -0.5807767501712391,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 5.9533250861941935,
-            "delta": -0.5445714425495067,
+            "delta": -0.5879823445623797,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 5.948857479608492,
-            "delta": -0.5490390491352084,
+            "delta": -0.5924499511480814,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 5.92260490388791,
-            "delta": -0.5752916248557902,
+            "delta": -0.6187025268686632,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 5.918501330760297,
-            "delta": -0.5793951979834029,
+            "delta": -0.6228060999962759,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 5.766558354478759,
-            "delta": -0.7313381742649412,
+            "delta": -0.7747490762778142,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 5.720480697086924,
-            "delta": -0.7774158316567759,
+            "delta": -0.8208267336696489,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 5.703335338047974,
-            "delta": -0.7945611906957266,
+            "delta": -0.8379720927085996,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 5.63005190540025,
-            "delta": -0.8678446233434505,
+            "delta": -0.9112555253563235,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 5.551772670069596,
-            "delta": -0.9461238586741043,
+            "delta": -0.9895347606869773,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 5.510104904710182,
-            "delta": -0.9877916240335178,
+            "delta": -1.0312025260463908,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 5.449719306687758,
-            "delta": -1.0481772220559424,
+            "delta": -1.0915881240688154,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 5.33890509493967,
-            "delta": -1.1589914338040304,
+            "delta": -1.2024023358169034,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 5.287271554755181,
-            "delta": -1.2106249739885193,
+            "delta": -1.2540358760013923,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 4.898204058726719,
-            "delta": -1.599692470016981,
+            "delta": -1.643103372029854,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 4.553782450560037,
+            "delta": -1.987524980196536,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 4.539699511605581,
-            "delta": -1.9581970171381196,
+            "delta": -2.0016079191509926,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 4.174851958364589,
-            "delta": -2.3230445703791114,
+            "delta": -2.3664554723919844,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 3.917780196107883,
+            "delta": -2.6235272346486904,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 2.146076222628794,
-            "delta": -4.351820306114906,
-            "too_close": false
+            "delta": -4.395231208127779,
+            "too_close": true
           }
         ]
       },
@@ -4775,440 +5075,470 @@ window.SITE_DATA_V2 = {
           {
             "name": "Oozora Subaru",
             "value": 2.146076222628794,
-            "delta": -4.351820306114906,
+            "delta": -4.395231208127779,
             "too_close": false
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 3.917780196107883,
+            "delta": -2.6235272346486904,
+            "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 4.174851958364589,
-            "delta": -2.3230445703791114,
-            "too_close": false
+            "delta": -2.3664554723919844,
+            "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 4.539699511605581,
-            "delta": -1.9581970171381196,
+            "delta": -2.0016079191509926,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 4.553782450560037,
+            "delta": -1.987524980196536,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 4.898204058726719,
-            "delta": -1.599692470016981,
+            "delta": -1.643103372029854,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 5.287271554755181,
-            "delta": -1.2106249739885193,
+            "delta": -1.2540358760013923,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 5.33890509493967,
-            "delta": -1.1589914338040304,
+            "delta": -1.2024023358169034,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 5.449719306687758,
-            "delta": -1.0481772220559424,
+            "delta": -1.0915881240688154,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 5.510104904710182,
-            "delta": -0.9877916240335178,
+            "delta": -1.0312025260463908,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 5.551772670069596,
-            "delta": -0.9461238586741043,
+            "delta": -0.9895347606869773,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 5.63005190540025,
-            "delta": -0.8678446233434505,
+            "delta": -0.9112555253563235,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 5.703335338047974,
-            "delta": -0.7945611906957266,
+            "delta": -0.8379720927085996,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 5.720480697086924,
-            "delta": -0.7774158316567759,
+            "delta": -0.8208267336696489,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 5.766558354478759,
-            "delta": -0.7313381742649412,
+            "delta": -0.7747490762778142,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 5.918501330760297,
-            "delta": -0.5793951979834029,
+            "delta": -0.6228060999962759,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 5.92260490388791,
-            "delta": -0.5752916248557902,
+            "delta": -0.6187025268686632,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 5.948857479608492,
-            "delta": -0.5490390491352084,
+            "delta": -0.5924499511480814,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 5.9533250861941935,
-            "delta": -0.5445714425495067,
+            "delta": -0.5879823445623797,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 5.960530680585334,
-            "delta": -0.5373658481583661,
+            "delta": -0.5807767501712391,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 5.991569255640407,
-            "delta": -0.5063272731032935,
+            "delta": -0.5497381751161665,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 6.011915749006272,
-            "delta": -0.48598077973742804,
+            "delta": -0.529391681750301,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 6.038766490235084,
-            "delta": -0.4591300385086159,
+            "delta": -0.5025409405214889,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 6.093695292741805,
-            "delta": -0.40420123600189495,
+            "delta": -0.44761213801476796,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 6.114400476227386,
-            "delta": -0.383496052516314,
+            "delta": -0.42690695452918703,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 6.176794431987412,
-            "delta": -0.3211020967562881,
+            "delta": -0.3645129987691611,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 6.187307090327773,
-            "delta": -0.3105894384159269,
+            "delta": -0.3540003404287999,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 6.20368839583085,
-            "delta": -0.29420813291284986,
+            "delta": -0.33761903492572287,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 6.2286228465027875,
-            "delta": -0.26927368224091275,
+            "delta": -0.31268458425378576,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 6.23177105955806,
-            "delta": -0.2661254691856403,
+            "delta": -0.3095363711985133,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 6.24426620282721,
-            "delta": -0.2536303259164905,
+            "delta": -0.2970412279293635,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 6.254977782163085,
-            "delta": -0.24291874658061552,
+            "delta": -0.28632964859348853,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 6.259436683408906,
-            "delta": -0.23845984533479392,
+            "delta": -0.28187074734766693,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 6.295972924225673,
-            "delta": -0.2019236045180275,
+            "delta": -0.2453345065309005,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 6.310004653596442,
-            "delta": -0.18789187514725825,
+            "delta": -0.23130277716013126,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 6.4165831223675,
-            "delta": -0.08131340637619999,
+            "delta": -0.124724308389073,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 6.459370006981798,
-            "delta": -0.03852652176190219,
+            "delta": -0.0819374237747752,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 6.466213937920568,
-            "delta": -0.03168259082313263,
+            "delta": -0.07509349283600564,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 6.4978965287437,
-            "delta": 0.0,
+            "delta": -0.04341090201287301,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 6.584718332769446,
-            "delta": 0.08682180402574602,
+            "delta": 0.04341090201287301,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 6.642594844544157,
-            "delta": 0.1446983158004569,
+            "delta": 0.10128741378758388,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 6.659460094882439,
-            "delta": 0.16156356613873868,
+            "delta": 0.11815266412586567,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 6.692694298850231,
-            "delta": 0.19479777010653088,
+            "delta": 0.15138686809365787,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 6.720428437907824,
-            "delta": 0.22253190916412358,
+            "delta": 0.17912100715125057,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 6.775790330754345,
-            "delta": 0.2778938020106443,
+            "delta": 0.23448289999777128,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 6.775967245066928,
-            "delta": 0.2780707163232279,
+            "delta": 0.23465981431035488,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 6.778010846538864,
-            "delta": 0.2801143177951637,
+            "delta": 0.2367034157822907,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 6.7962572137484365,
-            "delta": 0.2983606850047362,
+            "delta": 0.2549497829918632,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 6.807613971832701,
-            "delta": 0.30971744308900107,
+            "delta": 0.26630654107612806,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 6.86888497936963,
-            "delta": 0.37098845062593,
+            "delta": 0.327577548613057,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 6.982371299623421,
-            "delta": 0.4844747708797206,
+            "delta": 0.44106386886684756,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 7.018485766214702,
-            "delta": 0.5205892374710022,
+            "delta": 0.47717833545812915,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 7.0697306708140175,
-            "delta": 0.5718341420703172,
+            "delta": 0.5284232400574442,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 7.0718107760970925,
-            "delta": 0.5739142473533922,
+            "delta": 0.5305033453405192,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 7.153465361127506,
-            "delta": 0.655568832383806,
+            "delta": 0.612157930370933,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 7.397127773714191,
-            "delta": 0.8992312449704905,
+            "delta": 0.8558203429576174,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 7.425350485469409,
-            "delta": 0.9274539567257083,
+            "delta": 0.8840430547128353,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 7.426550626345673,
-            "delta": 0.9286540976019726,
+            "delta": 0.8852431955890996,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 7.429387701104265,
-            "delta": 0.9314911723605643,
+            "delta": 0.8880802703476913,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 7.429837957400135,
+            "delta": 0.8885305266435619,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 7.4299300743182295,
-            "delta": 0.9320335455745292,
+            "delta": 0.8886226435616562,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 7.475683127572827,
-            "delta": 0.9777865988291268,
+            "delta": 0.9343756968162538,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 7.493116349463483,
-            "delta": 0.9952198207197824,
+            "delta": 0.9518089187069094,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 7.561093848337357,
-            "delta": 1.063197319593657,
+            "delta": 1.019786417580784,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 7.582973129507963,
+            "delta": 1.0416656987513901,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 7.602485390520507,
-            "delta": 1.104588861776807,
+            "delta": 1.061177959763934,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 7.658659290437626,
-            "delta": 1.1607627616939258,
+            "delta": 1.1173518596810528,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 7.670278460976202,
-            "delta": 1.1723819322325015,
+            "delta": 1.1289710302196285,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 7.801807581321778,
-            "delta": 1.3039110525780782,
+            "delta": 1.2605001505652051,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 7.830228145654035,
-            "delta": 1.3323316169103343,
+            "delta": 1.2889207148974613,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 7.863523437994936,
-            "delta": 1.3656269092512359,
+            "delta": 1.3222160072383629,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 7.8913571193129775,
-            "delta": 1.3934605905692772,
+            "delta": 1.3500496885564042,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 7.927678018036466,
-            "delta": 1.4297814892927656,
+            "delta": 1.3863705872798926,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 8.205581515754307,
-            "delta": 1.707684987010607,
+            "delta": 1.664274084997734,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 8.285938414369914,
-            "delta": 1.788041885626214,
+            "delta": 1.744630983613341,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 8.395604772545859,
-            "delta": 1.8977082438021586,
+            "delta": 1.8542973417892856,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 8.477964092460088,
-            "delta": 1.9800675637163874,
+            "delta": 1.9366566617035144,
             "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 9.606059659338637,
+            "delta": 3.064752228582064,
+            "too_close": false
           }
         ]
       },
@@ -5223,439 +5553,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Usada Pekora",
             "value": 2501.010904915945,
-            "delta": 56.50170755222306,
+            "delta": 56.19018222789081,
             "too_close": false
           },
           {
             "name": "Juufuutei Raden",
             "value": 2330.7523275602807,
-            "delta": 45.84771239002714,
+            "delta": 45.557394433654295,
             "too_close": false
           },
           {
             "name": "Gigi Murin",
             "value": 2131.9154374042378,
-            "delta": 33.40541844695439,
+            "delta": 33.139867566396134,
             "too_close": false
           },
           {
             "name": "Sakura Miko",
             "value": 2105.5187752431966,
-            "delta": 31.753637283680767,
+            "delta": 31.491374365092128,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 1933.228930958278,
-            "delta": 20.97253482167347,
+            "delta": 20.731732285170533,
             "too_close": false
           },
           {
             "name": "Akai Haato",
             "value": 1924.8703450389485,
-            "delta": 20.4494931322007,
+            "delta": 20.209731739174753,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 1866.1821931918744,
-            "delta": 16.777059733730603,
+            "delta": 16.544608522960424,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 1843.7617431270282,
-            "delta": 15.374091553007819,
+            "delta": 15.144433028172898,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 1832.2706374528434,
-            "delta": 14.655031249776783,
+            "delta": 14.426804054335541,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 1809.084276054171,
+            "delta": 12.978796768584777,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 1798.8662014555352,
-            "delta": 12.564735976324815,
+            "delta": 12.340669629497913,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 1793.9551971585809,
-            "delta": 12.257428016667781,
+            "delta": 12.033973383369778,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 1793.0435182773829,
-            "delta": 12.20037936431433,
+            "delta": 11.977038289521214,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 1785.411259653164,
-            "delta": 11.722787881277362,
+            "delta": 11.500397478805846,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 1780.8786977808606,
-            "delta": 11.439161100119666,
+            "delta": 11.2173352724785,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 1770.8761403446208,
-            "delta": 10.81324726840316,
+            "delta": 10.592667356940666,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 1767.9266091546413,
-            "delta": 10.628679233612504,
+            "delta": 10.408466715054532,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 1753.9270135276217,
-            "delta": 9.752649218564313,
+            "delta": 9.53418048631276,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 1750.7722385674333,
-            "delta": 9.555237976877184,
+            "delta": 9.337162202645445,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 1749.7798471064284,
-            "delta": 9.493138704178206,
+            "delta": 9.275186541991154,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 1731.055169547707,
-            "delta": 8.321434892113789,
+            "delta": 8.10581507131638,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 1718.6309713989885,
+            "delta": 7.329913707164204,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 1703.693870728224,
-            "delta": 6.609291223456082,
+            "delta": 6.397079519541382,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 1701.5436536249663,
+            "delta": 6.262796697932238,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 1696.8495808012678,
-            "delta": 6.181007181013198,
+            "delta": 5.969648000226302,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 1688.0552847751976,
-            "delta": 5.630700766077368,
+            "delta": 5.420437000714862,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 1687.1522000837053,
-            "delta": 5.574189898409809,
+            "delta": 5.364038621061984,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 1680.9895237448216,
-            "delta": 5.1885580851973145,
+            "delta": 4.97917442935063,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 1680.8264114892495,
-            "delta": 5.178351273835724,
+            "delta": 4.968987935212876,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 1669.2413526410803,
-            "delta": 4.453411815048214,
+            "delta": 4.245491508604049,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 1667.2385411453388,
-            "delta": 4.328085124799608,
+            "delta": 4.120414288079699,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 1661.9580904657373,
-            "delta": 3.997658917389413,
+            "delta": 3.790645812352045,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 1659.1535359576544,
+            "delta": 3.6154990831536615,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 1654.4666679623263,
-            "delta": 3.5288803081180653,
+            "delta": 3.3228003328885425,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 1649.452069803568,
-            "delta": 3.215089923201586,
+            "delta": 3.00963456512775,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 1646.0439039422035,
-            "delta": 3.001822649605801,
+            "delta": 2.7967918118622315,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 1617.3120834084461,
-            "delta": 1.2039180639925595,
+            "delta": 1.002466054990947,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 1604.0591018085545,
-            "delta": 0.3746077053434327,
+            "delta": 0.17480648458234604,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 1602.5327986039047,
-            "delta": 0.27909870244360313,
+            "delta": 0.0794875976471987,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 1599.9871923988853,
-            "delta": 0.11980642704489952,
+            "delta": -0.0794875976471987,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 1598.0725987167793,
-            "delta": 0.0,
+            "delta": -0.19905554335775122,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 1588.3230824329482,
-            "delta": -0.6100796854698443,
+            "delta": -0.8079208313947706,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 1586.09869468209,
-            "delta": -0.7492715940630168,
+            "delta": -0.946835670777979,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 1579.9894216091236,
-            "delta": -1.1315616776219173,
+            "delta": -1.3283647847338487,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 1571.2810909237044,
-            "delta": -1.6764887787067972,
+            "delta": -1.872207178216767,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 1566.494387123044,
-            "delta": -1.9760185875843272,
+            "delta": -2.1711407564057095,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 1562.5755805885838,
-            "delta": -2.221239395300245,
+            "delta": -2.4158734385104075,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 1553.9826992344026,
-            "delta": -2.7589422106217176,
+            "delta": -2.952505926571203,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 1552.8118916632302,
+            "delta": -3.025623819634271,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 1549.9339313739158,
-            "delta": -3.012295397688314,
+            "delta": -3.2053548000746557,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 1548.0898617372281,
-            "delta": -3.1276887557978528,
+            "delta": -3.3205184613082084,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 1532.1885781727824,
-            "delta": -4.122717616014471,
+            "delta": -4.313566661420564,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 1524.0581255007223,
-            "delta": -4.631483780867596,
+            "delta": -4.821320099019822,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 1510.527315236039,
-            "delta": -5.478179373767967,
+            "delta": -5.666330297407162,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 1508.068714565713,
-            "delta": -5.632027244778348,
+            "delta": -5.819871925701947,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 1505.6606001013597,
-            "delta": -5.782715922269399,
+            "delta": -5.970260649027248,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 1493.7682823548585,
-            "delta": -6.526882223353003,
+            "delta": -6.712945645836744,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 1490.8166517706754,
-            "delta": -6.711581628533536,
+            "delta": -6.897277396612722,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 1481.2679865376094,
-            "delta": -7.3090929831949865,
+            "delta": -7.493599371800519,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 1467.2014655889097,
-            "delta": -8.189310875673394,
+            "delta": -8.372065141770314,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 1459.151200242318,
-            "delta": -8.69305928817079,
+            "delta": -8.874810815128065,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 1458.0345954952636,
-            "delta": -8.762931254435092,
+            "delta": -8.944543697370266,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 1446.858763461359,
-            "delta": -9.462263189847697,
+            "delta": -9.642483573798955,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 1422.6755979364298,
-            "delta": -10.975533960171136,
+            "delta": -11.152742094768065,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 1415.5133775377599,
-            "delta": -11.42371262266877,
+            "delta": -11.600028632793835,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 1402.2773104300773,
-            "delta": -12.251964550541816,
+            "delta": -12.426631879291483,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 1393.6035279317637,
-            "delta": -12.794729785693104,
+            "delta": -12.968316710154792,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 1393.02350120688,
-            "delta": -12.831025178364852,
+            "delta": -13.00453985483544,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 1380.2025084756951,
-            "delta": -13.633303669434637,
+            "delta": -13.805221366095587,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 1378.9839836091817,
-            "delta": -13.709553325895296,
+            "delta": -13.881319243388269,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 1357.667780524895,
-            "delta": -15.043422832287135,
+            "delta": -15.212533608586465,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 1351.3577825628727,
-            "delta": -15.438273352037557,
+            "delta": -15.60659815648936,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 1344.0336585556888,
-            "delta": -15.896583194347913,
+            "delta": -16.063995707652843,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 1335.768222851194,
-            "delta": -16.413795973738022,
+            "delta": -16.580178946334623,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 1333.95785368118,
-            "delta": -16.527080512342064,
+            "delta": -16.693237985784805,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 1282.041339442718,
-            "delta": -19.775776114791544,
+            "delta": -19.935466879550777,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 1271.50151953448,
-            "delta": -20.435309349808605,
+            "delta": -20.593687277103268,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 1178.6140227962478,
-            "delta": -26.247779747762923,
+            "delta": -26.394587630524423,
             "too_close": true
           }
         ]
@@ -5671,439 +6031,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Kiryu Coco",
             "value": 1178.6140227962478,
-            "delta": -26.247779747762923,
+            "delta": -26.394587630524423,
             "too_close": false
           },
           {
             "name": "Tsunomaki Watame",
             "value": 1271.50151953448,
-            "delta": -20.435309349808605,
+            "delta": -20.593687277103268,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 1282.041339442718,
-            "delta": -19.775776114791544,
+            "delta": -19.935466879550777,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 1333.95785368118,
-            "delta": -16.527080512342064,
+            "delta": -16.693237985784805,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 1335.768222851194,
-            "delta": -16.413795973738022,
+            "delta": -16.580178946334623,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 1344.0336585556888,
-            "delta": -15.896583194347913,
+            "delta": -16.063995707652843,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 1351.3577825628727,
-            "delta": -15.438273352037557,
+            "delta": -15.60659815648936,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 1357.667780524895,
-            "delta": -15.043422832287135,
+            "delta": -15.212533608586465,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 1378.9839836091817,
-            "delta": -13.709553325895296,
+            "delta": -13.881319243388269,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 1380.2025084756951,
-            "delta": -13.633303669434637,
+            "delta": -13.805221366095587,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 1393.02350120688,
-            "delta": -12.831025178364852,
+            "delta": -13.00453985483544,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 1393.6035279317637,
-            "delta": -12.794729785693104,
+            "delta": -12.968316710154792,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 1402.2773104300773,
-            "delta": -12.251964550541816,
+            "delta": -12.426631879291483,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 1415.5133775377599,
-            "delta": -11.42371262266877,
+            "delta": -11.600028632793835,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 1422.6755979364298,
-            "delta": -10.975533960171136,
+            "delta": -11.152742094768065,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 1446.858763461359,
-            "delta": -9.462263189847697,
+            "delta": -9.642483573798955,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 1458.0345954952636,
-            "delta": -8.762931254435092,
+            "delta": -8.944543697370266,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 1459.151200242318,
-            "delta": -8.69305928817079,
+            "delta": -8.874810815128065,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 1467.2014655889097,
-            "delta": -8.189310875673394,
+            "delta": -8.372065141770314,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 1481.2679865376094,
-            "delta": -7.3090929831949865,
+            "delta": -7.493599371800519,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 1490.8166517706754,
-            "delta": -6.711581628533536,
+            "delta": -6.897277396612722,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 1493.7682823548585,
-            "delta": -6.526882223353003,
+            "delta": -6.712945645836744,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 1505.6606001013597,
-            "delta": -5.782715922269399,
+            "delta": -5.970260649027248,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 1508.068714565713,
-            "delta": -5.632027244778348,
+            "delta": -5.819871925701947,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 1510.527315236039,
-            "delta": -5.478179373767967,
+            "delta": -5.666330297407162,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 1524.0581255007223,
-            "delta": -4.631483780867596,
+            "delta": -4.821320099019822,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 1532.1885781727824,
-            "delta": -4.122717616014471,
+            "delta": -4.313566661420564,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 1548.0898617372281,
-            "delta": -3.1276887557978528,
+            "delta": -3.3205184613082084,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 1549.9339313739158,
-            "delta": -3.012295397688314,
+            "delta": -3.2053548000746557,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 1552.8118916632302,
+            "delta": -3.025623819634271,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 1553.9826992344026,
-            "delta": -2.7589422106217176,
+            "delta": -2.952505926571203,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 1562.5755805885838,
-            "delta": -2.221239395300245,
+            "delta": -2.4158734385104075,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 1566.494387123044,
-            "delta": -1.9760185875843272,
+            "delta": -2.1711407564057095,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 1571.2810909237044,
-            "delta": -1.6764887787067972,
+            "delta": -1.872207178216767,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 1579.9894216091236,
-            "delta": -1.1315616776219173,
+            "delta": -1.3283647847338487,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 1586.09869468209,
-            "delta": -0.7492715940630168,
+            "delta": -0.946835670777979,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 1588.3230824329482,
-            "delta": -0.6100796854698443,
+            "delta": -0.8079208313947706,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 1598.0725987167793,
-            "delta": 0.0,
+            "delta": -0.19905554335775122,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 1599.9871923988853,
-            "delta": 0.11980642704489952,
+            "delta": -0.0794875976471987,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 1602.5327986039047,
-            "delta": 0.27909870244360313,
+            "delta": 0.0794875976471987,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 1604.0591018085545,
-            "delta": 0.3746077053434327,
+            "delta": 0.17480648458234604,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 1617.3120834084461,
-            "delta": 1.2039180639925595,
+            "delta": 1.002466054990947,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 1646.0439039422035,
-            "delta": 3.001822649605801,
+            "delta": 2.7967918118622315,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 1649.452069803568,
-            "delta": 3.215089923201586,
+            "delta": 3.00963456512775,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 1654.4666679623263,
-            "delta": 3.5288803081180653,
+            "delta": 3.3228003328885425,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 1659.1535359576544,
+            "delta": 3.6154990831536615,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 1661.9580904657373,
-            "delta": 3.997658917389413,
+            "delta": 3.790645812352045,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 1667.2385411453388,
-            "delta": 4.328085124799608,
+            "delta": 4.120414288079699,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 1669.2413526410803,
-            "delta": 4.453411815048214,
+            "delta": 4.245491508604049,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 1680.8264114892495,
-            "delta": 5.178351273835724,
+            "delta": 4.968987935212876,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 1680.9895237448216,
-            "delta": 5.1885580851973145,
+            "delta": 4.97917442935063,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 1687.1522000837053,
-            "delta": 5.574189898409809,
+            "delta": 5.364038621061984,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 1688.0552847751976,
-            "delta": 5.630700766077368,
+            "delta": 5.420437000714862,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 1696.8495808012678,
-            "delta": 6.181007181013198,
+            "delta": 5.969648000226302,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 1701.5436536249663,
+            "delta": 6.262796697932238,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 1703.693870728224,
-            "delta": 6.609291223456082,
+            "delta": 6.397079519541382,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 1718.6309713989885,
+            "delta": 7.329913707164204,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 1731.055169547707,
-            "delta": 8.321434892113789,
+            "delta": 8.10581507131638,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 1749.7798471064284,
-            "delta": 9.493138704178206,
+            "delta": 9.275186541991154,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 1750.7722385674333,
-            "delta": 9.555237976877184,
+            "delta": 9.337162202645445,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 1753.9270135276217,
-            "delta": 9.752649218564313,
+            "delta": 9.53418048631276,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 1767.9266091546413,
-            "delta": 10.628679233612504,
+            "delta": 10.408466715054532,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 1770.8761403446208,
-            "delta": 10.81324726840316,
+            "delta": 10.592667356940666,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 1780.8786977808606,
-            "delta": 11.439161100119666,
+            "delta": 11.2173352724785,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 1785.411259653164,
-            "delta": 11.722787881277362,
+            "delta": 11.500397478805846,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 1793.0435182773829,
-            "delta": 12.20037936431433,
+            "delta": 11.977038289521214,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 1793.9551971585809,
-            "delta": 12.257428016667781,
+            "delta": 12.033973383369778,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 1798.8662014555352,
-            "delta": 12.564735976324815,
+            "delta": 12.340669629497913,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 1809.084276054171,
+            "delta": 12.978796768584777,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 1832.2706374528434,
-            "delta": 14.655031249776783,
+            "delta": 14.426804054335541,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 1843.7617431270282,
-            "delta": 15.374091553007819,
+            "delta": 15.144433028172898,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 1866.1821931918744,
-            "delta": 16.777059733730603,
+            "delta": 16.544608522960424,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 1924.8703450389485,
-            "delta": 20.4494931322007,
+            "delta": 20.209731739174753,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 1933.228930958278,
-            "delta": 20.97253482167347,
+            "delta": 20.731732285170533,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 2105.5187752431966,
-            "delta": 31.753637283680767,
+            "delta": 31.491374365092128,
             "too_close": false
           },
           {
             "name": "Gigi Murin",
             "value": 2131.9154374042378,
-            "delta": 33.40541844695439,
+            "delta": 33.139867566396134,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 2330.7523275602807,
-            "delta": 45.84771239002714,
+            "delta": 45.557394433654295,
             "too_close": false
           },
           {
             "name": "Usada Pekora",
             "value": 2501.010904915945,
-            "delta": 56.50170755222306,
+            "delta": 56.19018222789081,
             "too_close": false
           }
         ]
@@ -6119,439 +6509,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Shiranui Flare",
             "value": 24.235926077491346,
-            "delta": 2.6449635042228117,
+            "delta": 2.6481056904156297,
             "too_close": false
           },
           {
             "name": "Koseki Bijou",
             "value": 23.91052127241573,
-            "delta": 2.319558699147194,
+            "delta": 2.322700885340012,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 23.874495131017078,
-            "delta": 2.2835325577485435,
+            "delta": 2.2866747439413615,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 23.784780555790253,
-            "delta": 2.1938179825217183,
+            "delta": 2.1969601687145364,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 23.585610832403106,
-            "delta": 1.9946482591345713,
+            "delta": 1.9977904453273894,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 23.497427958096445,
-            "delta": 1.9064653848279107,
+            "delta": 1.9096075710207288,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 23.43631754393777,
-            "delta": 1.8453549706692343,
+            "delta": 1.8484971568620523,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 23.31129391321787,
-            "delta": 1.720331339949336,
+            "delta": 1.723473526142154,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 23.16699043021847,
-            "delta": 1.5760278569499349,
+            "delta": 1.5791700431427529,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 23.129670216095914,
-            "delta": 1.5387076428273794,
+            "delta": 1.5418498290201974,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 22.94899876745137,
-            "delta": 1.3580361941828372,
+            "delta": 1.3611783803756552,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 22.79828454463795,
-            "delta": 1.2073219713694172,
+            "delta": 1.2104641575622352,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 22.76939450901065,
+            "delta": 1.1815741219349327,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 22.702781440398596,
-            "delta": 1.1118188671300615,
+            "delta": 1.1149610533228795,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 22.6565074853101,
-            "delta": 1.0655449120415668,
+            "delta": 1.0686870982343848,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 22.60182937497965,
-            "delta": 1.010866801711117,
+            "delta": 1.0140089879039351,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 22.50981935935892,
-            "delta": 0.9188567860903873,
+            "delta": 0.9219989722832054,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 22.339414858921156,
-            "delta": 0.7484522856526219,
+            "delta": 0.7515944718454399,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 22.33923783893686,
-            "delta": 0.748275265668326,
+            "delta": 0.7514174518611441,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 22.33788764810854,
-            "delta": 0.7469250748400071,
+            "delta": 0.7500672610328252,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 22.329487084419966,
-            "delta": 0.7385245111514323,
+            "delta": 0.7416666973442503,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 22.250143897067097,
-            "delta": 0.6591813237985633,
+            "delta": 0.6623235099913813,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 22.24770530791445,
-            "delta": 0.6567427346459169,
+            "delta": 0.659884920838735,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 22.194547873642247,
-            "delta": 0.6035853003737124,
+            "delta": 0.6067274865665304,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 22.191237444191664,
-            "delta": 0.6002748709231298,
+            "delta": 0.6034170571159478,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 22.188457642945092,
-            "delta": 0.5974950696765582,
+            "delta": 0.6006372558693762,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 22.186243128171064,
-            "delta": 0.59528055490253,
+            "delta": 0.598422741095348,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 22.034931275988637,
-            "delta": 0.44396870272010247,
+            "delta": 0.4471108889129205,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 22.034688654437083,
-            "delta": 0.44372608116854906,
+            "delta": 0.4468682673613671,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 22.01344782919185,
-            "delta": 0.4224852559233163,
+            "delta": 0.42562744211613435,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 21.993807929875878,
-            "delta": 0.4028453566073438,
+            "delta": 0.4059875428001618,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 21.927415420100758,
-            "delta": 0.33645284683222343,
+            "delta": 0.33959503302504146,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 21.907358446514746,
-            "delta": 0.3163958732462113,
+            "delta": 0.31953805943902935,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 21.902137341008967,
+            "delta": 0.31431695393325043,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 21.81143808307456,
-            "delta": 0.22047550980602537,
+            "delta": 0.2236176959988434,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 21.810065811560463,
-            "delta": 0.2191032382919289,
+            "delta": 0.22224542448474693,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 21.767854377693,
-            "delta": 0.17689180442446428,
+            "delta": 0.1800339906172823,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 21.61299725171709,
-            "delta": 0.022034678448555667,
+            "delta": 0.025176864641373697,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 21.590962573268534,
-            "delta": 0.0,
+            "delta": 0.0031421861928180306,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 21.584678200882898,
-            "delta": -0.006284372385636061,
+            "delta": -0.0031421861928180306,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 21.561365836426397,
-            "delta": -0.02959673684213726,
+            "delta": -0.02645455064931923,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 21.542903092901277,
-            "delta": -0.04805948036725738,
+            "delta": -0.04491729417443935,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 21.530762747612712,
-            "delta": -0.060199825655821826,
+            "delta": -0.057057639463003795,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 21.494988752670462,
-            "delta": -0.09597382059807202,
+            "delta": -0.092831634405254,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 21.482738420419754,
-            "delta": -0.10822415284878062,
+            "delta": -0.10508196665596259,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 21.48232111957855,
-            "delta": -0.10864145368998379,
+            "delta": -0.10549926749716576,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 21.44204627472699,
-            "delta": -0.1489162985415433,
+            "delta": -0.14577411234872528,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 21.3778229632407,
-            "delta": -0.21313961002783444,
+            "delta": -0.2099974238350164,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 21.250164215389326,
-            "delta": -0.3407983578792084,
+            "delta": -0.3376561716863904,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 21.236188486980645,
-            "delta": -0.35477408628788965,
+            "delta": -0.3516319000950716,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 21.21738626334041,
-            "delta": -0.37357630992812574,
+            "delta": -0.3704341237353077,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 21.133918155084487,
-            "delta": -0.4570444181840472,
+            "delta": -0.45390223199122914,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 21.085236572370732,
-            "delta": -0.505726000897802,
+            "delta": -0.5025838147049839,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 21.066187058255025,
-            "delta": -0.5247755150135092,
+            "delta": -0.5216333288206911,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 21.0628502591789,
-            "delta": -0.5281123140896327,
+            "delta": -0.5249701278968146,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 21.06006445989068,
-            "delta": -0.5308981133778552,
+            "delta": -0.5277559271850372,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 21.037018428277964,
+            "delta": -0.5508019587977522,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 21.004572410105716,
-            "delta": -0.5863901631628181,
+            "delta": -0.5832479769700001,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 20.970370280956875,
-            "delta": -0.6205922923116596,
+            "delta": -0.6174501061188415,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 20.71642827842407,
-            "delta": -0.8745342948444659,
+            "delta": -0.8713921086516478,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 20.664054935763033,
-            "delta": -0.9269076375055008,
+            "delta": -0.9237654513126827,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 20.65926948288449,
+            "delta": -0.9285509041912263,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 20.644485283307716,
-            "delta": -0.9464772899608178,
+            "delta": -0.9433351037679998,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 20.601013482505245,
-            "delta": -0.9899490907632895,
+            "delta": -0.9868069045704715,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 20.383307915973404,
-            "delta": -1.20765465729513,
+            "delta": -1.204512471102312,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 20.365401397818612,
-            "delta": -1.225561175449922,
+            "delta": -1.222418989257104,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 20.328257812525344,
-            "delta": -1.2627047607431905,
+            "delta": -1.2595625745503725,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 20.262519741118254,
-            "delta": -1.3284428321502801,
+            "delta": -1.325300645957462,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 20.229514677542838,
-            "delta": -1.3614478957256964,
+            "delta": -1.3583057095328783,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 20.180824876913874,
-            "delta": -1.41013769635466,
+            "delta": -1.4069955101618419,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 20.05587042527918,
-            "delta": -1.535092147989353,
+            "delta": -1.5319499617965349,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 20.0185633131532,
-            "delta": -1.5723992601153327,
+            "delta": -1.5692570739225147,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 19.989605905610073,
-            "delta": -1.601356667658461,
+            "delta": -1.598214481465643,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 19.765616998201473,
-            "delta": -1.825345575067061,
+            "delta": -1.822203388874243,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 19.75951924069447,
+            "delta": -1.8283011463812464,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 19.445229328828,
-            "delta": -2.1457332444405353,
+            "delta": -2.1425910582477172,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 19.44464322089878,
-            "delta": -2.146319352369755,
+            "delta": -2.1431771661769368,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 19.162386880014743,
-            "delta": -2.4285756932537907,
+            "delta": -2.4254335070609727,
             "too_close": true
           }
         ]
@@ -6567,439 +6987,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Ouro Kronii",
             "value": 23.152005459960442,
-            "delta": 10.344621351141843,
+            "delta": 10.348978992135157,
             "too_close": false
           },
           {
             "name": "Kaela Kovalskia",
             "value": 19.601975253945692,
-            "delta": 6.794591145127093,
+            "delta": 6.798948786120407,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 19.29272361536156,
-            "delta": 6.48533950654296,
+            "delta": 6.489697147536274,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 19.075900809294435,
-            "delta": 6.2685167004758355,
+            "delta": 6.27287434146915,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 17.560281807391352,
-            "delta": 4.7528976985727525,
+            "delta": 4.757255339566067,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 16.967072971799308,
-            "delta": 4.159688862980708,
+            "delta": 4.164046503974022,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 15.649480982669592,
-            "delta": 2.842096873850993,
+            "delta": 2.8464545148443072,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 15.305370002358153,
-            "delta": 2.4979858935395534,
+            "delta": 2.5023435345328675,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 15.258630942377946,
-            "delta": 2.451246833559347,
+            "delta": 2.4556044745526613,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 14.630396847121906,
-            "delta": 1.8230127383033068,
+            "delta": 1.827370379296621,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 14.579814120421446,
-            "delta": 1.7724300116028466,
+            "delta": 1.7767876525961608,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 14.457052698897721,
-            "delta": 1.6496685900791217,
+            "delta": 1.6540262310724358,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 14.374452065878739,
+            "delta": 1.5714255980534535,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 14.313929083273841,
-            "delta": 1.5065449744552417,
+            "delta": 1.5109026154485559,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 14.23489602537051,
-            "delta": 1.4275119165519108,
+            "delta": 1.431869557545225,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 14.221972141858146,
-            "delta": 1.4145880330395464,
+            "delta": 1.4189456740328605,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 14.194273746924289,
-            "delta": 1.3868896381056892,
+            "delta": 1.3912472790990034,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 14.140536060146836,
-            "delta": 1.3331519513282366,
+            "delta": 1.3375095923215508,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 14.124243339789498,
-            "delta": 1.3168592309708984,
+            "delta": 1.3212168719642126,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 14.038019349528376,
+            "delta": 1.234992881703091,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 13.916956487193826,
-            "delta": 1.1095723783752263,
+            "delta": 1.1139300193685404,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 13.906092992453068,
-            "delta": 1.098708883634469,
+            "delta": 1.103066524627783,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 13.649902043372604,
-            "delta": 0.8425179345540048,
+            "delta": 0.846875575547319,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 13.54497687089008,
-            "delta": 0.7375927620714808,
+            "delta": 0.741950403064795,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 13.45906937495479,
-            "delta": 0.6516852661361909,
+            "delta": 0.6560429071295051,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 13.386232951036177,
-            "delta": 0.5788488422175782,
+            "delta": 0.5832064832108923,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 13.34235714142843,
-            "delta": 0.5349730326098303,
+            "delta": 0.5393306736031445,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 13.322035383574196,
-            "delta": 0.5146512747555967,
+            "delta": 0.5190089157489108,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 13.308167091525089,
-            "delta": 0.5007829827064896,
+            "delta": 0.5051406236998037,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 13.279491025293083,
-            "delta": 0.472106916474484,
+            "delta": 0.47646455746779814,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 13.27094706807638,
-            "delta": 0.46356295925778035,
+            "delta": 0.4679206002510945,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 13.228311255547732,
-            "delta": 0.4209271467291327,
+            "delta": 0.4252847877224468,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 13.023369765250852,
-            "delta": 0.21598565643225243,
+            "delta": 0.22034329742556658,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 13.012249949443541,
-            "delta": 0.20486584062494195,
+            "delta": 0.2092234816182561,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 12.993974124614255,
-            "delta": 0.18659001579565526,
+            "delta": 0.1909476567889694,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 12.958122095301405,
-            "delta": 0.150737986482806,
+            "delta": 0.15509562747612016,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 12.919582286668906,
-            "delta": 0.11219817785030628,
+            "delta": 0.11655581884362043,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 12.868855851585264,
-            "delta": 0.061471742766665116,
+            "delta": 0.06582938375997927,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 12.8073841088186,
-            "delta": 0.0,
+            "delta": 0.004357640993314149,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 12.798668826831971,
-            "delta": -0.008715281986628298,
+            "delta": -0.004357640993314149,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 12.664647868214404,
-            "delta": -0.14273624060419543,
+            "delta": -0.13837859961088128,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 12.639551126676938,
-            "delta": -0.1678329821416611,
+            "delta": -0.16347534114834694,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 12.512729956546355,
-            "delta": -0.2946541522722441,
+            "delta": -0.29029651127892997,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 12.467953818853822,
-            "delta": -0.33943028996477764,
+            "delta": -0.3350726489714635,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 12.433618568850555,
-            "delta": -0.3737655399680442,
+            "delta": -0.36940789897473003,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 12.407026642176586,
-            "delta": -0.40035746664201355,
+            "delta": -0.3959998256486994,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 12.294538846739773,
-            "delta": -0.5128452620788266,
+            "delta": -0.5084876210855125,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 12.26377843611546,
-            "delta": -0.5436056727031389,
+            "delta": -0.5392480317098247,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 12.192278520226761,
-            "delta": -0.6151055885918382,
+            "delta": -0.610747947598524,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 12.139394383520855,
-            "delta": -0.667989725297744,
+            "delta": -0.6636320843044299,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 12.114441773493096,
-            "delta": -0.6929423353255029,
+            "delta": -0.6885846943321887,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 12.110676420955446,
-            "delta": -0.6967076878631531,
+            "delta": -0.6923500468698389,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 12.075379064831878,
-            "delta": -0.732005043986721,
+            "delta": -0.7276474029934068,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 12.072580950361466,
-            "delta": -0.7348031584571331,
+            "delta": -0.7304455174638189,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 12.060397435156915,
-            "delta": -0.7469866736616844,
+            "delta": -0.7426290326683702,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 11.953978617548632,
-            "delta": -0.8534054912699673,
+            "delta": -0.8490478502766532,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 11.95179006043658,
-            "delta": -0.8555940483820201,
+            "delta": -0.851236407388706,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 11.950345219075736,
-            "delta": -0.8570388897428636,
+            "delta": -0.8526812487495494,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 11.899556867599188,
-            "delta": -0.9078272412194117,
+            "delta": -0.9034696002260976,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 11.892919884847537,
+            "delta": -0.9101065829777486,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 11.814051062084676,
-            "delta": -0.9933330467339232,
+            "delta": -0.988975405740609,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 11.805945046184394,
-            "delta": -1.001439062634205,
+            "delta": -0.9970814216408908,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 11.790101531534933,
-            "delta": -1.017282577283666,
+            "delta": -1.0129249362903519,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 11.758097913478938,
+            "delta": -1.0449285543463471,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 11.60792358217872,
-            "delta": -1.1994605266398786,
+            "delta": -1.1951028856465644,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 11.599566330648814,
-            "delta": -1.207817778169785,
+            "delta": -1.2034601371764708,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 11.466363165957986,
-            "delta": -1.341020942860613,
+            "delta": -1.3366633018672989,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 11.454743514023546,
-            "delta": -1.3526405947950533,
+            "delta": -1.3482829538017391,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 11.429737645582023,
-            "delta": -1.3776464632365766,
+            "delta": -1.3732888222432624,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 11.358689796281084,
+            "delta": -1.4443366715442014,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 11.174229502722762,
-            "delta": -1.6331546060958377,
+            "delta": -1.6287969651025236,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 11.093143712672088,
-            "delta": -1.7142403961465114,
+            "delta": -1.7098827551531972,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 10.92893998831979,
-            "delta": -1.8784441204988092,
+            "delta": -1.874086479505495,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 10.918472080472112,
-            "delta": -1.8889120283464873,
+            "delta": -1.8845543873531732,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 10.830339677587325,
-            "delta": -1.977044431231274,
+            "delta": -1.97268679023796,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 10.689574989559148,
-            "delta": -2.1178091192594515,
+            "delta": -2.1134514782661373,
             "too_close": true
           },
           {
             "name": "Cecilia Immergreen",
             "value": 10.403809217051734,
-            "delta": -2.4035748917668656,
+            "delta": -2.3992172507735514,
             "too_close": true
           },
           {
             "name": "Juufuutei Raden",
             "value": 9.529049139624297,
-            "delta": -3.2783349691943027,
+            "delta": -3.2739773282009885,
             "too_close": true
           }
         ]
@@ -7015,439 +7465,469 @@ window.SITE_DATA_V2 = {
           {
             "name": "Juufuutei Raden",
             "value": 9.529049139624297,
-            "delta": -3.2783349691943027,
+            "delta": -3.2739773282009885,
             "too_close": false
           },
           {
             "name": "Cecilia Immergreen",
             "value": 10.403809217051734,
-            "delta": -2.4035748917668656,
+            "delta": -2.3992172507735514,
             "too_close": true
           },
           {
             "name": "Koganei Niko",
             "value": 10.689574989559148,
-            "delta": -2.1178091192594515,
+            "delta": -2.1134514782661373,
             "too_close": true
           },
           {
             "name": "FUWAMOCO",
             "value": 10.830339677587325,
-            "delta": -1.977044431231274,
+            "delta": -1.97268679023796,
             "too_close": true
           },
           {
             "name": "Kiryu Coco",
             "value": 10.918472080472112,
-            "delta": -1.8889120283464873,
+            "delta": -1.8845543873531732,
             "too_close": true
           },
           {
             "name": "Yukihana Lamy",
             "value": 10.92893998831979,
-            "delta": -1.8784441204988092,
+            "delta": -1.874086479505495,
             "too_close": true
           },
           {
             "name": "Hakui Koyori",
             "value": 11.093143712672088,
-            "delta": -1.7142403961465114,
+            "delta": -1.7098827551531972,
             "too_close": true
           },
           {
             "name": "Amane Kanata",
             "value": 11.174229502722762,
-            "delta": -1.6331546060958377,
+            "delta": -1.6287969651025236,
+            "too_close": true
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 11.358689796281084,
+            "delta": -1.4443366715442014,
             "too_close": true
           },
           {
             "name": "Shiori Novella",
             "value": 11.429737645582023,
-            "delta": -1.3776464632365766,
+            "delta": -1.3732888222432624,
             "too_close": true
           },
           {
             "name": "Nakiri Ayame",
             "value": 11.454743514023546,
-            "delta": -1.3526405947950533,
+            "delta": -1.3482829538017391,
             "too_close": true
           },
           {
             "name": "Shiranui Flare",
             "value": 11.466363165957986,
-            "delta": -1.341020942860613,
+            "delta": -1.3366633018672989,
             "too_close": true
           },
           {
             "name": "Otonose Kanade",
             "value": 11.599566330648814,
-            "delta": -1.207817778169785,
+            "delta": -1.2034601371764708,
             "too_close": true
           },
           {
             "name": "Ookami Mio",
             "value": 11.60792358217872,
-            "delta": -1.1994605266398786,
+            "delta": -1.1951028856465644,
+            "too_close": true
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 11.758097913478938,
+            "delta": -1.0449285543463471,
             "too_close": true
           },
           {
             "name": "Gigi Murin",
             "value": 11.790101531534933,
-            "delta": -1.017282577283666,
+            "delta": -1.0129249362903519,
             "too_close": true
           },
           {
             "name": "Raora Panthera",
             "value": 11.805945046184394,
-            "delta": -1.001439062634205,
+            "delta": -0.9970814216408908,
             "too_close": true
           },
           {
             "name": "Pavolia Reine",
             "value": 11.814051062084676,
-            "delta": -0.9933330467339232,
+            "delta": -0.988975405740609,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 11.892919884847537,
+            "delta": -0.9101065829777486,
             "too_close": true
           },
           {
             "name": "Hiodoshi Ao",
             "value": 11.899556867599188,
-            "delta": -0.9078272412194117,
+            "delta": -0.9034696002260976,
             "too_close": true
           },
           {
             "name": "Ichijou Ririka",
             "value": 11.950345219075736,
-            "delta": -0.8570388897428636,
+            "delta": -0.8526812487495494,
             "too_close": true
           },
           {
             "name": "Hoshimachi Suisei",
             "value": 11.95179006043658,
-            "delta": -0.8555940483820201,
+            "delta": -0.851236407388706,
             "too_close": true
           },
           {
             "name": "Natsuiro Matsuri",
             "value": 11.953978617548632,
-            "delta": -0.8534054912699673,
+            "delta": -0.8490478502766532,
             "too_close": true
           },
           {
             "name": "Nekomata Okayu",
             "value": 12.060397435156915,
-            "delta": -0.7469866736616844,
+            "delta": -0.7426290326683702,
             "too_close": true
           },
           {
             "name": "Kikirara Vivi",
             "value": 12.072580950361466,
-            "delta": -0.7348031584571331,
+            "delta": -0.7304455174638189,
             "too_close": true
           },
           {
             "name": "Murasaki Shion",
             "value": 12.075379064831878,
-            "delta": -0.732005043986721,
+            "delta": -0.7276474029934068,
             "too_close": true
           },
           {
             "name": "Minato Aqua",
             "value": 12.110676420955446,
-            "delta": -0.6967076878631531,
+            "delta": -0.6923500468698389,
             "too_close": true
           },
           {
             "name": "Houshou Marine",
             "value": 12.114441773493096,
-            "delta": -0.6929423353255029,
+            "delta": -0.6885846943321887,
             "too_close": true
           },
           {
             "name": "Oozora Subaru",
             "value": 12.139394383520855,
-            "delta": -0.667989725297744,
+            "delta": -0.6636320843044299,
             "too_close": true
           },
           {
             "name": "Omaru Polka",
             "value": 12.192278520226761,
-            "delta": -0.6151055885918382,
+            "delta": -0.610747947598524,
             "too_close": true
           },
           {
             "name": "Shishiro Botan",
             "value": 12.26377843611546,
-            "delta": -0.5436056727031389,
+            "delta": -0.5392480317098247,
             "too_close": true
           },
           {
             "name": "Robocosan",
             "value": 12.294538846739773,
-            "delta": -0.5128452620788266,
+            "delta": -0.5084876210855125,
             "too_close": true
           },
           {
             "name": "Shirogane Noel",
             "value": 12.407026642176586,
-            "delta": -0.40035746664201355,
+            "delta": -0.3959998256486994,
             "too_close": true
           },
           {
             "name": "Tokoyami Towa",
             "value": 12.433618568850555,
-            "delta": -0.3737655399680442,
+            "delta": -0.36940789897473003,
             "too_close": true
           },
           {
             "name": "Isaki Riona",
             "value": 12.467953818853822,
-            "delta": -0.33943028996477764,
+            "delta": -0.3350726489714635,
             "too_close": true
           },
           {
             "name": "Mizumiya Su",
             "value": 12.512729956546355,
-            "delta": -0.2946541522722441,
+            "delta": -0.29029651127892997,
             "too_close": true
           },
           {
             "name": "Kureiji Ollie",
             "value": 12.639551126676938,
-            "delta": -0.1678329821416611,
+            "delta": -0.16347534114834694,
             "too_close": true
           },
           {
             "name": "Elizabeth Rose Bloodflame",
             "value": 12.664647868214404,
-            "delta": -0.14273624060419543,
+            "delta": -0.13837859961088128,
             "too_close": true
           },
           {
             "name": "Ceres Fauna",
             "value": 12.798668826831971,
-            "delta": -0.008715281986628298,
+            "delta": -0.004357640993314149,
             "too_close": true
           },
           {
             "name": "Shirakami Fubuki",
             "value": 12.8073841088186,
-            "delta": 0.0,
+            "delta": 0.004357640993314149,
             "too_close": true
           },
           {
             "name": "Sakamata Chloe",
             "value": 12.868855851585264,
-            "delta": 0.061471742766665116,
+            "delta": 0.06582938375997927,
             "too_close": true
           },
           {
             "name": "AZKi",
             "value": 12.919582286668906,
-            "delta": 0.11219817785030628,
+            "delta": 0.11655581884362043,
             "too_close": true
           },
           {
             "name": "Nerissa Ravencroft",
             "value": 12.958122095301405,
-            "delta": 0.150737986482806,
+            "delta": 0.15509562747612016,
             "too_close": true
           },
           {
             "name": "Nanashi Mumei",
             "value": 12.993974124614255,
-            "delta": 0.18659001579565526,
+            "delta": 0.1909476567889694,
             "too_close": true
           },
           {
             "name": "Ninomae Ina'nis",
             "value": 13.012249949443541,
-            "delta": 0.20486584062494195,
+            "delta": 0.2092234816182561,
             "too_close": true
           },
           {
             "name": "Aki Rosenthal",
             "value": 13.023369765250852,
-            "delta": 0.21598565643225243,
+            "delta": 0.22034329742556658,
             "too_close": true
           },
           {
             "name": "Kazama Iroha",
             "value": 13.228311255547732,
-            "delta": 0.4209271467291327,
+            "delta": 0.4252847877224468,
             "too_close": true
           },
           {
             "name": "Mori Calliope",
             "value": 13.27094706807638,
-            "delta": 0.46356295925778035,
+            "delta": 0.4679206002510945,
             "too_close": true
           },
           {
             "name": "Takanashi Kiara",
             "value": 13.279491025293083,
-            "delta": 0.472106916474484,
+            "delta": 0.47646455746779814,
             "too_close": true
           },
           {
             "name": "Todoroki Hajime",
             "value": 13.308167091525089,
-            "delta": 0.5007829827064896,
+            "delta": 0.5051406236998037,
             "too_close": true
           },
           {
             "name": "Vestia Zeta",
             "value": 13.322035383574196,
-            "delta": 0.5146512747555967,
+            "delta": 0.5190089157489108,
             "too_close": true
           },
           {
             "name": "Ayunda Risu",
             "value": 13.34235714142843,
-            "delta": 0.5349730326098303,
+            "delta": 0.5393306736031445,
             "too_close": true
           },
           {
             "name": "Rindo Chihaya",
             "value": 13.386232951036177,
-            "delta": 0.5788488422175782,
+            "delta": 0.5832064832108923,
             "too_close": true
           },
           {
             "name": "Yuzuki Choco",
             "value": 13.45906937495479,
-            "delta": 0.6516852661361909,
+            "delta": 0.6560429071295051,
             "too_close": true
           },
           {
             "name": "Inugami Korone",
             "value": 13.54497687089008,
-            "delta": 0.7375927620714808,
+            "delta": 0.741950403064795,
             "too_close": true
           },
           {
             "name": "Momosuzu Nene",
             "value": 13.649902043372604,
-            "delta": 0.8425179345540048,
+            "delta": 0.846875575547319,
             "too_close": true
           },
           {
             "name": "Himemori Luna",
             "value": 13.906092992453068,
-            "delta": 1.098708883634469,
+            "delta": 1.103066524627783,
             "too_close": true
           },
           {
             "name": "Akai Haato",
             "value": 13.916956487193826,
-            "delta": 1.1095723783752263,
+            "delta": 1.1139300193685404,
+            "too_close": true
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 14.038019349528376,
+            "delta": 1.234992881703091,
             "too_close": true
           },
           {
             "name": "Kobo Kanaeru",
             "value": 14.124243339789498,
-            "delta": 1.3168592309708984,
+            "delta": 1.3212168719642126,
             "too_close": true
           },
           {
             "name": "Koseki Bijou",
             "value": 14.140536060146836,
-            "delta": 1.3331519513282366,
+            "delta": 1.3375095923215508,
             "too_close": true
           },
           {
             "name": "IRyS",
             "value": 14.194273746924289,
-            "delta": 1.3868896381056892,
+            "delta": 1.3912472790990034,
             "too_close": true
           },
           {
             "name": "Usada Pekora",
             "value": 14.221972141858146,
-            "delta": 1.4145880330395464,
+            "delta": 1.4189456740328605,
             "too_close": true
           },
           {
             "name": "Airani Iofifteen",
             "value": 14.23489602537051,
-            "delta": 1.4275119165519108,
+            "delta": 1.431869557545225,
             "too_close": true
           },
           {
             "name": "Watson Amelia",
             "value": 14.313929083273841,
-            "delta": 1.5065449744552417,
+            "delta": 1.5109026154485559,
+            "too_close": true
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 14.374452065878739,
+            "delta": 1.5714255980534535,
             "too_close": true
           },
           {
             "name": "Hakos Baelz",
             "value": 14.457052698897721,
-            "delta": 1.6496685900791217,
+            "delta": 1.6540262310724358,
             "too_close": true
           },
           {
             "name": "Moona Hoshinova",
             "value": 14.579814120421446,
-            "delta": 1.7724300116028466,
+            "delta": 1.7767876525961608,
             "too_close": true
           },
           {
             "name": "Tokino Sora",
             "value": 14.630396847121906,
-            "delta": 1.8230127383033068,
+            "delta": 1.827370379296621,
             "too_close": true
           },
           {
             "name": "Gawr Gura",
             "value": 15.258630942377946,
-            "delta": 2.451246833559347,
+            "delta": 2.4556044745526613,
             "too_close": true
           },
           {
             "name": "Sakura Miko",
             "value": 15.305370002358153,
-            "delta": 2.4979858935395534,
+            "delta": 2.5023435345328675,
             "too_close": true
           },
           {
             "name": "Anya Melfissa",
             "value": 15.649480982669592,
-            "delta": 2.842096873850993,
+            "delta": 2.8464545148443072,
             "too_close": true
           },
           {
             "name": "Takane Lui",
             "value": 16.967072971799308,
-            "delta": 4.159688862980708,
+            "delta": 4.164046503974022,
             "too_close": true
           },
           {
             "name": "Tsunomaki Watame",
             "value": 17.560281807391352,
-            "delta": 4.7528976985727525,
+            "delta": 4.757255339566067,
             "too_close": true
           },
           {
             "name": "La+ Darknesss",
             "value": 19.075900809294435,
-            "delta": 6.2685167004758355,
+            "delta": 6.27287434146915,
             "too_close": true
           },
           {
             "name": "Tsukumo Sana",
             "value": 19.29272361536156,
-            "delta": 6.48533950654296,
+            "delta": 6.489697147536274,
             "too_close": true
           },
           {
             "name": "Kaela Kovalskia",
             "value": 19.601975253945692,
-            "delta": 6.794591145127093,
+            "delta": 6.798948786120407,
             "too_close": true
           },
           {
             "name": "Ouro Kronii",
             "value": 23.152005459960442,
-            "delta": 10.344621351141843,
+            "delta": 10.348978992135157,
             "too_close": true
           }
         ]
@@ -7461,25 +7941,11 @@ window.SITE_DATA_V2 = {
         "delta_unit": null,
         "ranking": [
           {
-            "name": "Nekomata Okayu",
-            "value": 24.55248372563298,
-            "delta": null,
-            "too_close": false,
-            "closest": "Hoshimachi Suisei"
-          },
-          {
             "name": "Kureiji Ollie",
             "value": 27.042695086581965,
             "delta": null,
             "too_close": false,
             "closest": "Aki Rosenthal"
-          },
-          {
-            "name": "Mori Calliope",
-            "value": 27.51005718514003,
-            "delta": null,
-            "too_close": false,
-            "closest": "Nerissa Ravencroft"
           },
           {
             "name": "Shiori Novella",
@@ -7496,11 +7962,11 @@ window.SITE_DATA_V2 = {
             "closest": "Ichijou Ririka"
           },
           {
-            "name": "Cecilia Immergreen",
-            "value": 28.323513150304358,
+            "name": "Mori Calliope",
+            "value": 31.06743320892643,
             "delta": null,
             "too_close": false,
-            "closest": "Nerissa Ravencroft"
+            "closest": "Hyakuto Kyoko (English)"
           },
           {
             "name": "Ouro Kronii",
@@ -7559,6 +8025,13 @@ window.SITE_DATA_V2 = {
             "closest": "Airani Iofifteen"
           },
           {
+            "name": "Cecilia Immergreen",
+            "value": 37.22191819312442,
+            "delta": null,
+            "too_close": false,
+            "closest": "Hyakuto Kyoko (English)"
+          },
+          {
             "name": "La+ Darknesss",
             "value": 37.38852088353898,
             "delta": null,
@@ -7571,6 +8044,13 @@ window.SITE_DATA_V2 = {
             "delta": null,
             "too_close": false,
             "closest": "Ichijou Ririka"
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 37.517212331632166,
+            "delta": null,
+            "too_close": false,
+            "closest": "Himemori Luna"
           },
           {
             "name": "Ayunda Risu",
@@ -7595,10 +8075,10 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "Tokino Sora",
-            "value": 38.22930653290112,
+            "value": 38.236702441845246,
             "delta": null,
             "too_close": false,
-            "closest": "Hakui Koyori"
+            "closest": "Achichi Mela"
           },
           {
             "name": "Isaki Riona",
@@ -7613,6 +8093,13 @@ window.SITE_DATA_V2 = {
             "delta": null,
             "too_close": false,
             "closest": "Rindo Chihaya"
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 38.88101743758121,
+            "delta": null,
+            "too_close": false,
+            "closest": "Kobo Kanaeru"
           },
           {
             "name": "Hakos Baelz",
@@ -7741,6 +8228,20 @@ window.SITE_DATA_V2 = {
             "closest": "Inugami Korone"
           },
           {
+            "name": "Nekomata Okayu",
+            "value": 43.55543512341317,
+            "delta": null,
+            "too_close": false,
+            "closest": "Suzuna Tsuzuri"
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 43.55543512341317,
+            "delta": null,
+            "too_close": false,
+            "closest": "Nekomata Okayu"
+          },
+          {
             "name": "Raora Panthera",
             "value": 43.62432770518993,
             "delta": null,
@@ -7860,13 +8361,6 @@ window.SITE_DATA_V2 = {
             "closest": "Takane Lui"
           },
           {
-            "name": "Takane Lui",
-            "value": 53.35856238627831,
-            "delta": null,
-            "too_close": false,
-            "closest": "Hiodoshi Ao"
-          },
-          {
             "name": "Inugami Korone",
             "value": 54.46166057961206,
             "delta": null,
@@ -7879,6 +8373,13 @@ window.SITE_DATA_V2 = {
             "delta": null,
             "too_close": false,
             "closest": "Inugami Korone"
+          },
+          {
+            "name": "Takane Lui",
+            "value": 54.57279433320384,
+            "delta": null,
+            "too_close": false,
+            "closest": "Hyakuto Kyoko"
           },
           {
             "name": "Kaela Kovalskia",
@@ -7958,6 +8459,20 @@ window.SITE_DATA_V2 = {
             "closest": "FUWAMOCO"
           },
           {
+            "name": "Hyakuto Kyoko",
+            "value": 72.57837750796143,
+            "delta": null,
+            "too_close": false,
+            "closest": "Hyakuto Kyoko (English)"
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 72.57837750796143,
+            "delta": null,
+            "too_close": false,
+            "closest": "Hyakuto Kyoko"
+          },
+          {
             "name": "Gawr Gura",
             "value": 74.9451520343485,
             "delta": null,
@@ -7989,6 +8504,16 @@ window.SITE_DATA_V2 = {
             "members": [
               "Gawr Gura",
               "Nanashi Mumei"
+            ]
+          },
+          {
+            "name": "Hyakuto Kyoko (English) & Hyakuto Kyoko",
+            "value": 72.57837750796143,
+            "delta": null,
+            "too_close": false,
+            "members": [
+              "Hyakuto Kyoko (English)",
+              "Hyakuto Kyoko"
             ]
           },
           {
@@ -8092,6 +8617,16 @@ window.SITE_DATA_V2 = {
             ]
           },
           {
+            "name": "Hyakuto Kyoko & Takane Lui",
+            "value": 54.57279433320384,
+            "delta": null,
+            "too_close": false,
+            "members": [
+              "Hyakuto Kyoko",
+              "Takane Lui"
+            ]
+          },
+          {
             "name": "Shirakami Fubuki & Himemori Luna",
             "value": 54.49775377942558,
             "delta": null,
@@ -8139,6 +8674,16 @@ window.SITE_DATA_V2 = {
             "members": [
               "Amane Kanata",
               "Mizumiya Su"
+            ]
+          },
+          {
+            "name": "Hiodoshi Ao & Hyakuto Kyoko",
+            "value": 52.898957049097845,
+            "delta": null,
+            "too_close": false,
+            "members": [
+              "Hiodoshi Ao",
+              "Hyakuto Kyoko"
             ]
           },
           {
@@ -8250,36 +8795,6 @@ window.SITE_DATA_V2 = {
               "Robocosan",
               "Vestia Zeta"
             ]
-          },
-          {
-            "name": "FUWAMOCO & Gawr Gura",
-            "value": 49.11213814536948,
-            "delta": null,
-            "too_close": false,
-            "members": [
-              "FUWAMOCO",
-              "Gawr Gura"
-            ]
-          },
-          {
-            "name": "Gawr Gura & Momosuzu Nene",
-            "value": 48.830133015001515,
-            "delta": null,
-            "too_close": false,
-            "members": [
-              "Gawr Gura",
-              "Momosuzu Nene"
-            ]
-          },
-          {
-            "name": "Takane Lui & Oozora Subaru",
-            "value": 48.76283459860418,
-            "delta": null,
-            "too_close": false,
-            "members": [
-              "Takane Lui",
-              "Oozora Subaru"
-            ]
           }
         ]
       },
@@ -8293,7 +8808,7 @@ window.SITE_DATA_V2 = {
         "ranking": [
           {
             "name": "1st Generation",
-            "value": 88.01369863013699,
+            "value": 88.34498834498835,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8305,7 +8820,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "3rd Generation (Fantasy)",
-            "value": 59.779299847793,
+            "value": 60.07326007326007,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8317,7 +8832,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "English -Justice-",
-            "value": 58.75190258751903,
+            "value": 59.00765900765901,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8329,7 +8844,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "DEV_IS FLOW GLOW",
-            "value": 58.143074581430746,
+            "value": 58.44155844155844,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8342,7 +8857,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "4th Generation (holoForce)",
-            "value": 57.49619482496195,
+            "value": 57.70895770895771,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8354,8 +8869,21 @@ window.SITE_DATA_V2 = {
             ]
           },
           {
+            "name": "ASOBI★MAWARI-TAI!",
+            "value": 55.81085581085581,
+            "delta": null,
+            "too_close": false,
+            "members": [
+              "Achichi Mela",
+              "Hyakuto Kyoko",
+              "Hyakuto Kyoko (English)",
+              "Sorashina Sopia",
+              "Suzuna Tsuzuri"
+            ]
+          },
+          {
             "name": "English -Advent-",
-            "value": 54.22374429223744,
+            "value": 54.54545454545455,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8367,7 +8895,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "English -Myth-",
-            "value": 54.03348554033486,
+            "value": 54.378954378954376,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8380,7 +8908,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "0th Generation",
-            "value": 48.592085235920855,
+            "value": 48.95104895104895,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8393,7 +8921,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "6th Generation -holoX-",
-            "value": 47.792998477929984,
+            "value": 48.08524808524808,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8406,7 +8934,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "Indonesia 1st Gen (AREA 15)",
-            "value": 47.22222222222222,
+            "value": 47.58574758574758,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8417,7 +8945,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "2nd Generation",
-            "value": 47.146118721461185,
+            "value": 47.519147519147516,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8430,7 +8958,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "GAMERS",
-            "value": 43.340943683409435,
+            "value": 43.68964368964369,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8442,7 +8970,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "5th Generation (holoFive)",
-            "value": 40.94368340943684,
+            "value": 41.158841158841156,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8454,7 +8982,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "DEV_IS ReGLOSS",
-            "value": 38.12785388127854,
+            "value": 38.4948384948385,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8467,7 +8995,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "English -Promise-",
-            "value": 36.3013698630137,
+            "value": 36.72993672993673,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8481,7 +9009,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "Indonesia 2nd Gen (holoro)",
-            "value": 25.0,
+            "value": 25.34132534132534,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8492,7 +9020,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "Indonesia 3rd Gen (holoh3ro)",
-            "value": 17.65601217656012,
+            "value": 18.04861804861805,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8513,7 +9041,7 @@ window.SITE_DATA_V2 = {
         "ranking": [
           {
             "name": "Indonesia 3rd Gen (holoh3ro)",
-            "value": 17.65601217656012,
+            "value": 18.04861804861805,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8524,7 +9052,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "Indonesia 2nd Gen (holoro)",
-            "value": 25.0,
+            "value": 25.34132534132534,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8535,7 +9063,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "English -Promise-",
-            "value": 36.3013698630137,
+            "value": 36.72993672993673,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8549,7 +9077,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "DEV_IS ReGLOSS",
-            "value": 38.12785388127854,
+            "value": 38.4948384948385,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8562,7 +9090,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "5th Generation (holoFive)",
-            "value": 40.94368340943684,
+            "value": 41.158841158841156,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8574,7 +9102,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "GAMERS",
-            "value": 43.340943683409435,
+            "value": 43.68964368964369,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8586,7 +9114,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "2nd Generation",
-            "value": 47.146118721461185,
+            "value": 47.519147519147516,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8599,7 +9127,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "Indonesia 1st Gen (AREA 15)",
-            "value": 47.22222222222222,
+            "value": 47.58574758574758,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8610,7 +9138,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "6th Generation -holoX-",
-            "value": 47.792998477929984,
+            "value": 48.08524808524808,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8623,7 +9151,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "0th Generation",
-            "value": 48.592085235920855,
+            "value": 48.95104895104895,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8636,7 +9164,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "English -Myth-",
-            "value": 54.03348554033486,
+            "value": 54.378954378954376,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8649,7 +9177,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "English -Advent-",
-            "value": 54.22374429223744,
+            "value": 54.54545454545455,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8660,8 +9188,21 @@ window.SITE_DATA_V2 = {
             ]
           },
           {
+            "name": "ASOBI★MAWARI-TAI!",
+            "value": 55.81085581085581,
+            "delta": null,
+            "too_close": false,
+            "members": [
+              "Achichi Mela",
+              "Hyakuto Kyoko",
+              "Hyakuto Kyoko (English)",
+              "Sorashina Sopia",
+              "Suzuna Tsuzuri"
+            ]
+          },
+          {
             "name": "4th Generation (holoForce)",
-            "value": 57.49619482496195,
+            "value": 57.70895770895771,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8674,7 +9215,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "DEV_IS FLOW GLOW",
-            "value": 58.143074581430746,
+            "value": 58.44155844155844,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8687,7 +9228,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "English -Justice-",
-            "value": 58.75190258751903,
+            "value": 59.00765900765901,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8699,7 +9240,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "3rd Generation (Fantasy)",
-            "value": 59.779299847793,
+            "value": 60.07326007326007,
             "delta": null,
             "too_close": false,
             "members": [
@@ -8711,7 +9252,7 @@ window.SITE_DATA_V2 = {
           },
           {
             "name": "1st Generation",
-            "value": 88.01369863013699,
+            "value": 88.34498834498835,
             "delta": null,
             "too_close": false,
             "members": [
@@ -9681,6 +10222,41 @@ window.SITE_DATA_V2 = {
             "delta": null,
             "too_close": false,
             "since": "2021-08"
+          },
+          {
+            "name": "Achichi Mela",
+            "value": 4,
+            "delta": null,
+            "too_close": false,
+            "since": "2026-09"
+          },
+          {
+            "name": "Hyakuto Kyoko",
+            "value": 4,
+            "delta": null,
+            "too_close": false,
+            "since": "2026-09"
+          },
+          {
+            "name": "Hyakuto Kyoko (English)",
+            "value": 4,
+            "delta": null,
+            "too_close": false,
+            "since": "2026-09"
+          },
+          {
+            "name": "Sorashina Sopia",
+            "value": 4,
+            "delta": null,
+            "too_close": false,
+            "since": "2026-09"
+          },
+          {
+            "name": "Suzuna Tsuzuri",
+            "value": 4,
+            "delta": null,
+            "too_close": false,
+            "since": "2026-09"
           }
         ]
       }
@@ -9689,367 +10265,392 @@ window.SITE_DATA_V2 = {
       "Usada Pekora": {
         "award": "highest_voice",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "FUWAMOCO": {
         "award": "nonstop_talker",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "Kiryu Coco": {
         "award": "warmest_voice",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "Juufuutei Raden": {
-        "award": "fastest_talker",
+        "award": "most_even_keeled",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "Shirakami Fubuki": {
         "award": "highest_voice",
         "rank": 5,
-        "of": 73
+        "of": 78
       },
       "Otonose Kanade": {
         "award": "most_melodic",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "Ayunda Risu": {
         "award": "nonstop_talker",
         "rank": 4,
-        "of": 73
+        "of": 78
       },
       "Akai Haato": {
         "award": "most_sparkling",
         "rank": 6,
-        "of": 73
+        "of": 78
+      },
+      "Achichi Mela": {
+        "award": "highest_voice",
+        "rank": 9,
+        "of": 78
       },
       "Minato Aqua": {
         "award": "most_melodic",
-        "rank": 7,
-        "of": 73
+        "rank": 8,
+        "of": 78
       },
       "Amane Kanata": {
         "award": "fastest_talker",
-        "rank": 4,
-        "of": 73
+        "rank": 5,
+        "of": 78
       },
       "Sakura Miko": {
         "award": "most_sparkling",
         "rank": 4,
-        "of": 73
+        "of": 78
       },
       "Himemori Luna": {
         "award": "most_composed",
         "rank": 4,
-        "of": 73
+        "of": 78
       },
       "Kikirara Vivi": {
         "award": "highest_voice",
-        "rank": 13,
-        "of": 73
+        "rank": 14,
+        "of": 78
       },
       "Koseki Bijou": {
         "award": "most_unhurried",
         "rank": 2,
-        "of": 73
+        "of": 78
       },
       "Tsunomaki Watame": {
         "award": "warmest_voice",
         "rank": 2,
-        "of": 73
+        "of": 78
+      },
+      "Hyakuto Kyoko": {
+        "award": "fastest_talker",
+        "rank": 1,
+        "of": 78
       },
       "Aki Rosenthal": {
         "award": "softest_voice",
-        "rank": 15,
-        "of": 73
+        "rank": 17,
+        "of": 78
       },
       "Airani Iofifteen": {
         "award": "most_unhurried",
         "rank": 12,
-        "of": 73
+        "of": 78
       },
       "Kazama Iroha": {
-        "award": "most_melodic",
+        "award": "nonstop_talker",
         "rank": 6,
-        "of": 73
+        "of": 78
       },
       "Momosuzu Nene": {
         "award": "highest_voice",
-        "rank": 19,
-        "of": 73
+        "rank": 21,
+        "of": 78
       },
       "Inugami Korone": {
         "award": "most_animated",
-        "rank": 18,
-        "of": 73
+        "rank": 20,
+        "of": 78
       },
       "Mizumiya Su": {
         "award": "most_melodic",
-        "rank": 2,
-        "of": 73
+        "rank": 3,
+        "of": 78
       },
       "Yukihana Lamy": {
         "award": "most_animated",
         "rank": 1,
-        "of": 73
+        "of": 78
+      },
+      "Hyakuto Kyoko (English)": {
+        "award": "most_punchy",
+        "rank": 2,
+        "of": 78
       },
       "AZKi": {
         "award": "softest_voice",
-        "rank": 1,
-        "of": 73
+        "rank": 2,
+        "of": 78
       },
       "Hakui Koyori": {
         "award": "nonstop_talker",
         "rank": 2,
-        "of": 73
+        "of": 78
       },
       "Kureiji Ollie": {
         "award": "most_sparkling",
         "rank": 7,
-        "of": 73
+        "of": 78
       },
       "Ceres Fauna": {
         "award": "warmest_voice",
         "rank": 6,
-        "of": 73
+        "of": 78
       },
       "Natsuiro Matsuri": {
         "award": "crystal_clear",
         "rank": 10,
-        "of": 73
+        "of": 78
       },
       "Vestia Zeta": {
         "award": "most_unhurried",
         "rank": 4,
-        "of": 73
+        "of": 78
       },
       "Ichijou Ririka": {
         "award": "most_punchy",
-        "rank": 3,
-        "of": 73
+        "rank": 4,
+        "of": 78
+      },
+      "Suzuna Tsuzuri": {
+        "award": "most_even_keeled",
+        "rank": 9,
+        "of": 78
       },
       "Robocosan": {
         "award": "nonstop_talker",
-        "rank": 18,
-        "of": 73
+        "rank": 19,
+        "of": 78
       },
       "Kobo Kanaeru": {
         "award": "most_composed",
         "rank": 2,
-        "of": 73
+        "of": 78
       },
       "Tokino Sora": {
         "award": "biggest_swings",
         "rank": 10,
-        "of": 73
+        "of": 78
       },
       "Shiranui Flare": {
         "award": "crystal_clear",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "Sakamata Chloe": {
         "award": "softest_voice",
-        "rank": 7,
-        "of": 73
+        "rank": 8,
+        "of": 78
       },
       "Murasaki Shion": {
         "award": "most_unhurried",
         "rank": 11,
-        "of": 73
+        "of": 78
       },
       "Todoroki Hajime": {
         "award": "most_composed",
         "rank": 9,
-        "of": 73
+        "of": 78
       },
       "Nanashi Mumei": {
         "award": "most_unhurried",
-        "rank": 17,
-        "of": 73
+        "rank": 18,
+        "of": 78
       },
       "Shirogane Noel": {
         "award": "softest_voice",
-        "rank": 3,
-        "of": 73
+        "rank": 4,
+        "of": 78
       },
       "Tsukumo Sana": {
         "award": "biggest_swings",
         "rank": 3,
-        "of": 73
+        "of": 78
       },
       "Gigi Murin": {
         "award": "most_punchy",
-        "rank": 2,
-        "of": 73
+        "rank": 3,
+        "of": 78
+      },
+      "Sorashina Sopia": {
+        "award": "softest_voice",
+        "rank": 1,
+        "of": 78
       },
       "La+ Darknesss": {
         "award": "biggest_swings",
         "rank": 4,
-        "of": 73
+        "of": 78
       },
       "Anya Melfissa": {
         "award": "biggest_swings",
         "rank": 7,
-        "of": 73
+        "of": 78
       },
       "Tokoyami Towa": {
         "award": "most_melodic",
-        "rank": 21,
-        "of": 73
+        "rank": 24,
+        "of": 78
       },
       "Raora Panthera": {
         "award": "smoothest_delivery",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "Hoshimachi Suisei": {
         "award": "most_punchy",
-        "rank": 4,
-        "of": 73
+        "rank": 6,
+        "of": 78
       },
       "Takanashi Kiara": {
         "award": "crystal_clear",
         "rank": 5,
-        "of": 73
+        "of": 78
       },
       "Nakiri Ayame": {
         "award": "most_even_keeled",
-        "rank": 10,
-        "of": 73
+        "rank": 11,
+        "of": 78
       },
       "Rindo Chihaya": {
         "award": "fastest_talker",
-        "rank": 2,
-        "of": 73
+        "rank": 3,
+        "of": 78
       },
       "Ookami Mio": {
         "award": "softest_voice",
-        "rank": 5,
-        "of": 73
+        "rank": 6,
+        "of": 78
       },
       "Yuzuki Choco": {
         "award": "smoothest_delivery",
         "rank": 5,
-        "of": 73
+        "of": 78
       },
       "Houshou Marine": {
         "award": "fastest_talker",
-        "rank": 5,
-        "of": 73
+        "rank": 6,
+        "of": 78
       },
       "Shiori Novella": {
         "award": "most_sparkling",
         "rank": 5,
-        "of": 73
+        "of": 78
       },
       "Hakos Baelz": {
         "award": "biggest_swings",
         "rank": 12,
-        "of": 73
+        "of": 78
       },
       "Koganei Niko": {
         "award": "most_even_keeled",
         "rank": 3,
-        "of": 73
+        "of": 78
       },
       "Gawr Gura": {
         "award": "most_melodic",
-        "rank": 4,
-        "of": 73
+        "rank": 5,
+        "of": 78
       },
       "Isaki Riona": {
         "award": "smoothest_delivery",
         "rank": 9,
-        "of": 73
+        "of": 78
       },
       "Cecilia Immergreen": {
         "award": "most_even_keeled",
         "rank": 2,
-        "of": 73
+        "of": 78
       },
       "Omaru Polka": {
         "award": "most_animated",
-        "rank": 5,
-        "of": 73
+        "rank": 7,
+        "of": 78
       },
       "Oozora Subaru": {
         "award": "most_punchy",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "Watson Amelia": {
         "award": "smoothest_delivery",
         "rank": 4,
-        "of": 73
+        "of": 78
       },
       "Nekomata Okayu": {
         "award": "softest_voice",
-        "rank": 2,
-        "of": 73
+        "rank": 3,
+        "of": 78
       },
       "Moona Hoshinova": {
         "award": "smoothest_delivery",
         "rank": 3,
-        "of": 73
+        "of": 78
       },
       "Pavolia Reine": {
         "award": "most_composed",
         "rank": 3,
-        "of": 73
+        "of": 78
       },
       "Shishiro Botan": {
         "award": "deepest_voice",
         "rank": 10,
-        "of": 73
+        "of": 78
       },
       "Kaela Kovalskia": {
         "award": "biggest_swings",
         "rank": 2,
-        "of": 73
+        "of": 78
       },
       "IRyS": {
         "award": "deepest_voice",
         "rank": 8,
-        "of": 73
+        "of": 78
       },
       "Ninomae Ina'nis": {
         "award": "most_unhurried",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "Elizabeth Rose Bloodflame": {
         "award": "deepest_voice",
         "rank": 6,
-        "of": 73
+        "of": 78
       },
       "Nerissa Ravencroft": {
         "award": "deepest_voice",
         "rank": 5,
-        "of": 73
+        "of": 78
       },
       "Hiodoshi Ao": {
-        "award": "most_animated",
-        "rank": 2,
-        "of": 73
+        "award": "deepest_voice",
+        "rank": 4,
+        "of": 78
       },
       "Mori Calliope": {
         "award": "most_composed",
         "rank": 1,
-        "of": 73
+        "of": 78
       },
       "Takane Lui": {
         "award": "deepest_voice",
         "rank": 2,
-        "of": 73
+        "of": 78
       },
       "Ouro Kronii": {
         "award": "deepest_voice",
         "rank": 1,
-        "of": 73
+        "of": 78
       }
     },
     "duos": [

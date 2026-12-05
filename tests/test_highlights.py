@@ -139,6 +139,15 @@ class TestRanking:
         assert _award(after, "highest_voice")["ranking"] == _award(before, "highest_voice")["ranking"]
         assert set(after["highlights"]["signatures"]) == set(FOUR)
 
+    def test_a_new_talent_places_after_eight_clips_over_four_months(self):
+        """A generation that debuted a few months ago takes part as soon as it
+        has a few clips in each of four months."""
+        crowded = dict(FOUR)
+        crowded["Debut"] = _talent("n", 600.0, n=8, months=4)
+        data = _build(crowded)
+        assert _names(_award(data, "highest_voice"))[0] == "Debut"
+        assert "Debut" in data["highlights"]["signatures"]
+
     def test_overlapping_confidence_is_too_close_to_call(self):
         data = _build(
             {
@@ -247,6 +256,13 @@ class TestVoiceIdentity:
         unique = _names(_award(self._data(), "one_of_a_kind"))
         assert unique[-1] in {"Alpha", "Beta"}
         assert unique[0] in {"Gamma", "Delta"}
+
+    def test_a_new_talent_takes_part_in_voice_identity(self):
+        talents = dict(self.TALENTS)
+        talents["Debut"] = _talent("n", 300.0, n=8, months=4)
+        direction = {**self.DIRECTION, "Debut": [0.0, 0.0, 0.0, 1.0]}
+        data = _build(talents, embeddings=_embeddings(talents, direction))
+        assert "Debut" in _names(_award(data, "one_of_a_kind"))
 
     def test_one_offs_take_no_part(self):
         data = self._data(extra=True)

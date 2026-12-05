@@ -21,8 +21,8 @@ import numpy as np
 from . import similarity
 
 #: A talent needs this many usable clips, spread over this many months, to place.
-MIN_CLIPS = 20
-MIN_MONTHS = 6
+MIN_CLIPS = 8
+MIN_MONTHS = 4
 #: A pitch journey compares the median of a talent's first and latest this-many
 #: measured months, so it needs twice that many, and counts only a change of at
 #: least this many semitones.
