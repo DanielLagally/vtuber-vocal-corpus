@@ -4558,5 +4558,35 @@
     },
     "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
     "tracker": "praat_ac"
+  },
+  {
+    "id": "ilUQFnrOuUY",
+    "month": "2025-10",
+    "score": 50.0,
+    "window": {
+      "start_s": 255.0,
+      "end_s": 345.0
+    },
+    "features": {
+      "median_f0": 263.7275451847537,
+      "f0_iqr": 117.11062268070233,
+      "voiced_fraction": 0.36852633918648586,
+      "brightness_hz": 2191.7868725103594,
+      "dynamism_semitones": 0.7198586204640715,
+      "jitter_local": 0.022542380916146756,
+      "shimmer_local": 0.08403599833564993,
+      "hnr_db": 11.186414178718625,
+      "loudness_dynamics_db": 21.79492712060998,
+      "f1_hz": 940.1670457680176,
+      "f2_hz": 1958.2273461397342,
+      "f3_hz": 3421.672677504308,
+      "f4_hz": 4226.458623965934
+    },
+    "qc": {
+      "pass": true,
+      "reason": null
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
   }
 ]

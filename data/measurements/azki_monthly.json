@@ -5398,5 +5398,275 @@
     },
     "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
     "tracker": "praat_ac"
+  },
+  {
+    "id": "KPY2ervRp-0",
+    "month": "2026-09",
+    "score": 70.0,
+    "window": {
+      "start_s": 30.0,
+      "end_s": 120.0
+    },
+    "features": {
+      "median_f0": 284.29793090962005,
+      "f0_iqr": 118.52215643716605,
+      "voiced_fraction": 0.36941542565014446,
+      "brightness_hz": 3393.1386803848372,
+      "dynamism_semitones": 0.6706678618927657,
+      "jitter_local": 0.014184975572905767,
+      "shimmer_local": 0.06541299127405706,
+      "hnr_db": 13.056135271370328,
+      "loudness_dynamics_db": 33.324068928409694,
+      "f1_hz": 1023.331694710709,
+      "f2_hz": 2136.6694148973497,
+      "f3_hz": 3398.1792967723986,
+      "f4_hz": 4329.2096365636135
+    },
+    "qc": {
+      "pass": true,
+      "reason": null
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
+  },
+  {
+    "id": "M4utnSkzW-U",
+    "month": "2026-10",
+    "score": 50.0,
+    "window": {
+      "start_s": 795.0,
+      "end_s": 885.0
+    },
+    "features": {
+      "median_f0": 360.3323252274809,
+      "f0_iqr": 204.4734285392596,
+      "voiced_fraction": 0.33585241164703267,
+      "brightness_hz": 3089.2392966274315,
+      "dynamism_semitones": 0.5959140211172019,
+      "jitter_local": 0.010362716526894055,
+      "shimmer_local": 0.05741528450874158,
+      "hnr_db": 13.63982770330135,
+      "loudness_dynamics_db": 31.317019491682945,
+      "f1_hz": 1154.768378604435,
+      "f2_hz": 2160.4795198793063,
+      "f3_hz": 3598.725528682608,
+      "f4_hz": 4167.305166925922
+    },
+    "qc": {
+      "pass": false,
+      "reason": "f0_iqr"
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
+  },
+  {
+    "id": "nFBVHD8I8hI",
+    "month": "2026-11",
+    "score": 40.0,
+    "window": {
+      "start_s": 525.0,
+      "end_s": 615.0
+    },
+    "features": {
+      "median_f0": 378.81987727709645,
+      "f0_iqr": 202.15979351538783,
+      "voiced_fraction": 0.3216270282284952,
+      "brightness_hz": 2919.9793651449813,
+      "dynamism_semitones": 0.7016843359625369,
+      "jitter_local": 0.011772872578022607,
+      "shimmer_local": 0.06246878224236107,
+      "hnr_db": 13.598605293041786,
+      "loudness_dynamics_db": 30.044988633555203,
+      "f1_hz": 1158.8629516234469,
+      "f2_hz": 2256.407332816133,
+      "f3_hz": 3890.8814016438832,
+      "f4_hz": 4233.581538366334
+    },
+    "qc": {
+      "pass": false,
+      "reason": "f0_iqr"
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
+  },
+  {
+    "id": "ytzyqPbu6aY",
+    "month": "2026-09",
+    "score": 40.0,
+    "window": {
+      "start_s": 225.0,
+      "end_s": 315.0
+    },
+    "features": {
+      "median_f0": 331.5687199459312,
+      "f0_iqr": 138.06232271607513,
+      "voiced_fraction": 0.2651700377861747,
+      "brightness_hz": 3011.701095358538,
+      "dynamism_semitones": 0.8591055661104803,
+      "jitter_local": 0.013172702900981876,
+      "shimmer_local": 0.08443701548099648,
+      "hnr_db": 10.459259321311494,
+      "loudness_dynamics_db": 29.09637331776575,
+      "f1_hz": 1311.3578802154943,
+      "f2_hz": 2430.600472415945,
+      "f3_hz": 4269.861174113008,
+      "f4_hz": 4206.731405161514
+    },
+    "qc": {
+      "pass": true,
+      "reason": null
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
+  },
+  {
+    "id": "ezl-AhlnufM",
+    "month": "2026-10",
+    "score": 40.0,
+    "window": {
+      "start_s": 330.0,
+      "end_s": 420.0
+    },
+    "features": {
+      "median_f0": 317.73705416108027,
+      "f0_iqr": 173.23466599025807,
+      "voiced_fraction": 0.3996443654145366,
+      "brightness_hz": 2937.3357973642546,
+      "dynamism_semitones": 0.7012847146501661,
+      "jitter_local": 0.013948169997707534,
+      "shimmer_local": 0.06216449009244514,
+      "hnr_db": 11.9317014930936,
+      "loudness_dynamics_db": 26.654867925599145,
+      "f1_hz": 1044.8949891510147,
+      "f2_hz": 2092.534277177876,
+      "f3_hz": 3484.915476911759,
+      "f4_hz": 4186.691587272001
+    },
+    "qc": {
+      "pass": true,
+      "reason": null
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
+  },
+  {
+    "id": "OufwmksKxbg",
+    "month": "2026-11",
+    "score": 40.0,
+    "window": {
+      "start_s": 315.0,
+      "end_s": 405.0
+    },
+    "features": {
+      "median_f0": 275.82335391331526,
+      "f0_iqr": 102.86117435656823,
+      "voiced_fraction": 0.3202933985330073,
+      "brightness_hz": 2990.478804175396,
+      "dynamism_semitones": 0.5401581332780007,
+      "jitter_local": 0.013168975978598318,
+      "shimmer_local": 0.06235927698354723,
+      "hnr_db": 13.775962948909179,
+      "loudness_dynamics_db": 32.36776402930417,
+      "f1_hz": 1072.8152897651883,
+      "f2_hz": 2222.4455940080015,
+      "f3_hz": 3698.598472413654,
+      "f4_hz": 4300.709072138756
+    },
+    "qc": {
+      "pass": true,
+      "reason": null
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
+  },
+  {
+    "id": "N0DoPlSbigE",
+    "month": "2026-09",
+    "score": 40.0,
+    "window": {
+      "start_s": 180.0,
+      "end_s": 270.0
+    },
+    "features": {
+      "median_f0": 334.0176878877884,
+      "f0_iqr": 169.31056036621465,
+      "voiced_fraction": 0.422093798621916,
+      "brightness_hz": 2774.840740357135,
+      "dynamism_semitones": 0.671603395065452,
+      "jitter_local": 0.012067773591118616,
+      "shimmer_local": 0.0719155014035731,
+      "hnr_db": 12.184192060058223,
+      "loudness_dynamics_db": 26.94042086767777,
+      "f1_hz": 970.3624643248495,
+      "f2_hz": 2063.8201586929704,
+      "f3_hz": 3269.6299027871414,
+      "f4_hz": 4128.403406964463
+    },
+    "qc": {
+      "pass": true,
+      "reason": null
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
+  },
+  {
+    "id": "Aw_TKJSolpQ",
+    "month": "2026-10",
+    "score": 40.0,
+    "window": {
+      "start_s": 420.0,
+      "end_s": 510.0
+    },
+    "features": {
+      "median_f0": 260.7129812607493,
+      "f0_iqr": 72.96755583220218,
+      "voiced_fraction": 0.45610135585685707,
+      "brightness_hz": 2752.738213028119,
+      "dynamism_semitones": 0.6940577202772955,
+      "jitter_local": 0.015415478818864833,
+      "shimmer_local": 0.05819977020626471,
+      "hnr_db": 13.366566929510931,
+      "loudness_dynamics_db": 19.465412562031283,
+      "f1_hz": 826.5589173304003,
+      "f2_hz": 1904.1972871597652,
+      "f3_hz": 3088.5787569455056,
+      "f4_hz": 4215.237364834533
+    },
+    "qc": {
+      "pass": true,
+      "reason": null
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
+  },
+  {
+    "id": "Z2GnGIUnB-0",
+    "month": "2026-11",
+    "score": 40.0,
+    "window": {
+      "start_s": 75.0,
+      "end_s": 165.0
+    },
+    "features": {
+      "median_f0": 328.0669298822341,
+      "f0_iqr": 151.09971206748145,
+      "voiced_fraction": 0.43276283618581907,
+      "brightness_hz": 2897.3826751988345,
+      "dynamism_semitones": 0.6861451574174622,
+      "jitter_local": 0.01261678504881639,
+      "shimmer_local": 0.05442379247763572,
+      "hnr_db": 14.191872704083703,
+      "loudness_dynamics_db": 30.304615884880818,
+      "f1_hz": 982.0830246905884,
+      "f2_hz": 2148.5703142727075,
+      "f3_hz": 3496.8451411131255,
+      "f4_hz": 4226.731200415535
+    },
+    "qc": {
+      "pass": true,
+      "reason": null
+    },
+    "model": "bs_roformer_vocals_resurrection_unwa.ckpt",
+    "tracker": "praat_ac"
   }
 ]
