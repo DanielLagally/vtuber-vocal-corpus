@@ -166,6 +166,12 @@ Operational detail and the reasoning behind the fetch hazards live in
   same clip moves median F0 by up to ~0.3 % (well under the noise floor);
   Praat-derived features stay identical. A re-measure diff showing only that
   drift is not a regression.
+- **On Apple Silicon, run `build-v2` with `--workers 1`.** Several worker
+  processes running CREPE on MPS at once can hang for good: every worker sits
+  at 0 % CPU inside Metal's `waitUntilCompleted`, with no error. CREPE on MPS
+  is the bottleneck anyway (about 40 s per 90-second clip), so one process
+  is as fast. `build-v2`'s summary only prints every 200 clips; a stall shows
+  as idle CPU, not as a log line.
 - **A forked process pool deadlocks after threaded maths.** If a process has
   already run scikit-learn / BLAS / OpenMP / CUDA work, forking workers copies
   locks held by those threads, and every worker waits forever at 0 % CPU
